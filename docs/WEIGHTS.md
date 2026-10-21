@@ -1,17 +1,19 @@
-# TBSV6 最终主流程权重
+# Model parameters
 
-本次仅上传 TBSV6 主流程使用的三个 best checkpoint；不上传 last、中间轮次、消融、MIL 对比或第三方基础模型权重。
+The [TBSV6 model release](https://github.com/baxiaoyuan/TBS-SemAlign/releases/tag/tbsv6-final-20261021) contains the main-pipeline parameters for ROI localization, segmentation, and semantic interpretation.
 
-| 组件 | 服务器原相对路径 | Release 文件名 |
+| Component | Release asset | Restore within projects/TBSV6/ |
 |---|---|---|
-| ROI 定位 | TBSV6/results/main/locator/best.pt | TBSV6_locator_best.pt |
-| 分割 | TBSV6/results/main/segmenter/best.pt | TBSV6_segmenter_best.pt |
-| 语义解释主模型 | TBSV6/results/main/semproto/best.pt | TBSV6_semproto_best.pt |
+| ROI localization | TBSV6_locator_best.pt | results/main/locator/best.pt |
+| Segmentation | TBSV6_segmenter_best.pt | results/main/segmenter/best.pt |
+| Semantic interpretation | TBSV6_semproto_best.pt | results/main/semproto/best.pt |
 
-路径依据：TBSV6 的 evaluate_all.py、materialize_rois.py、calibrate_report_gate.py、generate_report_pool.py 所引用的主流程 checkpoint。这里只确认该主流程对应关系，不将这三个文件混同于论文所有 DEC 消融与三 seed 对比实验的独立权重。
+The three files correspond to the main-pipeline checkpoints referenced by evaluate_all.py, materialize_rois.py, calibrate_report_gate.py, and generate_report_pool.py. Checkpoints for separate ablation configurations or random seeds are not interchangeable with these model parameters.
 
-共 374.66 MiB。下载位置为私有仓库 Release `tbsv6-final-20261021`；完成状态及 SHA-256 见 `weights/checkpoints.json`。三份权重已上传并完成 GitHub 端大小／状态校验；远端 SHA-256 可用时亦逐项核对。
+## Integrity and inference configuration
 
-`inference_artifacts/` 另保存报告门控校准和 RIVA cross-fit 适配器的结构化推理参数，按 manifest.json 中 restore_to 恢复。它们不是新的医生复核记录，也不能证明模型训练与审计队列独立。
+File sizes, SHA-256 checksums, and download locations are recorded in [weights/checkpoints.json](../weights/checkpoints.json). Verify each downloaded file against its checksum before use.
 
-所有原始权重只读，文件校验未调用 torch.load 或执行 pickle。
+[weights/inference_artifacts/](../weights/inference_artifacts/) contains structured report-gate calibration parameters and RIVA cross-fit adapter parameters. Restore these files using the restore_to mappings in its manifest.json; the TBSV6/ prefix maps to projects/TBSV6/ in this repository.
+
+Third-party pretrained parameters, intermediate checkpoints, and comparison-model weights are not included in this release. Their availability and use are governed by the corresponding model providers and experiment configurations.
