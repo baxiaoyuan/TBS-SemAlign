@@ -1,29 +1,44 @@
-# TBS-SemAlign — 私有研究交接仓库
+# TBS-SemAlign
 
-服务器快照时间（UTC）：2026-10-21T05:15:27.457620+00:00。本仓库汇总宫颈细胞学 ROI 定位、分割、TBS 语义解释、DEC、MIL 对比及医生复核相关代码和可追溯产物。它是研究归档，不是临床诊断产品。
+## TBS-guided semantic alignment for interpretable cervical cytology
 
-## 目录
+TBS-SemAlign is a research framework for connecting case-level cervical cytology predictions with region-of-interest (ROI) evidence organized according to the Bethesda System (TBS). The implementation combines cell localization and segmentation, semantic representation learning, multiple-instance learning (MIL), and diagnosis–evidence compatibility (DEC) assessment. Structured reports associate each predicted diagnosis with selected ROIs, cell phenotypes, morphological evidence, and potential confounders.
 
-- `projects/TBSV6/`：原始定位、分割、语义模型、报告与医生复核平台源码快照。
-- `projects/TBSV6_DEC/`：DEC、等监督消融、多 MIL 同解释头、基础表征、跨来源与模型评审实验代码。
-- `experiments/`：已存在的实验摘要、配置、指标和状态；不能仅因文件存在就宣称实验完成。
-- `weights/checkpoints.json`：最终 TBSV6 主流程三个 best 权重的索引；二进制通过私有 Release 上传。
-- `physician_review/`：仅最终 200 份报告的初次与补充复核结构化标签。
-- `data_catalog/`：实际数据集、类别、切分统计；不包含原始图像。
-- `provenance/`：源文件校验和、病例复核原始记录校验和与脱敏字段说明。
+## Method overview
 
-## 阅读顺序
+1. **ROI localization and segmentation.** Localize candidate cells and delineate image regions for subsequent representation and morphological analysis.
+2. **TBS semantic modeling.** Organize ROI predictions into diagnostic categories, cell phenotypes, morphological evidence, and confounder-related concepts.
+3. **Case aggregation and DEC.** Aggregate ROI representations with MIL and evaluate diagnostic support, evidence sufficiency, and contradiction using the configured DEC formulation.
+4. **Evidence presentation.** Select ROIs and generate structured reports linking case predictions to local visual and semantic evidence.
 
-1. [实际数据集](docs/DATASETS.md)
-2. [医生复核口径与统计](docs/PHYSICIAN_REVIEW.md)
-3. [模型权重与获取状态](docs/WEIGHTS.md)
-4. [运行与复现边界](docs/REPRODUCIBILITY.md)
+The repository includes controlled semantic ablations, DEC component ablations, alternative MIL aggregators, representation comparisons, calibration analyses, and source-held-out evaluation implementations. Results are interpreted with their corresponding data partition, random seed, model configuration, and evaluation procedure.
 
-## 安全与研究边界
+## Repository structure
 
-- 仓库必须保持 Private。病例级内容仍是研究数据，不能直接改为公开。
-- 原项目、医生 Web、已复核数据和模型二进制没有被更改；整理在独立目录完成。
-- 登录密码、令牌、SSH 私钥、原始图像及未审查的第三方大模型权重不属于发布内容。
-- 仅做源码归档与语法检查，不宣称在无 GPU 环境完成了训练复现。
-- 历史项目 README/docs 保留当时方案；实际使用情况与本次统计以顶层 docs 和 provenance 为准。
-- 本次归档没有新增开源许可证；第三方代码/数据仍受各自许可约束。
+| Directory | Contents |
+|---|---|
+| [projects/TBSV6/](projects/TBSV6/) | ROI localization, segmentation, semantic modeling, report generation, and reader-review interface |
+| [projects/TBSV6_DEC/](projects/TBSV6_DEC/) | DEC, controlled ablations, MIL comparisons, representation experiments, and evaluation procedures |
+| [experiments/](experiments/) | Experiment configurations and quantitative results |
+| [weights/](weights/) | Model parameter index, inference configuration, and SHA-256 checksums |
+| [physician_review/](physician_review/) | Structured assessments of the 200-report reader-study cohort |
+| [data_catalog/](data_catalog/) | Dataset composition and source-by-class-by-partition distributions |
+| [provenance/](provenance/) | File checksums and links between research records and evaluation outputs |
+
+## Data and reader evaluation
+
+The dataset manifests contain records from **CCCID V2, RIVA, APCData, Mendeley LBC, and SIPaKMeD**. These sources support different diagnostic, localization, segmentation, or cell-phenotype tasks. Dataset composition, task roles, and partition definitions are described in [Datasets and evaluation cohorts](docs/DATASETS.md).
+
+The reader study comprises **200 reports**, with 50 reports in each of four categories: NILM, LSIL, HSIL, and SCC. Two readers provided initial and supplementary assessments, yielding 800 structured assessment records. The evaluation addresses local diagnostic support, evidence sufficiency, and contradictions. Report selection and endpoint definitions are specified in [Reader evaluation](docs/PHYSICIAN_REVIEW.md).
+
+## Model parameters
+
+The [model release](https://github.com/baxiaoyuan/TBS-SemAlign/releases/tag/tbsv6-final-20261021) provides the three TBSV6 main-pipeline checkpoints for ROI localization, segmentation, and semantic interpretation. Restoration paths, inference parameters, and checksums are provided in [Model parameters](docs/WEIGHTS.md).
+
+## Reproducibility
+
+See [Installation and experimental reproduction](docs/REPRODUCIBILITY.md) for environment setup and experiment entry points. The two implementations share the Python package name `tbsv6` and should be installed in separate environments. Comparisons should use matched partitions and the experiment-specific configurations.
+
+## Data access and responsible use
+
+Original microscopy images are obtained from their respective dataset providers and remain subject to the original data-use terms. Reader assessments are distributed as structured, de-identified research records; free-text comments and direct personal identifiers are excluded. This repository is intended for research and does not constitute a validated clinical diagnostic system.
