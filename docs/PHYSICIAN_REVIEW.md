@@ -1,21 +1,37 @@
-# 医生复核与补充复核
+# Reader evaluation
 
-本仓库仅含最终 200 份报告对应的结构化初次复核与补充复核记录：2 位医生 × 200 份报告 × 2 个复核阶段，共 800 个记录文件。医生代号 doctor1 / doctor2 不是公开真实身份。自由文本备注、时间戳、服务器绝对图像路径及潜在身份字段未发布。原始记录仍在服务器，未被覆盖。
+## Study material and assessments
 
-审计报告：200 份；独立 source_group_id：188 个；来源：`{"lbc": 185, "riva": 15}`。
+The reader evaluation consists of 200 cervical cytology reports, with 50 reports per diagnostic category. Two readers (doctor1 and doctor2) assessed each report in an initial and a supplementary stage. The dataset contains 400 initial and 400 supplementary assessment records.
 
-每个结果单元格依次为 Reader 1 / Reader 2 / 交集。交集不等于讨论后共识；支持性 ROI 也不必为同一个 ROI。
+Initial assessments address ROI-level diagnostic support and report attributes. Supplementary assessments include evidence sufficiency, contradictions, corrected cell types, morphological evidence, and confounder-related observations. Structured ratings are retained; free-text comments and direct personal identifiers are excluded.
 
-| 类别 | 报告数 | 至少一个支持ROI | 证据充分 | 严格操作性EQ |
+## Endpoints
+
+- **At least one supporting ROI:** at least one displayed ROI is assigned status = supports by the reader.
+- **Evidence sufficiency:** the supplementary assessment records evidence_sufficiency = sufficient.
+- **Operational evidence-qualified diagnosis (EQ):** the model prediction matches the reference diagnosis, evidence is sufficient, and contradiction_level is none or weak.
+
+The intersection requires both readers to meet the same report-level endpoint. It is not an adjudicated consensus, and the supporting ROI selected by each reader need not be identical. Reader 1, Reader 2, and the intersection are reported separately. Missing assessments are treated as unavailable rather than as negative observations.
+
+## Per-class results
+
+Each result cell lists **Reader 1 / Reader 2 / intersection**. The denominator is 50 reports per category; all initial and supplementary assessment records are available for this cohort.
+
+| Category | Reports | At least one supporting ROI | Evidence sufficient | Operational EQ |
 |---|---:|---|---|---|
 | NILM | 50 | 50/50 (100.0%) / 48/50 (96.0%) / 48/50 (96.0%) | 49/50 (98.0%) / 49/50 (98.0%) / 49/50 (98.0%) | 49/50 (98.0%) / 49/50 (98.0%) / 49/50 (98.0%) |
 | LSIL | 50 | 9/50 (18.0%) / 0/50 (0.0%) / 0/50 (0.0%) | 10/50 (20.0%) / 0/50 (0.0%) / 0/50 (0.0%) | 10/50 (20.0%) / 0/50 (0.0%) / 0/50 (0.0%) |
 | HSIL | 50 | 22/50 (44.0%) / 1/50 (2.0%) / 1/50 (2.0%) | 21/50 (42.0%) / 1/50 (2.0%) / 0/50 (0.0%) | 21/50 (42.0%) / 1/50 (2.0%) / 0/50 (0.0%) |
 | SCC | 50 | 34/50 (68.0%) / 9/50 (18.0%) / 9/50 (18.0%) | 30/50 (60.0%) / 3/50 (6.0%) / 3/50 (6.0%) | 28/50 (56.0%) / 3/50 (6.0%) / 3/50 (6.0%) |
 
-定义：支持率来自初次复核 ROI status=supports；充分率来自补充复核 evidence_sufficiency=sufficient；严格操作性 EQ 要求模型预测与参考标签一致、充分性通过且 contradiction_level 为 none 或 weak。未知/缺失值不当作阴性；summary.json 另列可用记录数。本指标不是病例分类准确率或已经验证的临床可用率。
+These endpoints assess the evidential properties of the selected reports. They are distinct from case-classification accuracy, clinical diagnostic performance, and model-internal compatibility scores. Selection criteria and source-group composition are described in [Datasets and evaluation cohorts](DATASETS.md).
 
-公开仓库或对外分享前仍需检查研究伦理、数据使用许可和医生同意；私有仓库本身不构成合规认证。
+## Data organization
 
+- physician_review/cohort_manifest.json: report identifiers, diagnostic categories, and source-group mappings.
+- physician_review/initial/doctor1/ and doctor2/: initial structured assessments.
+- physician_review/supplement/doctor1/ and doctor2/: supplementary structured assessments.
+- physician_review/summary.json: aggregate counts and assessment availability.
 
-早期版本报告、医生派生辅助训练/验证记录及其原始备注均不在本次上传范围。
+The included records are restricted to this 200-report cohort. Data access, secondary analyses, and redistribution remain subject to applicable research permissions and data-use terms.
