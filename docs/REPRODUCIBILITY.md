@@ -1,6 +1,8 @@
-# 运行与复现
+# Installation and experimental reproduction
 
-两个项目都使用 Python 包名 tbsv6，请分别建环境，不要在同一环境中同时以 editable 模式安装。原始数据必须按各项目配置重新准备；服务器上 DEC/data 原本链接到 TBSV6/data，Git 中不会复制这个绝对路径链接。
+## Environment setup
+
+Both implementations use the Python package name `tbsv6`. Install them in separate environments to avoid ambiguous imports. The following example selects the DEC implementation:
 
 ```bash
 cd projects/TBSV6_DEC
@@ -10,10 +12,24 @@ pip install -r requirements.txt
 pip install -e .
 ```
 
-GPU/CUDA/PyTorch 版本需按实际硬件选择，环境文件是历史配置而非跨机器锁定保证。先阅读 configs/train.yaml、docs/DATASET_PROTOCOL.md 和对应实验协议。
+Choose compatible Python, PyTorch, CUDA, and hardware versions for the selected experiment. Adapt dataset and result paths in the configuration to the execution environment. Original microscopy images must be obtained separately from their providers.
 
-主要入口可在 scripts/ 中按 train、evaluate、run_equal_supervision、mil_tbs、source_heldout、doctor、ai_report_audit 检索。原执行参数可能包含服务器绝对路径，迁移时需改为新环境路径；本归档不擅自改写历史训练配置来声称已复现。
+## Experimental workflow
 
-模型权重下载后按 weights/checkpoints.json 的 project/path 恢复到各项目相对目录，并校验 SHA-256。人工复核使用 physician_review 的结构化初次和补充标签；自由文本和原图不在仓库。医生监督训练须使用明确训练 split，不能将审计标签重新混入待评价模型。
+1. Prepare the dataset-specific records and source-group partitions using the data configuration.
+2. Select the model and experiment configuration, including the random seed, training budget, label availability, and checkpoint selection rule.
+3. Run the corresponding training or evaluation script from `scripts/`.
+4. Retain predictions, configurations, and metric outputs together for each experiment.
+5. Compare models only within matched evaluation protocols and report seed-level variation separately from sample-level uncertainty.
 
-如需启动复核 Web，请配置新的账号秘密，不使用源码中的历史默认凭据；研究归档不会启动服务或开放端口。
+Main implementation entry points include `run_pipeline.py`, `evaluate_all.py`, `materialize_rois.py`, and `generate_report_pool.py`. The DEC implementation additionally includes scripts for controlled semantic ablations, same-head MIL comparisons, source-held-out evaluation, calibration, and model-based report assessment. Check each script's command-line help and configuration before execution.
+
+## Models and reader assessments
+
+Restore the main-pipeline checkpoints using [Model parameters](WEIGHTS.md). Use the experiment-specific checkpoint and configuration when reproducing an ablation or comparison result.
+
+Reader-study outcomes are defined in [Reader evaluation](PHYSICIAN_REVIEW.md). Evaluation annotations and any auxiliary supervision must be assigned according to the corresponding experimental protocol; records used for model fitting or threshold calibration must be distinguished from evaluation records.
+
+## Research use
+
+The repository provides implementation, parameters, structured reader assessments, and experiment outputs. Reproduction of GPU-dependent training requires a compatible execution environment. Deployment of the reader interface requires separately configured authentication and data access controls.
