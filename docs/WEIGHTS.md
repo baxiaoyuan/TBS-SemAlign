@@ -10,7 +10,7 @@
 
 路径依据：TBSV6 的 evaluate_all.py、materialize_rois.py、calibrate_report_gate.py、generate_report_pool.py 所引用的主流程 checkpoint。这里只确认该主流程对应关系，不将这三个文件混同于论文所有 DEC 消融与三 seed 对比实验的独立权重。
 
-共 374.66 MiB。下载位置为私有仓库 Release `tbsv6-final-20261021`；完成状态及 SHA-256 见 `weights/checkpoints.json`。上传未核验前状态为 pending。
+共 374.66 MiB。下载位置为私有仓库 Release `tbsv6-final-20261021`；完成状态及 SHA-256 见 `weights/checkpoints.json`。三份权重已上传并完成 GitHub 端大小／状态校验；远端 SHA-256 可用时亦逐项核对。
 
 `inference_artifacts/` 另保存报告门控校准和 RIVA cross-fit 适配器的结构化推理参数，按 manifest.json 中 restore_to 恢复。它们不是新的医生复核记录，也不能证明模型训练与审计队列独立。
 

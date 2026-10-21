@@ -39,5 +39,35 @@
   "unique_trained_checkpoints": 3,
   "unique_trained_bytes": 392863608,
   "release_tag": "tbsv6-final-20261021",
-  "binary_upload_status": "pending"
+  "binary_upload_status": "complete",
+  "release_url": "https://github.com/baxiaoyuan/TBS-SemAlign/releases/tag/tbsv6-final-20261021",
+  "verified_assets": [
+    {
+      "asset": "TBSV6_segmenter_best.pt",
+      "size_bytes": 17716370,
+      "asset_id": 661467925,
+      "browser_download_url": "https://github.com/baxiaoyuan/TBS-SemAlign/releases/download/tbsv6-final-20261021/TBSV6_segmenter_best.pt",
+      "local_sha256": "3c5a96021763adc0a0782954c55acc9051d51afe48784b36446f95a9824a0426",
+      "github_digest": "sha256:3c5a96021763adc0a0782954c55acc9051d51afe48784b36446f95a9824a0426",
+      "verification": "github_sha256_and_size"
+    },
+    {
+      "asset": "TBSV6_locator_best.pt",
+      "size_bytes": 31307060,
+      "asset_id": 661467935,
+      "browser_download_url": "https://github.com/baxiaoyuan/TBS-SemAlign/releases/download/tbsv6-final-20261021/TBSV6_locator_best.pt",
+      "local_sha256": "0d605bac2b42c8837b066aa3b73586b2988682ba7dd9407702f0adeac3306812",
+      "github_digest": "sha256:0d605bac2b42c8837b066aa3b73586b2988682ba7dd9407702f0adeac3306812",
+      "verification": "github_sha256_and_size"
+    },
+    {
+      "asset": "TBSV6_semproto_best.pt",
+      "size_bytes": 343840178,
+      "asset_id": 661467942,
+      "browser_download_url": "https://github.com/baxiaoyuan/TBS-SemAlign/releases/download/tbsv6-final-20261021/TBSV6_semproto_best.pt",
+      "local_sha256": "06dc309c9a7e299ff1b4a545946534910eec4aba5fb28c9dca69cde3ca1cbdc3",
+      "github_digest": "sha256:06dc309c9a7e299ff1b4a545946534910eec4aba5fb28c9dca69cde3ca1cbdc3",
+      "verification": "github_sha256_and_size"
+    }
+  ]
 }
