@@ -1,0 +1,63 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "SCC_049",
+  "reviewer": "doctor2",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.49579623341560364,
+  "source_group_id": "lbc:image:3e64ca201878459f5d29",
+  "source_record_id": "lbc:3d4c8442d0e226f1cc1c",
+  "evidence_sufficiency": "insufficient",
+  "contradiction_level": "strong",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "non_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    }
+  ]
+}

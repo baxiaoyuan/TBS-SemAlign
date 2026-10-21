@@ -1,0 +1,5 @@
+schema_version: 1
+semalign:
+  dec:
+    margin: 0.0
+

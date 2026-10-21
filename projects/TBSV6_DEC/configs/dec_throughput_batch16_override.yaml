@@ -1,0 +1,5 @@
+schema_version: 1
+semalign:
+  # Same effective batch as batch_size old batch_size=4, accumulate_grad_batches=4.
+  batch_size: 16
+  accumulate_grad_batches: 1

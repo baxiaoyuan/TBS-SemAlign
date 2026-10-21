@@ -1,0 +1,63 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "NILM_040",
+  "reviewer": "doctor2",
+  "label": "NILM",
+  "model_prediction": "NILM",
+  "model_confidence": 0.9979169964790344,
+  "source_group_id": "lbc:image:40e7c3afd08b09b5f75f",
+  "source_record_id": "lbc:3dc249253b0b7c6e819e",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "inflammatory",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    }
+  ]
+}

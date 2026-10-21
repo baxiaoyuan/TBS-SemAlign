@@ -1,0 +1,112 @@
+schema_version: 1
+seed: 260854
+project_root: .
+experiment:
+  protocol: mil_tbs_same_explanation_head_v1
+  role: historical_internal_aggregator_controlled_comparison
+  config_resolution: common_plus_registered_lane_only
+  id: unresolved_lane
+  label: unresolved lane
+  algorithm_fidelity: unresolved
+data:
+  manifest: data/processed/manifests/eligible.jsonl
+  split_manifest: data/processed/manifests/splits.jsonl
+  doctor_roi_feedback: data/processed/doctor_reviews/roi_consensus.jsonl
+  roi_manifest: data/processed/rois/roi_manifest.jsonl
+  group_priority: [patient_id, slide_id, specimen_id, source_case_id]
+  exclude_conflict_groups_training: true
+  group_balance_sampling: true
+  positive_sampling_weights: {NILM: 1.0, LSIL: 2.5, HSIL: 2.75, SCC: 3.5}
+  dataset_diagnosis_sampling_weights:
+    cccid_v2: {NILM: 1.0, LSIL: 1.0, HSIL: 1.0, SCC: 1.0}
+    apcdata: {NILM: 0.75, LSIL: 3.0, HSIL: 2.5, SCC: 2.0}
+    riva: {NILM: 1.0, LSIL: 2.0, HSIL: 2.0, SCC: 3.0}
+    lbc: {NILM: 1.0, LSIL: 1.5, HSIL: 1.5, SCC: 3.0}
+runtime:
+  accelerator: cuda
+  devices: 1
+  precision: bf16
+  workers: 6
+  deterministic: true
+  compile: true
+semalign:
+  name: tbs_semproto
+  backbone: convnextv2_tiny.fcmae_ft_in22k_in1k
+  pretrained: true
+  embedding_dim: 384
+  semantic_head_mode: prototype
+  case_aggregator: unresolved
+  mil_clam_k_sample: 8
+  mil_clam_subtyping: true
+  mil_clam_instance_loss_weight: 0.3
+  mil_dsmil_dual_stream_loss_weight: 0.3
+  mil_conv_topk: 4
+  use_clinical_quality_gate: true
+  use_confounder_gate: true
+  use_diagnosis_prototypes: true
+  use_topk_case_evidence: true
+  case_prototype_weight: 0.0
+  use_grade_specialists: false
+  specialist_fusion: {high_grade: 0.0, scc: 0.0}
+  roi_per_field: 24
+  materialize_roi_count: 64
+  report_candidate_count: 64
+  report_roi_count: 6
+  initial_checkpoint: null
+  initial_checkpoint_strict: true
+  initial_checkpoint_allow_shape_mismatch: false
+  reset_seed_after_model_init: true
+  use_doctor_feedback: false
+  doctor_ranker_pretrain_epochs: 0
+  doctor_replay_weight: 0.0
+  doctor_confounder_replay_weight: 0.0
+  doctor_roi_diagnosis_replay_weight: 0.0
+  semantic_pretrain_epochs: 5
+  semantic_pretrain_roi_count: 4
+  epochs: 40
+  minimum_epochs: 15
+  early_stopping_patience: 12
+  batch_size: 4
+  accumulate_grad_batches: 4
+  learning_rate: 0.000025
+  backbone_learning_rate: 0.000003
+  weight_decay: 0.0001
+  label_smoothing: 0.03
+  case_class_weights: [1.0, 1.15, 1.30, 1.75]
+  roi_class_weights: [0.50, 2.00, 2.75, 4.50]
+  selection_metric: group_positive_mil_balanced_accuracy
+  group_aggregation: mean_probability
+  group_conflict_policy: exclude
+  diagnosis_screening_fusion_weight: 1.0
+  evaluation_checkpoint: best
+  save_last_checkpoint: false
+  weak_evidence_weight: 0.35
+  losses:
+    diagnosis: 1.0
+    binary: 0.30
+    positive_subtype: 1.25
+    roi_diagnosis: 1.0
+    phenotype: 0.50
+    evidence: 0.70
+    confounder: 0.50
+    clinical_ranker: 0.60
+    ordinal: 0.75
+    domain_adversarial: 0.05
+    high_grade: 0.0
+    scc: 0.0
+    prototype: 0.0
+    dec: 0.25
+  dec:
+    topk: 4
+    support_weight: 0.70
+    sufficiency_weight: 0.20
+    contradiction_weight: 0.10
+    margin: 0.15
+    diagnosis_focal_gamma: 0.0
+evaluation:
+  bootstrap_repetitions: 2000
+  confidence_level: 0.95
+  primary_metrics: [accuracy, balanced_accuracy, macro_f1, macro_auroc]
+  comparison_probability: unadjusted
+  tta_views: 1
+  historical_test_evaluated_after_freeze: true

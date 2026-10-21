@@ -1,0 +1,92 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "SCC_010",
+  "reviewer": "doctor1",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.9625409245491028,
+  "source_group_id": "lbc:image:35614563c87f24ed3b37",
+  "source_record_id": "lbc:377978997a2a6cb3fb81",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "non_epithelial"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "mucus_debris",
+        "out_of_focus"
+      ]
+    }
+  ]
+}

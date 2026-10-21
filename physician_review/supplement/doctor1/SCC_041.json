@@ -1,0 +1,81 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "SCC_041",
+  "reviewer": "doctor1",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.7659137845039368,
+  "source_group_id": "lbc:image:7ed50060841a2babe7f8",
+  "source_record_id": "lbc:8cb0bc9b4d5b039add00",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "basal_parabasal",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "metaplasia",
+        "out_of_focus"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "out_of_focus"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "coarse_chromatin"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "out_of_focus"
+      ]
+    }
+  ]
+}

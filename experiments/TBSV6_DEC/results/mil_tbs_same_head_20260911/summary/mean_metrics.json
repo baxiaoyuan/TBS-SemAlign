@@ -1,0 +1,52 @@
+[
+  {
+    "accuracy": 0.9224137931034484,
+    "balanced_accuracy": 0.9123944170608796,
+    "compatibility_accuracy": 0.896551724137931,
+    "lane": "mean_mil",
+    "macro_auroc": 0.987978051103337,
+    "macro_f1": 0.9026278834637339,
+    "rejection_rate": 0.4770114942528736,
+    "target_margin_mean": 0.42609078438998527
+  },
+  {
+    "accuracy": 0.9252873563218391,
+    "balanced_accuracy": 0.902054856920218,
+    "compatibility_accuracy": 0.8864942528735632,
+    "lane": "abmil",
+    "macro_auroc": 0.9846494998624018,
+    "macro_f1": 0.895832915041391,
+    "rejection_rate": 0.4813218390804597,
+    "target_margin_mean": 0.3903592079609128
+  },
+  {
+    "accuracy": 0.9339080459770114,
+    "balanced_accuracy": 0.9151729102769495,
+    "compatibility_accuracy": 0.8807471264367815,
+    "lane": "clam_style",
+    "macro_auroc": 0.9900236754985944,
+    "macro_f1": 0.9083060723563877,
+    "rejection_rate": 0.45545977011494254,
+    "target_margin_mean": 0.42724999158106325
+  },
+  {
+    "accuracy": 0.9224137931034483,
+    "balanced_accuracy": 0.9021126170758974,
+    "compatibility_accuracy": 0.882183908045977,
+    "lane": "dsmil_style",
+    "macro_auroc": 0.9858058429296204,
+    "macro_f1": 0.8950188199945138,
+    "rejection_rate": 0.5043103448275862,
+    "target_margin_mean": 0.4252118612466969
+  },
+  {
+    "accuracy": 0.9295977011494253,
+    "balanced_accuracy": 0.9134525765492718,
+    "compatibility_accuracy": 0.8836206896551725,
+    "lane": "conv_mil",
+    "macro_auroc": 0.9842814657978175,
+    "macro_f1": 0.9061335414699626,
+    "rejection_rate": 0.4640804597701149,
+    "target_margin_mean": 0.4036944399207448
+  }
+]

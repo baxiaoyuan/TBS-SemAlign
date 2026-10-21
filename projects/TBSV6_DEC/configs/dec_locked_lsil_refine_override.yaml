@@ -1,0 +1,26 @@
+schema_version: 1
+data:
+  positive_sampling_weights: {NILM: 1.0, LSIL: 3.5, HSIL: 2.75, SCC: 3.5}
+  dataset_diagnosis_sampling_weights:
+    cccid_v2: {NILM: 1.0, LSIL: 1.75, HSIL: 1.0, SCC: 1.0}
+    apcdata: {NILM: 0.75, LSIL: 4.0, HSIL: 2.5, SCC: 2.0}
+    riva: {NILM: 1.0, LSIL: 3.0, HSIL: 2.0, SCC: 3.0}
+    lbc: {NILM: 1.0, LSIL: 1.5, HSIL: 1.5, SCC: 3.0}
+semalign:
+  # This source checkpoint and every subsequent selection step use only the
+  # reduced training split plus the development validation split.
+  initial_checkpoint: /hy-tmp/TBS/TBSV6_DEC/results/locked_confirmation/domain_robust_positive_mil_refine_seed260857/checkpoint/best.pt
+  initial_checkpoint_strict: true
+  initial_checkpoint_allow_shape_mismatch: false
+  pretrained: false
+  semantic_pretrain_epochs: 0
+  epochs: 24
+  minimum_epochs: 10
+  early_stopping_patience: 8
+  learning_rate: 0.000010
+  backbone_learning_rate: 0.000001
+  case_class_weights: [1.0, 1.35, 1.30, 1.75]
+  selection_metric: group_positive_mil_balanced_accuracy
+  losses:
+    positive_subtype: 1.50
+    ordinal: 1.00

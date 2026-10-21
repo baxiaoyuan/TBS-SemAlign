@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "protocol_role": "historical_semantic_stage_generic_text_control",
+  "method": "OpenAI-CLIP-text-geometry anchored hierarchical alignment",
+  "seeds": [
+    260830,
+    260831,
+    260832
+  ],
+  "groups": 232,
+  "grouping": {
+    "unit": "group_id",
+    "conflict_policy": "exclude_entire_group_if_multiple_targets",
+    "excluded_conflicting_group_count": 3,
+    "excluded_conflicting_group_ids": [
+      "apcdata:specimen-inferred:28897",
+      "apcdata:specimen-inferred:335",
+      "apcdata:specimen-inferred:345"
+    ],
+    "excluded_conflicting_group_ids_sha256": "0a061814373680d44c32949499d8c83a6d59579822dbc40f3a6bbd449579e3aa",
+    "kept_group_target_sha256": "64ef823db03942cfb33a9d3b2a195ec9adc08bf76d5d01aaf393ac121a8d5f85"
+  },
+  "per_seed": [
+    {
+      "seed": 260830,
+      "accuracy": 0.9137931034482759,
+      "balanced_accuracy": 0.8949055936510038,
+      "macro_f1": 0.8859237324859165,
+      "macro_auroc": 0.9817472784373565
+    },
+    {
+      "seed": 260831,
+      "accuracy": 0.9353448275862069,
+      "balanced_accuracy": 0.9191101181615258,
+      "macro_f1": 0.9152520480645481,
+      "macro_auroc": 0.9855054111251529
+    },
+    {
+      "seed": 260832,
+      "accuracy": 0.9224137931034483,
+      "balanced_accuracy": 0.8941405997709547,
+      "macro_f1": 0.8898743723088939,
+      "macro_auroc": 0.9836751883614934
+    }
+  ],
+  "summary": {
+    "accuracy": {
+      "mean": 0.9238505747126436,
+      "sample_sd": 0.010847463269067121
+    },
+    "balanced_accuracy": {
+      "mean": 0.902718770527828,
+      "sample_sd": 0.014200475761243819
+    },
+    "macro_f1": {
+      "mean": 0.8970167176197862,
+      "sample_sd": 0.015915317969647028
+    },
+    "macro_auroc": {
+      "mean": 0.9836426259746677,
+      "sample_sd": 0.0018792779348855476
+    }
+  },
+  "artifact_sha256": {
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260830/checkpoint/best.pt": "fd37bfcc02727078750cfcef773cadd3cd6c7a52847f86bc20904e4919d128b0",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260830/test_dec_predictions.jsonl": "8ac8a3c1735a7172c43bdd3a9c54e175615960dff1000ed17fe4b8bcc66e39d1",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260830/test_raw_metrics.json": "9716b2b65041e2a72b24cc807ac8983b8b1d8d6d45f7a0673605a08ff9efbbf1",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260830/resolved_config.yaml": "6cd6db37d49baf236752588892f36bda32ea5c125d5844fdd120fc3dca58657b",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260831/checkpoint/best.pt": "968af3ae3502ffe6d35adc7ce924dcef2d8cfa20a437aca65539fe0412109958",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260831/test_dec_predictions.jsonl": "b9d2387614e518717af3f2281f2bdebfd56ef0fb630451a095801e7bb364cb76",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260831/test_raw_metrics.json": "58be461dfb733f6afc1e7d06a7f77c33338c79962e7f8fd383caa45e09f3a32d",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260831/resolved_config.yaml": "7c383c23a82718bc9aab8cedac8f094438e218aa6b59132ac1d352024414f818",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260832/checkpoint/best.pt": "4ac23d0ecf74fd8b16d921acd16d9fe43cf8a476efb7a20aee46f20e84c1c304",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260832/test_dec_predictions.jsonl": "0c283366d3fe78bb66e57cb562ea14a825f0fa1ace12ccdfa2641f7b4dc0db2c",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260832/test_raw_metrics.json": "2af61c9b85cbe689c5da5cb0aa493a29d4f6aa52e1e02593496bf5b82af225f0",
+    "/hy-tmp/TBS/TBSV6_DEC/results/generic_semantic_alignment_20260908/seed_260832/resolved_config.yaml": "e01ee5c99c38e56f3a50d71934cd91547e4cfb26625ec9d1395c2d2ddf6dfb37"
+  },
+  "clinical_evidence_validity": "not_evaluated"
+}

@@ -1,0 +1,9 @@
+{
+  "stage": "locator",
+  "best": {
+    "epoch": 9,
+    "train_loss": 1.3394868745598743,
+    "val_loss": 2.45943898737158,
+    "learning_rate": 0.00019685988695480669
+  }
+}

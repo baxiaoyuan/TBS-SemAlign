@@ -1,0 +1,33 @@
+schema_version: 1
+semalign:
+  initial_checkpoint: /hy-tmp/TBS/TBSV6_DEC/results/validation_only/domain_robust_seed260841/checkpoint/best.pt
+  initial_checkpoint_strict: false
+  use_grade_specialists: true
+  epochs: 25
+  minimum_epochs: 10
+  early_stopping_patience: 8
+  learning_rate: 0.00005
+  backbone_learning_rate: 0.000002
+  selection_metric: group_balanced_accuracy
+  diagnosis_screening_fusion_weight: 1.0
+  specialist_fusion:
+    high_grade: 0.5
+    scc: 0.75
+  losses:
+    diagnosis: 1.0
+    binary: 0.30
+    high_grade: 0.50
+    scc: 1.00
+    positive_subtype: 1.25
+    roi_diagnosis: 1.0
+    phenotype: 0.5
+    evidence: 0.7
+    confounder: 0.5
+    prototype: 0.0
+    dec: 0.25
+    ordinal: 0.75
+    clinical_ranker: 0.6
+    domain_adversarial: 0.05
+  dec:
+    high_grade_class_weights: [1.0, 2.0]
+    scc_class_weights: [1.0, 4.0]

@@ -1,0 +1,73 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "NILM_025",
+  "reviewer": "doctor1",
+  "label": "NILM",
+  "model_prediction": "NILM",
+  "model_confidence": 0.9985221028327942,
+  "source_group_id": "lbc:image:023948ecd0d49f08ba82",
+  "source_record_id": "lbc:fa44ddee5d29156c9ae9",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "mucus_debris"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "no",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "no",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "mucus_debris"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "cell_overlap"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "cell_overlap"
+      ]
+    }
+  ]
+}

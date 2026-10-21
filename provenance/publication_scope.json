@@ -1,0 +1,15 @@
+{
+  "repository": "baxiaoyuan/TBS-SemAlign",
+  "required_visibility": "private",
+  "physician_reports": 200,
+  "physician_record_files": 800,
+  "includes_early_reviews": false,
+  "includes_auxiliary_training_reviews": false,
+  "model_checkpoint_count": 3,
+  "checkpoint_scope": "TBSV6 main locator, segmenter and semproto best checkpoints",
+  "third_party_weight_binaries_included": false,
+  "raw_microscopy_images_included": false,
+  "free_text_review_notes_included": false,
+  "server_originals_modified": false,
+  "server_to_github_direct": true
+}

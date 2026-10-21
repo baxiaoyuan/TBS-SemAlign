@@ -1,0 +1,14 @@
+schema_version: 1
+semalign:
+  use_clinical_quality_gate: false
+  use_confounder_gate: false
+  use_diagnosis_prototypes: false
+  use_topk_case_evidence: false
+  losses:
+    roi_diagnosis: 0.0
+    phenotype: 0.0
+    evidence: 0.0
+    confounder: 0.0
+    prototype: 0.0
+    dec: 0.0
+    clinical_ranker: 0.0

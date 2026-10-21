@@ -1,0 +1,16 @@
+schema_version: 1
+experiment:
+  protocol: doctor_consensus_v2_auxiliary_training
+  role: matched_doctor_auxiliary_comparison
+  id: hierarchical_learned_prototypes_dec_doctor_consensus_v2
+  label: Hierarchical learned-prototype alignment + DEC + doctor consensus
+data:
+  doctor_roi_feedback: artifacts/doctor_feedback_20260912/roi_consensus.jsonl
+semalign:
+  use_doctor_feedback: true
+  doctor_ranker_pretrain_epochs: 0
+  doctor_replay_weight: 0.4
+  doctor_confounder_replay_weight: 0.0
+  doctor_roi_diagnosis_replay_weight: 0.5
+  doctor_phenotype_replay_weight: 0.5
+  doctor_evidence_replay_weight: 0.0

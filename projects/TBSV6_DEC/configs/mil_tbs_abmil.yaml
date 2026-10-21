@@ -1,0 +1,6 @@
+experiment:
+  id: abmil_tbs
+  label: ABMIL + identical TBS explanation head
+  algorithm_fidelity: standard_gated_attention_aggregator
+semalign:
+  case_aggregator: abmil

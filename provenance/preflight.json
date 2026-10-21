@@ -1,0 +1,14 @@
+{
+  "snapshot_utc": "2026-10-21T05:15:27.457620+00:00",
+  "code_files": 375,
+  "experiment_metadata_files": 595,
+  "physician_records": 800,
+  "redacted_source_files": [],
+  "python_syntax_errors": [],
+  "original_projects_modified": false,
+  "gpu_training_reproduced": false,
+  "github_upload_status": "pending",
+  "physician_scope": "final 200 reports only; initial and supplementary reviews by two readers",
+  "weight_scope": "TBSV6 main locator/segmenter/semproto best.pt only",
+  "excluded_staged_auxiliary_files": 5
+}

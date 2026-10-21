@@ -1,0 +1,44 @@
+{
+  "schema_version": "tbsv6_report_review_v1",
+  "report_id": "SCC_021",
+  "reviewer": "doctor2",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.9207779169082642,
+  "overview_readable": "yes",
+  "roi_coordinates_correct": "no",
+  "roi_nonoverlap": "yes",
+  "diagnosis_acceptable": "yes",
+  "epithelial_roi_count": "5",
+  "supporting_roi_count": "1",
+  "cell_semantics_correct": "partial",
+  "morphology_evidence_correct": "partial",
+  "review_conclusion": "usable_after_revision",
+  "revision": 2,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R2",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R3",
+      "status": "supports"
+    },
+    {
+      "roi_id": "R4",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R5",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R6",
+      "status": "does_not_support"
+    }
+  ]
+}

@@ -1,0 +1,2672 @@
+{
+  "snapshot_utc": "2026-10-21T05:15:27.457620+00:00",
+  "files": [
+    {
+      "path": "projects/TBSV6/.gitignore",
+      "source_sha256": "3993e4e0b8ac35e48fd21797e9af9ade1800d40e065c3289b539413023f86673",
+      "release_sha256": "3993e4e0b8ac35e48fd21797e9af9ade1800d40e065c3289b539413023f86673",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/README.md",
+      "source_sha256": "11f4e5f1c75b45a4e96e8f17a2ad42655d3790dbba64ba484428750ffbd7ae7a",
+      "release_sha256": "11f4e5f1c75b45a4e96e8f17a2ad42655d3790dbba64ba484428750ffbd7ae7a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/configs/ablations.yaml",
+      "source_sha256": "e1ebdec12ab7d95e1a93f6e09f7931a1eafadce80021b4609cd8038cdcfd4011",
+      "release_sha256": "e1ebdec12ab7d95e1a93f6e09f7931a1eafadce80021b4609cd8038cdcfd4011",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/configs/data_sources.yaml",
+      "source_sha256": "1abe2ee53d9d519fe1c0f2f9d373b882fa332208767bf0fae269e31912e339a1",
+      "release_sha256": "1abe2ee53d9d519fe1c0f2f9d373b882fa332208767bf0fae269e31912e339a1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/configs/evidence_ontology.yaml",
+      "source_sha256": "b4958d193dc9ff7a6f842332187105bd886168525677bded2928a7156d59143e",
+      "release_sha256": "b4958d193dc9ff7a6f842332187105bd886168525677bded2928a7156d59143e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/configs/quality_gate.yaml",
+      "source_sha256": "9b128533e9aa940b3d844896c8458a1cfdd0525a1ff51a960d336d8b11adc94a",
+      "release_sha256": "9b128533e9aa940b3d844896c8458a1cfdd0525a1ff51a960d336d8b11adc94a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/configs/train.yaml",
+      "source_sha256": "9e2d9c7311446f8c62cd274511c4a497cc818c6bc55894cf16c9487c45e7087e",
+      "release_sha256": "9e2d9c7311446f8c62cd274511c4a497cc818c6bc55894cf16c9487c45e7087e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/docs/DATASET_PROTOCOL.md",
+      "source_sha256": "31ec0a04c134571f347739f5b9e4bc94821ea0c91ee2d39a7ac907cd3e65b1f5",
+      "release_sha256": "31ec0a04c134571f347739f5b9e4bc94821ea0c91ee2d39a7ac907cd3e65b1f5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/docs/METRICS.md",
+      "source_sha256": "578b961aa2311d10384d94ef4a8fd64508015aacea5ae3e6e7237e482a0160b5",
+      "release_sha256": "578b961aa2311d10384d94ef4a8fd64508015aacea5ae3e6e7237e482a0160b5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/docs/SERVER_RUNBOOK.md",
+      "source_sha256": "81258d53780e6010d7f3d130760e018f270d0f85a3bc08a02eaefd0fe34eb531",
+      "release_sha256": "81258d53780e6010d7f3d130760e018f270d0f85a3bc08a02eaefd0fe34eb531",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/environment.yml",
+      "source_sha256": "b302baa5c2fe601e627044b2cf854a3c0061cf1f73fd5b83d792ebf18dc21120",
+      "release_sha256": "b302baa5c2fe601e627044b2cf854a3c0061cf1f73fd5b83d792ebf18dc21120",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/pyproject.toml",
+      "source_sha256": "11662e28cc0dac2c7b51f5445e10655b9345b7f21bb6ef7d77762bf54ba37d3e",
+      "release_sha256": "11662e28cc0dac2c7b51f5445e10655b9345b7f21bb6ef7d77762bf54ba37d3e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/requirements-dev.txt",
+      "source_sha256": "8333627e426ae4ad861e6cab7abc3532805e70a8e02b7e83534ff15cd93846ee",
+      "release_sha256": "8333627e426ae4ad861e6cab7abc3532805e70a8e02b7e83534ff15cd93846ee",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/requirements-web.txt",
+      "source_sha256": "1902ce6344a4c408896263708696e848b689f49ed8d91c78a334d0441108e401",
+      "release_sha256": "1902ce6344a4c408896263708696e848b689f49ed8d91c78a334d0441108e401",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/requirements.txt",
+      "source_sha256": "1e99c5253160cd72c1a3b5511908d65043592fd0e60f8267d667e84c0cb62bff",
+      "release_sha256": "1e99c5253160cd72c1a3b5511908d65043592fd0e60f8267d667e84c0cb62bff",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/audit_report_capacity.py",
+      "source_sha256": "cb411769bd607ad11efd46a4ec606a07bf49ecf78527ec6b73ba2cc58b48e07a",
+      "release_sha256": "cb411769bd607ad11efd46a4ec606a07bf49ecf78527ec6b73ba2cc58b48e07a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/bootstrap_china_mirrors.sh",
+      "source_sha256": "c9b1f56c3287bd6d28af6066ae09f8f9ea93249a4b07ce9d26eff9eb4b33ee3c",
+      "release_sha256": "c9b1f56c3287bd6d28af6066ae09f8f9ea93249a4b07ce9d26eff9eb4b33ee3c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/build_manifest.py",
+      "source_sha256": "e43ca6b75b1af023cd8fd16b2fab62ccfe51852a5bbde07a8ef3b3e0e5e145f0",
+      "release_sha256": "e43ca6b75b1af023cd8fd16b2fab62ccfe51852a5bbde07a8ef3b3e0e5e145f0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/calibrate_report_gate.py",
+      "source_sha256": "bbeac6eaf1cb20cce9d88a95dae13c525f69db15d090b38c9ebc212f793dacc8",
+      "release_sha256": "bbeac6eaf1cb20cce9d88a95dae13c525f69db15d090b38c9ebc212f793dacc8",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/check_environment.py",
+      "source_sha256": "8a8fb3bdeb6be4a5da8e4e4248f8f5c82b426206022eaf1cd68eb76f25d09e3f",
+      "release_sha256": "8a8fb3bdeb6be4a5da8e4e4248f8f5c82b426206022eaf1cd68eb76f25d09e3f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/download_datasets.py",
+      "source_sha256": "d8cff4bdf2964feaf8df8166b8d763d363b2793f7fdb084c99e1f2fd320313d1",
+      "release_sha256": "d8cff4bdf2964feaf8df8166b8d763d363b2793f7fdb084c99e1f2fd320313d1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/evaluate_ablation.py",
+      "source_sha256": "b00ae9ae422d00ed2b3e914df3f6dfa9e543bb78d16ecfde3ee6d7adaee0e06b",
+      "release_sha256": "b00ae9ae422d00ed2b3e914df3f6dfa9e543bb78d16ecfde3ee6d7adaee0e06b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/evaluate_all.py",
+      "source_sha256": "12d623325dd59a61dbf53e5d8ff8c5616a270be5aa6507b217d8660ed1388e2b",
+      "release_sha256": "12d623325dd59a61dbf53e5d8ff8c5616a270be5aa6507b217d8660ed1388e2b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/extract_archives.py",
+      "source_sha256": "8ee21cd22ae01a052cab71ea4c4cb1dcd5db857de90a94e415bf4587cbe2b392",
+      "release_sha256": "8ee21cd22ae01a052cab71ea4c4cb1dcd5db857de90a94e415bf4587cbe2b392",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/extract_riva_crossfit_features.py",
+      "source_sha256": "0dc006d07ddd27476fad21d42fd223e380c5b14fc06130491fbac70a602fae4b",
+      "release_sha256": "0dc006d07ddd27476fad21d42fd223e380c5b14fc06130491fbac70a602fae4b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/fetch_riva_annotations.py",
+      "source_sha256": "1c42a3bddc0c9131ca54af914f945f80390cd141264b0ad38596572af6becd48",
+      "release_sha256": "1c42a3bddc0c9131ca54af914f945f80390cd141264b0ad38596572af6becd48",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/generate_report_pool.py",
+      "source_sha256": "bd89245b00ef9bdccc3de716535bbcd7c9b98e9380a7798327e2356c7accdad4",
+      "release_sha256": "bd89245b00ef9bdccc3de716535bbcd7c9b98e9380a7798327e2356c7accdad4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/import_doctor_reviews.py",
+      "source_sha256": "7b9ee7298b4b6098cc462cdff782ba64570057e7753e4596bee1861ef62b8006",
+      "release_sha256": "7b9ee7298b4b6098cc462cdff782ba64570057e7753e4596bee1861ef62b8006",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/materialize_rois.py",
+      "source_sha256": "75f3fbe49875afec0c3ccee3951869eb9f0350c13915fd4abb69e5b2751a96dc",
+      "release_sha256": "75f3fbe49875afec0c3ccee3951869eb9f0350c13915fd4abb69e5b2751a96dc",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/register_manual_dataset.py",
+      "source_sha256": "1f756144397246d2c9a32906777c8836ad8d6e8cd16483cb3362a6ddd5e04791",
+      "release_sha256": "1f756144397246d2c9a32906777c8836ad8d6e8cd16483cb3362a6ddd5e04791",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/run_ablations.py",
+      "source_sha256": "a221527b2e250689bc6e91663e6170c30bbc2049bdf1db57cd890784e9849c4c",
+      "release_sha256": "a221527b2e250689bc6e91663e6170c30bbc2049bdf1db57cd890784e9849c4c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/run_pipeline.py",
+      "source_sha256": "863831dbdd9651ff41e6a809a53a87cb11bab9b265fa1b1294f0ec90878df6b6",
+      "release_sha256": "863831dbdd9651ff41e6a809a53a87cb11bab9b265fa1b1294f0ec90878df6b6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/run_quality_gate.py",
+      "source_sha256": "edd4f6d78cd9b8e8ab8b7eab1355a4de52af6e5d286c6ee6959a47cacc970310",
+      "release_sha256": "edd4f6d78cd9b8e8ab8b7eab1355a4de52af6e5d286c6ee6959a47cacc970310",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/serve_strict_report_review.py",
+      "source_sha256": "e74ac643e7064ff0e04f9ab06c33c1fd76530d83e0720d4f303b8a91833e96de",
+      "release_sha256": "e74ac643e7064ff0e04f9ab06c33c1fd76530d83e0720d4f303b8a91833e96de",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/smoke_test_review_web.py",
+      "source_sha256": "c8011d0cc812aaad6c375d91b756f9a191dc5e667910a7743693eb8a3e4bc536",
+      "release_sha256": "c8011d0cc812aaad6c375d91b756f9a191dc5e667910a7743693eb8a3e4bc536",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/split_manifest.py",
+      "source_sha256": "4d5e768ecfa3afc81de869b1d23e749f40c63c8e4543ce9427754bab07f0aab7",
+      "release_sha256": "4d5e768ecfa3afc81de869b1d23e749f40c63c8e4543ce9427754bab07f0aab7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/start_ablation_tmux.sh",
+      "source_sha256": "1b39b7c4a19e07d126b398946179d9ee1efffab89bd502d0602cae3ffaf2b95a",
+      "release_sha256": "1b39b7c4a19e07d126b398946179d9ee1efffab89bd502d0602cae3ffaf2b95a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/summarize_ablations.py",
+      "source_sha256": "5aefba67c69e60498054fe63a6d059b606fa37e0c1a40f3e64973ecc21d36c58",
+      "release_sha256": "5aefba67c69e60498054fe63a6d059b606fa37e0c1a40f3e64973ecc21d36c58",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/train_locator.py",
+      "source_sha256": "7e6ad4e815e2b1d4704a508bf162f2cda6c0b5ee3f8dd3ef7eac925ee7e38e20",
+      "release_sha256": "7e6ad4e815e2b1d4704a508bf162f2cda6c0b5ee3f8dd3ef7eac925ee7e38e20",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/train_riva_crossfit_adapters.py",
+      "source_sha256": "cf1b13046beabfb752d9195604a60fe898f153b975e2888c8a9f7b7610174680",
+      "release_sha256": "cf1b13046beabfb752d9195604a60fe898f153b975e2888c8a9f7b7610174680",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/train_segmenter.py",
+      "source_sha256": "c0c640e1d163cf734f26f89466875338a7f536422513e46a60b4317cf3b56f1b",
+      "release_sha256": "c0c640e1d163cf734f26f89466875338a7f536422513e46a60b4317cf3b56f1b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/train_semproto.py",
+      "source_sha256": "8ae8ff2c2c3b7d8a10330221fba137fd6044deda6e47dc9bd929d644f6544e36",
+      "release_sha256": "8ae8ff2c2c3b7d8a10330221fba137fd6044deda6e47dc9bd929d644f6544e36",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/scripts/validate_reference_style_reports.py",
+      "source_sha256": "a280e0a24bf7aeceb9682dca6b6f044d8593bae128c3b322aee449bfaf6a5af2",
+      "release_sha256": "a280e0a24bf7aeceb9682dca6b6f044d8593bae128c3b322aee449bfaf6a5af2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/__init__.py",
+      "source_sha256": "eabe50c1fa9138a8adfbacff4f5db18232b4f1cf37153bbf7d0f59d3d8f6d246",
+      "release_sha256": "eabe50c1fa9138a8adfbacff4f5db18232b4f1cf37153bbf7d0f59d3d8f6d246",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/config.py",
+      "source_sha256": "c936578f72ce5d265fe6c167acbe273bffc27bd43c6000991766e88c6a12f056",
+      "release_sha256": "c936578f72ce5d265fe6c167acbe273bffc27bd43c6000991766e88c6a12f056",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/constants.py",
+      "source_sha256": "ed34acf7b0bd3a63afd1aee87a0e021fdcbd8555e6fd4c76dce52940d09b18da",
+      "release_sha256": "ed34acf7b0bd3a63afd1aee87a0e021fdcbd8555e6fd4c76dce52940d09b18da",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/data/__init__.py",
+      "source_sha256": "2448d80580505602fc304ea5f02aab3bd28f67558fb7ad044fcc5bb0a3612d8b",
+      "release_sha256": "2448d80580505602fc304ea5f02aab3bd28f67558fb7ad044fcc5bb0a3612d8b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/data/datasets.py",
+      "source_sha256": "738a775f60c9466bace287265e6e544e5e009aafbf4b5f89baf3eb9c4a0575b8",
+      "release_sha256": "738a775f60c9466bace287265e6e544e5e009aafbf4b5f89baf3eb9c4a0575b8",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/data/doctor_feedback.py",
+      "source_sha256": "db1847dbb8978cd4fe89ccb5731e24a2bd6d9744ce68f02da56550b2af5796b0",
+      "release_sha256": "db1847dbb8978cd4fe89ccb5731e24a2bd6d9744ce68f02da56550b2af5796b0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/data/download.py",
+      "source_sha256": "60bf1a11195236e632c40ecdc23d9a60ce1ae4ac0581752c3d29513a71ea7546",
+      "release_sha256": "60bf1a11195236e632c40ecdc23d9a60ce1ae4ac0581752c3d29513a71ea7546",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/data/indexing.py",
+      "source_sha256": "2794847d84ba8ff28497be27f15d5eecab2fbcbbeea66a63e885051e713f8eb2",
+      "release_sha256": "2794847d84ba8ff28497be27f15d5eecab2fbcbbeea66a63e885051e713f8eb2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/data/quality.py",
+      "source_sha256": "76ffc50f8dcbced097c4bbb78c655e1c8babd37c58a145ef444fbd4ea37a316b",
+      "release_sha256": "76ffc50f8dcbced097c4bbb78c655e1c8babd37c58a145ef444fbd4ea37a316b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/data/schema.py",
+      "source_sha256": "660331d2f144831c9696d06ea89f4cfd2da69e2ca28bef74309dbcb5d722a9c4",
+      "release_sha256": "660331d2f144831c9696d06ea89f4cfd2da69e2ca28bef74309dbcb5d722a9c4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/data/splitting.py",
+      "source_sha256": "8db433df4899de2df0b15cc09c782af84bd61d62f4c3ad060a5bb1e80d9679fa",
+      "release_sha256": "8db433df4899de2df0b15cc09c782af84bd61d62f4c3ad060a5bb1e80d9679fa",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/evaluation/__init__.py",
+      "source_sha256": "1d916f5a0e7d9aec6e104993e9367ffad536fcc1bc0bb02419cad824a071958a",
+      "release_sha256": "1d916f5a0e7d9aec6e104993e9367ffad536fcc1bc0bb02419cad824a071958a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/evaluation/metrics.py",
+      "source_sha256": "52debe9a3dbb96b8969f9bc7227d1b31df1d0ce9ea37c600ad1c7429791bd08d",
+      "release_sha256": "52debe9a3dbb96b8969f9bc7227d1b31df1d0ce9ea37c600ad1c7429791bd08d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/evaluation/run.py",
+      "source_sha256": "64e88543fccabe7276434142f3fa960d6ba65e36e9185274be3cf1b61ea595f0",
+      "release_sha256": "64e88543fccabe7276434142f3fa960d6ba65e36e9185274be3cf1b61ea595f0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/explainability/__init__.py",
+      "source_sha256": "f570a193bbfdaf08a2fd4bc550b30fe61e36fe74825a089805c3d927cc6db320",
+      "release_sha256": "f570a193bbfdaf08a2fd4bc550b30fe61e36fe74825a089805c3d927cc6db320",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/explainability/morphometry.py",
+      "source_sha256": "81a15d50e813570f4752c57c069e34056d22a299ebb3691c4f01d248bdc87e11",
+      "release_sha256": "81a15d50e813570f4752c57c069e34056d22a299ebb3691c4f01d248bdc87e11",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/inference/__init__.py",
+      "source_sha256": "c649357291c8bb647e533a322f8963e02db8054203c5bc9e07cc147e17d1da6d",
+      "release_sha256": "c649357291c8bb647e533a322f8963e02db8054203c5bc9e07cc147e17d1da6d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/inference/materialize.py",
+      "source_sha256": "89ccec7aff1577bd17797d0fad07da066f473f7500cc9463bcb571ed49f20ca4",
+      "release_sha256": "89ccec7aff1577bd17797d0fad07da066f473f7500cc9463bcb571ed49f20ca4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/io.py",
+      "source_sha256": "a97be6faba03069c64da492b9bd7dc15dd665e1c48110f408642ccc44b2e0ccf",
+      "release_sha256": "a97be6faba03069c64da492b9bd7dc15dd665e1c48110f408642ccc44b2e0ccf",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/__init__.py",
+      "source_sha256": "41d1f55f47130a8cdfd99aa2177d3bd99da61fd7bcbac4762381e08512104bd1",
+      "release_sha256": "41d1f55f47130a8cdfd99aa2177d3bd99da61fd7bcbac4762381e08512104bd1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/blocks.py",
+      "source_sha256": "a312708da19cdc55ff1d859d43033cde69cb14bd70af4f72576fd28897927461",
+      "release_sha256": "a312708da19cdc55ff1d859d43033cde69cb14bd70af4f72576fd28897927461",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/diagnosis.py",
+      "source_sha256": "7f4bec6c7c8fc5bd72621042f82f1350fa370316cc81de3bf51ca9cf435b7b8c",
+      "release_sha256": "7f4bec6c7c8fc5bd72621042f82f1350fa370316cc81de3bf51ca9cf435b7b8c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/dual_scale_locator.py",
+      "source_sha256": "32c26c54ec27f59c1bc055161a6a1ffe65cbc5aaa554e6f2e6670c4b1bf43d83",
+      "release_sha256": "32c26c54ec27f59c1bc055161a6a1ffe65cbc5aaa554e6f2e6670c4b1bf43d83",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/factory.py",
+      "source_sha256": "c5ff2b1de773c72a4bab67b9088b5b4e2fb140f8cd037baebd11909c3e8c6bf3",
+      "release_sha256": "c5ff2b1de773c72a4bab67b9088b5b4e2fb140f8cd037baebd11909c3e8c6bf3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/instance_segmenter.py",
+      "source_sha256": "b079bb7c11fee4dbe0b7478829c745a9434f0ae37922efeba30296c74c3a13b0",
+      "release_sha256": "b079bb7c11fee4dbe0b7478829c745a9434f0ae37922efeba30296c74c3a13b0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/postprocess.py",
+      "source_sha256": "fa51198fd45a956359be2bc35509023e240d12556880f198e596eed31202f5bf",
+      "release_sha256": "fa51198fd45a956359be2bc35509023e240d12556880f198e596eed31202f5bf",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/riva_crossfit.py",
+      "source_sha256": "b472e84cc53f3eca584b42352c7ff2a6bd48d4bd7d1d1d379d587dce89cb0f7d",
+      "release_sha256": "b472e84cc53f3eca584b42352c7ff2a6bd48d4bd7d1d1d379d587dce89cb0f7d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/roi_selection.py",
+      "source_sha256": "9a5d39e20f57ef35683048992319ae18bb68681208ae4749d437c02dc1be4cf7",
+      "release_sha256": "9a5d39e20f57ef35683048992319ae18bb68681208ae4749d437c02dc1be4cf7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/models/semproto.py",
+      "source_sha256": "011380bb0a1bc6742f7aacf75784cf40bb2fe4849a5b027e5c5dab28b6571909",
+      "release_sha256": "011380bb0a1bc6742f7aacf75784cf40bb2fe4849a5b027e5c5dab28b6571909",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/reporting/__init__.py",
+      "source_sha256": "7dfea65ab878f624ec4fe9409dcc53da7b06dc7b82a0ab8fad55b7c75a13a503",
+      "release_sha256": "7dfea65ab878f624ec4fe9409dcc53da7b06dc7b82a0ab8fad55b7c75a13a503",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/reporting/calibration.py",
+      "source_sha256": "5603c131c75bd0bca9c98b20473a97b1e1fc05c90e42bd347f1173b5f0073428",
+      "release_sha256": "5603c131c75bd0bca9c98b20473a97b1e1fc05c90e42bd347f1173b5f0073428",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/reporting/generator.py",
+      "source_sha256": "aa7aa991b5ab3b31f33b40701f31de65f6500800dca81a799317fada4c8491d8",
+      "release_sha256": "aa7aa991b5ab3b31f33b40701f31de65f6500800dca81a799317fada4c8491d8",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/training/__init__.py",
+      "source_sha256": "aacc22186ee4976d308aab4edef2317907330bd786431cf2e0dfdb0b96e63980",
+      "release_sha256": "aacc22186ee4976d308aab4edef2317907330bd786431cf2e0dfdb0b96e63980",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/training/engine.py",
+      "source_sha256": "62ca938bbff95fe95c63579b6299520a7aee8ff8d2e9a748ad35aaba791cc213",
+      "release_sha256": "62ca938bbff95fe95c63579b6299520a7aee8ff8d2e9a748ad35aaba791cc213",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/training/losses.py",
+      "source_sha256": "af9932d8ace053d70bdc0972a1c4cbedef0ea2ebde834fe62983bc13e03522b6",
+      "release_sha256": "af9932d8ace053d70bdc0972a1c4cbedef0ea2ebde834fe62983bc13e03522b6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tbsv6/training/runtime.py",
+      "source_sha256": "46e3a6ea247ea2832cb944d3fd977734b2f54e833336e42667f902b20e77bf82",
+      "release_sha256": "46e3a6ea247ea2832cb944d3fd977734b2f54e833336e42667f902b20e77bf82",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_ablation_registry.py",
+      "source_sha256": "21c6407896f32c450518e2f65d7d5ef522be9442950875a03fc021ab6726eae1",
+      "release_sha256": "21c6407896f32c450518e2f65d7d5ef522be9442950875a03fc021ab6726eae1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_apcdata_indexing.py",
+      "source_sha256": "0a46060611d7df3e488b25331b51078a92dca7beec5747195109104a5b5cf90c",
+      "release_sha256": "0a46060611d7df3e488b25331b51078a92dca7beec5747195109104a5b5cf90c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_constants.py",
+      "source_sha256": "60bcebe940ed7cad7fdabb7643eb81bc7aa5dcc49458a8f58bf4f56ff8a2d910",
+      "release_sha256": "60bcebe940ed7cad7fdabb7643eb81bc7aa5dcc49458a8f58bf4f56ff8a2d910",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_crop_coordinates.py",
+      "source_sha256": "377f23cd641fcf0c526496b1e5f826b511acdab563f7f60b16713006a00ea946",
+      "release_sha256": "377f23cd641fcf0c526496b1e5f826b511acdab563f7f60b16713006a00ea946",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_diagnosis_probability.py",
+      "source_sha256": "84ab3ef89a84ffb77de5986cc6eadd71db31f5adb801bad14ecbe582ae874575",
+      "release_sha256": "84ab3ef89a84ffb77de5986cc6eadd71db31f5adb801bad14ecbe582ae874575",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_doctor_feedback.py",
+      "source_sha256": "26e859d973f01775c210718980cf951dd76bdbc257eadd953021bf646de24985",
+      "release_sha256": "26e859d973f01775c210718980cf951dd76bdbc257eadd953021bf646de24985",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_evaluation_runtime.py",
+      "source_sha256": "0d21ece301e0a5eca9f44522c6a017de125664bf64997105d07042e1fe60618a",
+      "release_sha256": "0d21ece301e0a5eca9f44522c6a017de125664bf64997105d07042e1fe60618a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_model_shapes.py",
+      "source_sha256": "15830895b79b629118fddae154eb53ab8832eb89659afb17e001b5f0d48f0a18",
+      "release_sha256": "15830895b79b629118fddae154eb53ab8832eb89659afb17e001b5f0d48f0a18",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_quality.py",
+      "source_sha256": "3036973b623534e31cfa5f1a72b70e66e7fc295529ceea3d70612be0f6220dc4",
+      "release_sha256": "3036973b623534e31cfa5f1a72b70e66e7fc295529ceea3d70612be0f6220dc4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_report_clinical_semantics.py",
+      "source_sha256": "babe6456879005840f6f76f039f6923a7661c3f7dc3884e5d25e62af86f17325",
+      "release_sha256": "babe6456879005840f6f76f039f6923a7661c3f7dc3884e5d25e62af86f17325",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_review_web_supplement.py",
+      "source_sha256": "557cb43397bf80e206daa60cd804d9e19e257878cbe0e207dbd1194ee1dc6dda",
+      "release_sha256": "557cb43397bf80e206daa60cd804d9e19e257878cbe0e207dbd1194ee1dc6dda",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_riva_crossfit.py",
+      "source_sha256": "8fb53f98f20dfa94ea10483e50b764ed0aef13f695cdd6c5a6d7dfdaa67dc771",
+      "release_sha256": "8fb53f98f20dfa94ea10483e50b764ed0aef13f695cdd6c5a6d7dfdaa67dc771",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_riva_indexing.py",
+      "source_sha256": "77f0680dae8e7e4396eac7cbbb6fd59ff2bb95fd49588275e43f14af865085e0",
+      "release_sha256": "77f0680dae8e7e4396eac7cbbb6fd59ff2bb95fd49588275e43f14af865085e0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_roi_selection.py",
+      "source_sha256": "81bd0de94b51854490d27dfb10b96ca11e3e36b6e9cd4f273566ce82fba8fcf9",
+      "release_sha256": "81bd0de94b51854490d27dfb10b96ca11e3e36b6e9cd4f273566ce82fba8fcf9",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6/tests/test_splitting.py",
+      "source_sha256": "92f2e12569e38103ea8c1aa720ff987b23c472adbc3db5feeceb8cd5175049b9",
+      "release_sha256": "92f2e12569e38103ea8c1aa720ff987b23c472adbc3db5feeceb8cd5175049b9",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/.gitignore",
+      "source_sha256": "3993e4e0b8ac35e48fd21797e9af9ade1800d40e065c3289b539413023f86673",
+      "release_sha256": "3993e4e0b8ac35e48fd21797e9af9ade1800d40e065c3289b539413023f86673",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/EXPERIMENT_PROTOCOL_2026-09-06.md",
+      "source_sha256": "be152872ac01cdde5b1bb72cc920fc78cb7f7b2625dba1a1a0076c99e9b7dee6",
+      "release_sha256": "be152872ac01cdde5b1bb72cc920fc78cb7f7b2625dba1a1a0076c99e9b7dee6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/FULL_DEC_TOP6_FEASIBILITY_2026-09-08.md",
+      "source_sha256": "8862e2ac6c24577feaf89981115899f0fd2edd38902e0aa8cbb072f615451665",
+      "release_sha256": "8862e2ac6c24577feaf89981115899f0fd2edd38902e0aa8cbb072f615451665",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/PAPER_TABLES_2026-09-06.md",
+      "source_sha256": "9fd943c46a6cf55d2bdc6c973b50cb5a420642a7d27233712a4f3cd9f0d0b805",
+      "release_sha256": "9fd943c46a6cf55d2bdc6c973b50cb5a420642a7d27233712a4f3cd9f0d0b805",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/README.md",
+      "source_sha256": "11f4e5f1c75b45a4e96e8f17a2ad42655d3790dbba64ba484428750ffbd7ae7a",
+      "release_sha256": "11f4e5f1c75b45a4e96e8f17a2ad42655d3790dbba64ba484428750ffbd7ae7a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/ablations.yaml",
+      "source_sha256": "e1ebdec12ab7d95e1a93f6e09f7931a1eafadce80021b4609cd8038cdcfd4011",
+      "release_sha256": "e1ebdec12ab7d95e1a93f6e09f7931a1eafadce80021b4609cd8038cdcfd4011",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/data_sources.yaml",
+      "source_sha256": "1abe2ee53d9d519fe1c0f2f9d373b882fa332208767bf0fae269e31912e339a1",
+      "release_sha256": "1abe2ee53d9d519fe1c0f2f9d373b882fa332208767bf0fae269e31912e339a1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_ablation_diagnosis_only_override.yaml",
+      "source_sha256": "45bbfd4404bd54c181af9efb277b002e4c82218f4d2c8c53dce1fb216eb70cd5",
+      "release_sha256": "45bbfd4404bd54c181af9efb277b002e4c82218f4d2c8c53dce1fb216eb70cd5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_ablation_no_contradiction_override.yaml",
+      "source_sha256": "da66a51053a9f8db0125105c045013b10681865366ee92053399124862a7aaab",
+      "release_sha256": "da66a51053a9f8db0125105c045013b10681865366ee92053399124862a7aaab",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_ablation_no_dec_override.yaml",
+      "source_sha256": "25c2ced4c06d84d16b0debac09608562f92e27360c437e0e0caf8b0ee3cc6155",
+      "release_sha256": "25c2ced4c06d84d16b0debac09608562f92e27360c437e0e0caf8b0ee3cc6155",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_ablation_no_sufficiency_override.yaml",
+      "source_sha256": "576a2ce3a78cbb1fa6fc02343215b9f285fead9ba1de96c3a951fa06f2cddb0e",
+      "release_sha256": "576a2ce3a78cbb1fa6fc02343215b9f285fead9ba1de96c3a951fa06f2cddb0e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_ablation_no_support_override.yaml",
+      "source_sha256": "ef8717460a1aba0451280f631b83cd72cb2115a8a0a8580d2ecf27a66361dd22",
+      "release_sha256": "ef8717460a1aba0451280f631b83cd72cb2115a8a0a8580d2ecf27a66361dd22",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_ablation_support_only_override.yaml",
+      "source_sha256": "b147989afb735f5c96d8ae719c8400088d01131c5f7a9e0a5e8eb7235e8d3a6b",
+      "release_sha256": "b147989afb735f5c96d8ae719c8400088d01131c5f7a9e0a5e8eb7235e8d3a6b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_ablation_zero_margin_override.yaml",
+      "source_sha256": "41b0f280de6c3b8f8b5bc33a135ac395d17527e1eaaaf37bd3f3145cf09603a1",
+      "release_sha256": "41b0f280de6c3b8f8b5bc33a135ac395d17527e1eaaaf37bd3f3145cf09603a1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_balanced_override.yaml",
+      "source_sha256": "31499e2378a5c1734df4e54299e51b860e4dba3f806d1d6dc5bb95e9f609a185",
+      "release_sha256": "31499e2378a5c1734df4e54299e51b860e4dba3f806d1d6dc5bb95e9f609a185",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_balanced_softmax_override.yaml",
+      "source_sha256": "2757ef959b4ee3eefd338248241a655761472e364ece2bd938d41fc6448fe8f9",
+      "release_sha256": "2757ef959b4ee3eefd338248241a655761472e364ece2bd938d41fc6448fe8f9",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_binary_rescue_override.yaml",
+      "source_sha256": "93d100e6baa3fa9a123d521396b40e63ce8c6aeebd86c5e0d65e161cc6038297",
+      "release_sha256": "93d100e6baa3fa9a123d521396b40e63ce8c6aeebd86c5e0d65e161cc6038297",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_convnextv2_base_override.yaml",
+      "source_sha256": "2f27814774d670576e32daf5e49cd7d41971dcec5b59cabc74091199de7f53d2",
+      "release_sha256": "2f27814774d670576e32daf5e49cd7d41971dcec5b59cabc74091199de7f53d2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_domain_robust_head_override.yaml",
+      "source_sha256": "55c3c1d4af9611760aab6bc134e467c5e97c51aa6c8c8e5c26787346d9fd81d5",
+      "release_sha256": "55c3c1d4af9611760aab6bc134e467c5e97c51aa6c8c8e5c26787346d9fd81d5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_domain_robust_override.yaml",
+      "source_sha256": "d40aef3876ef0e659dff6497f256e80630c3b4f7e715e449652cb653e1bb0fb6",
+      "release_sha256": "d40aef3876ef0e659dff6497f256e80630c3b4f7e715e449652cb653e1bb0fb6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_efficientnetv2_s_override.yaml",
+      "source_sha256": "99a59ae9ae8f5b7d3fcca5efcbf89c10e8a7a310bc8571c218c4cad4448aa733",
+      "release_sha256": "99a59ae9ae8f5b7d3fcca5efcbf89c10e8a7a310bc8571c218c4cad4448aa733",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_evidence_validity_common_override.yaml",
+      "source_sha256": "fda1c203d2e806686761fe79db2da724fcb01d52808d95008c8a10f5d51be07b",
+      "release_sha256": "fda1c203d2e806686761fe79db2da724fcb01d52808d95008c8a10f5d51be07b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_evidence_validity_suite.yaml",
+      "source_sha256": "8a98114f24734aebc79077bc27bfdb12bfb1a8448ed52c97c63ed482ada91a92",
+      "release_sha256": "8a98114f24734aebc79077bc27bfdb12bfb1a8448ed52c97c63ed482ada91a92",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_final_refit_override.yaml",
+      "source_sha256": "c914a6c73c4cf78fdba9e8e8d7b50f9022812f9415323fd8395d416791512636",
+      "release_sha256": "c914a6c73c4cf78fdba9e8e8d7b50f9022812f9415323fd8395d416791512636",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_finetune_override.yaml",
+      "source_sha256": "294db67388e78712eb03dc95d4e0fb28ef2c1ebbd33b5e0ed93336e3b1b889a0",
+      "release_sha256": "294db67388e78712eb03dc95d4e0fb28ef2c1ebbd33b5e0ed93336e3b1b889a0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_grade_specialist_override.yaml",
+      "source_sha256": "5750eb7c0dc623f2629fed8af1b0b4c4a640fc410112a382da5dfb5a43e382b6",
+      "release_sha256": "5750eb7c0dc623f2629fed8af1b0b4c4a640fc410112a382da5dfb5a43e382b6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_grade_specialist_pretrain_override.yaml",
+      "source_sha256": "2deebdb0001b16819a93642bd580e470d789bebf23515c8b8de54f96cd1c8476",
+      "release_sha256": "2deebdb0001b16819a93642bd580e470d789bebf23515c8b8de54f96cd1c8476",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_group_balanced_final_refit_override.yaml",
+      "source_sha256": "8bf0a161b0bc1c40cb2764eab42e2f9df7b3c1de20bf763d3d61178044206d73",
+      "release_sha256": "8bf0a161b0bc1c40cb2764eab42e2f9df7b3c1de20bf763d3d61178044206d73",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_group_balanced_override.yaml",
+      "source_sha256": "15acc9964e7cb82e7ce430f6e1374e9a1e220aad1836123d0a2c978658871e0d",
+      "release_sha256": "15acc9964e7cb82e7ce430f6e1374e9a1e220aad1836123d0a2c978658871e0d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_hard_scc_override.yaml",
+      "source_sha256": "2ff080b2c434b93ee8aa1cf378c20e970bed5be4644906bec04003aff19355e7",
+      "release_sha256": "2ff080b2c434b93ee8aa1cf378c20e970bed5be4644906bec04003aff19355e7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_locked_confirmation_override.yaml",
+      "source_sha256": "2d6fb86d17669df2aeffc28f9e0ed9aec4b3a4ac3fea5cd6578bdbaabd82932b",
+      "release_sha256": "2d6fb86d17669df2aeffc28f9e0ed9aec4b3a4ac3fea5cd6578bdbaabd82932b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_locked_lsil_refine_override.yaml",
+      "source_sha256": "8bc64a6c964a27da3642ac35496bc1f537b82ed0769aa4c5e16140efa6e4f974",
+      "release_sha256": "8bc64a6c964a27da3642ac35496bc1f537b82ed0769aa4c5e16140efa6e4f974",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_locked_refine_seed260854_override.yaml",
+      "source_sha256": "14330028a2a76b42c479664f08d6386ab0071ba823e90dc9fd0f8ac2821233a2",
+      "release_sha256": "14330028a2a76b42c479664f08d6386ab0071ba823e90dc9fd0f8ac2821233a2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_macro_select_override.yaml",
+      "source_sha256": "01cf69d9af5408153ecebc94d44b04c5132f4b378b3c73fddb91868efab01711",
+      "release_sha256": "01cf69d9af5408153ecebc94d44b04c5132f4b378b3c73fddb91868efab01711",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_ordinal_scc_override.yaml",
+      "source_sha256": "d46a76f9049024d311d212783a3c83bb036980ecbc9413df474f8168def772dd",
+      "release_sha256": "d46a76f9049024d311d212783a3c83bb036980ecbc9413df474f8168def772dd",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_positive_mil_select_override.yaml",
+      "source_sha256": "82414aae1616c2073541646b55ff787e9769a15164f4eeabd44f9a85f847011b",
+      "release_sha256": "82414aae1616c2073541646b55ff787e9769a15164f4eeabd44f9a85f847011b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_support_prioritized_balanced_override.yaml",
+      "source_sha256": "a6de4a5bd565762c319260388bfa7b076c4a9f3c8e80d70c6aca4ad4537b07cf",
+      "release_sha256": "a6de4a5bd565762c319260388bfa7b076c4a9f3c8e80d70c6aca4ad4537b07cf",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/dec_throughput_batch16_override.yaml",
+      "source_sha256": "7bcacd82c3d004c2d7fc4fa1d917387adda4a9fb2c7da38e240191f01debe880",
+      "release_sha256": "7bcacd82c3d004c2d7fc4fa1d917387adda4a9fb2c7da38e240191f01debe880",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/doctor_consensus_v2_override.yaml",
+      "source_sha256": "4ef85792894063335ee4a157d79060f6dc53cbf6e904c97eef20b1c2971cd950",
+      "release_sha256": "4ef85792894063335ee4a157d79060f6dc53cbf6e904c97eef20b1c2971cd950",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/equal_supervision_flat_multitask_independent.yaml",
+      "source_sha256": "15a6ad0346cc5f70bdace9de20f3d8b768c338293df4e2223cca9f49d2a8d53b",
+      "release_sha256": "15a6ad0346cc5f70bdace9de20f3d8b768c338293df4e2223cca9f49d2a8d53b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/equal_supervision_hierarchical_independent_heads.yaml",
+      "source_sha256": "7b0de1aefb311a95025ee53f19910db3a61846929ead42ca8d69f55fdaf7973f",
+      "release_sha256": "7b0de1aefb311a95025ee53f19910db3a61846929ead42ca8d69f55fdaf7973f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/equal_supervision_hierarchical_learned_prototypes.yaml",
+      "source_sha256": "0ba2f3e5ad53f4440bd2e15c4ea0517b68dbae26af6efaa1d7445d78ad3f5874",
+      "release_sha256": "0ba2f3e5ad53f4440bd2e15c4ea0517b68dbae26af6efaa1d7445d78ad3f5874",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/equal_supervision_hierarchical_learned_prototypes_dec.yaml",
+      "source_sha256": "07faf28934b82796238536babbbc37b11fc42d075217125e429981373a89326b",
+      "release_sha256": "07faf28934b82796238536babbbc37b11fc42d075217125e429981373a89326b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/evidence_ontology.yaml",
+      "source_sha256": "b4958d193dc9ff7a6f842332187105bd886168525677bded2928a7156d59143e",
+      "release_sha256": "b4958d193dc9ff7a6f842332187105bd886168525677bded2928a7156d59143e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/generic_semantic_alignment_openai_clip_override.yaml",
+      "source_sha256": "3288abfd7e15a3e0e35a56957a5edd82d07a776683d3a4525aadb4b8ca1869c5",
+      "release_sha256": "3288abfd7e15a3e0e35a56957a5edd82d07a776683d3a4525aadb4b8ca1869c5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/generic_semantic_prompts_openai_clip_v1.yaml",
+      "source_sha256": "8dae0ab2369b5c4c4876ed78b002327d0f43551ec19cfc51eee513612c7b00e3",
+      "release_sha256": "8dae0ab2369b5c4c4876ed78b002327d0f43551ec19cfc51eee513612c7b00e3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison.yaml",
+      "source_sha256": "2675abbef16db8fbde6622e91f14f87233658b0a553b9e7bdf585b31b1a6c2c9",
+      "release_sha256": "2675abbef16db8fbde6622e91f14f87233658b0a553b9e7bdf585b31b1a6c2c9",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison_dsmil.yaml",
+      "source_sha256": "ab54d359de4cb5dd99f77321f9b552ba44ca0b42298b4a3744fa197e2825c620",
+      "release_sha256": "ab54d359de4cb5dd99f77321f9b552ba44ca0b42298b4a3744fa197e2825c620",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison_midnight.yaml",
+      "source_sha256": "ea64749e9d77f5693eede48513f97ac740d39beb80b7bbf948e396396868afba",
+      "release_sha256": "ea64749e9d77f5693eede48513f97ac740d39beb80b7bbf948e396396868afba",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison_moozy.yaml",
+      "source_sha256": "2db85e7d71f9d451a321564fa538ebe15e6c236e253fbcfdcd8560a6154d6ff5",
+      "release_sha256": "2db85e7d71f9d451a321564fa538ebe15e6c236e253fbcfdcd8560a6154d6ff5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison_moozy_lunit.yaml",
+      "source_sha256": "5bcf690605c122149481165057f957a9e3bde9f3310610e3bb5efd48c5e69be6",
+      "release_sha256": "5bcf690605c122149481165057f957a9e3bde9f3310610e3bb5efd48c5e69be6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison_phikon_v2.yaml",
+      "source_sha256": "359ec1732d066628018d321dcb498f8254c18a2edc9ef388e044859b4d636d61",
+      "release_sha256": "359ec1732d066628018d321dcb498f8254c18a2edc9ef388e044859b4d636d61",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison_plip.yaml",
+      "source_sha256": "71e202544ea9ac405de03f1b79cb893d9b08327a56eaaa588a985d3ca8ff7bb2",
+      "release_sha256": "71e202544ea9ac405de03f1b79cb893d9b08327a56eaaa588a985d3ca8ff7bb2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison_unicas.yaml",
+      "source_sha256": "5fd8d47ad95079f69981961e615d6d753577efbcf1abf007d947d3d896e8a859",
+      "release_sha256": "5fd8d47ad95079f69981961e615d6d753577efbcf1abf007d947d3d896e8a859",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_comparison_unicas_multi_aggregator.yaml",
+      "source_sha256": "279e846cff7015f5359f89b60d85fe1b75f82e09010baee4e3ca4f4962e2f4cd",
+      "release_sha256": "279e846cff7015f5359f89b60d85fe1b75f82e09010baee4e3ca4f4962e2f4cd",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_tbs_abmil.yaml",
+      "source_sha256": "32f8da1ab6839e304b79cce5a42da48eca9b87aa7a3565eb1eb168cf7e7df4f4",
+      "release_sha256": "32f8da1ab6839e304b79cce5a42da48eca9b87aa7a3565eb1eb168cf7e7df4f4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_tbs_clam_style.yaml",
+      "source_sha256": "3bab37bf8a015e751dfdaba0ebe9fcf3946c7446dee64e2ec1e9f04b72b215fb",
+      "release_sha256": "3bab37bf8a015e751dfdaba0ebe9fcf3946c7446dee64e2ec1e9f04b72b215fb",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_tbs_conv_mil.yaml",
+      "source_sha256": "26d53435865a5f863e41cf93c25e3c49b4e6ef80eaf8120c3b45dde06a361622",
+      "release_sha256": "26d53435865a5f863e41cf93c25e3c49b4e6ef80eaf8120c3b45dde06a361622",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_tbs_dsmil_style.yaml",
+      "source_sha256": "01ab32f07de766051dd2b385f7415a22ed4e167f6e1d520c9863df99e840f871",
+      "release_sha256": "01ab32f07de766051dd2b385f7415a22ed4e167f6e1d520c9863df99e840f871",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_tbs_mean_mil.yaml",
+      "source_sha256": "070fd5e56cd1db06f40ca00df31eb52bda65f22852f8496730bf9786a01f9876",
+      "release_sha256": "070fd5e56cd1db06f40ca00df31eb52bda65f22852f8496730bf9786a01f9876",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/mil_tbs_same_head_common.yaml",
+      "source_sha256": "ce246ae73f4c7f1ca9fab939c71a461743a656efa5c25980cb8e86fc4690c1c7",
+      "release_sha256": "ce246ae73f4c7f1ca9fab939c71a461743a656efa5c25980cb8e86fc4690c1c7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/quality_gate.yaml",
+      "source_sha256": "9b128533e9aa940b3d844896c8458a1cfdd0525a1ff51a960d336d8b11adc94a",
+      "release_sha256": "9b128533e9aa940b3d844896c8458a1cfdd0525a1ff51a960d336d8b11adc94a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/source_heldout_fixed_roi.yaml",
+      "source_sha256": "fee7053f8225487ce0c62d2c173124a2ff4ebdebb7eec90bf3f1e65c1b113c0a",
+      "release_sha256": "fee7053f8225487ce0c62d2c173124a2ff4ebdebb7eec90bf3f1e65c1b113c0a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/source_heldout_fixed_roi_unweighted.yaml",
+      "source_sha256": "76f196349e9b42e5822858a619f7b6743d65c5a147e46153d6e5b5eb6fbc3c8f",
+      "release_sha256": "76f196349e9b42e5822858a619f7b6743d65c5a147e46153d6e5b5eb6fbc3c8f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/train.yaml",
+      "source_sha256": "9e2d9c7311446f8c62cd274511c4a497cc818c6bc55894cf16c9487c45e7087e",
+      "release_sha256": "9e2d9c7311446f8c62cd274511c4a497cc818c6bc55894cf16c9487c45e7087e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/DATASET_PROTOCOL.md",
+      "source_sha256": "31ec0a04c134571f347739f5b9e4bc94821ea0c91ee2d39a7ac907cd3e65b1f5",
+      "release_sha256": "31ec0a04c134571f347739f5b9e4bc94821ea0c91ee2d39a7ac907cd3e65b1f5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/DEC_EVIDENCE_VALIDITY_PROTOCOL.md",
+      "source_sha256": "a63885b9f53b88400ac31275ed286e3c808853f6dac3b3a55ae9fa6454c81741",
+      "release_sha256": "a63885b9f53b88400ac31275ed286e3c808853f6dac3b3a55ae9fa6454c81741",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/DEC_SUPPORT_PRIORITIZED_REWEIGHTING_20260915.md",
+      "source_sha256": "f7e04807a8a1fb5eff87bcecbc41c5d04a048c7f32b05c8ec4e2361bda35bbfc",
+      "release_sha256": "f7e04807a8a1fb5eff87bcecbc41c5d04a048c7f32b05c8ec4e2361bda35bbfc",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/DOCTOR_CONSENSUS_V2_PROTOCOL.md",
+      "source_sha256": "d842d9df261fd58b82f8f41171146a804a56d75e472f63226ed4d82e47acc2cc",
+      "release_sha256": "d842d9df261fd58b82f8f41171146a804a56d75e472f63226ed4d82e47acc2cc",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/DSMIL_COMPARISON_PROTOCOL.md",
+      "source_sha256": "2b70b89c88259fe56ea2ab23047f94d0531d718220963c328c3cfb154e809021",
+      "release_sha256": "2b70b89c88259fe56ea2ab23047f94d0531d718220963c328c3cfb154e809021",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/EQUAL_SUPERVISION_PROTOCOL.md",
+      "source_sha256": "426e203d40acddc881342e20b5cc9734736951ddc13699504937f6ef3e909c62",
+      "release_sha256": "426e203d40acddc881342e20b5cc9734736951ddc13699504937f6ef3e909c62",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/GENERIC_SEMANTIC_ALIGNMENT_PROTOCOL.md",
+      "source_sha256": "5d0f6b001f340e8e3f21f93e734c68a8f2c721b46f31e687427c6ef4a9445503",
+      "release_sha256": "5d0f6b001f340e8e3f21f93e734c68a8f2c721b46f31e687427c6ef4a9445503",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/METRICS.md",
+      "source_sha256": "578b961aa2311d10384d94ef4a8fd64508015aacea5ae3e6e7237e482a0160b5",
+      "release_sha256": "578b961aa2311d10384d94ef4a8fd64508015aacea5ae3e6e7237e482a0160b5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/MIL_TBS_SAME_HEAD_PROTOCOL.md",
+      "source_sha256": "87a3a4e7afdd4e36242bfe99f5fc3f9600083f632ca2c1cede394e1d5c4c1e71",
+      "release_sha256": "87a3a4e7afdd4e36242bfe99f5fc3f9600083f632ca2c1cede394e1d5c4c1e71",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/SERVER_RUNBOOK.md",
+      "source_sha256": "81258d53780e6010d7f3d130760e018f270d0f85a3bc08a02eaefd0fe34eb531",
+      "release_sha256": "81258d53780e6010d7f3d130760e018f270d0f85a3bc08a02eaefd0fe34eb531",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/SOURCE_HELDOUT_PROTOCOL.md",
+      "source_sha256": "18123a5e17cafd7475ddf9feecff9001946c1d3bc4dec17a9646f26c8adf1804",
+      "release_sha256": "18123a5e17cafd7475ddf9feecff9001946c1d3bc4dec17a9646f26c8adf1804",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/UNICAS_FIXED_FEATURE_PROTOCOL.md",
+      "source_sha256": "03593c1f9c0071ce840b407386de9ef8329538503291595bb6bbe26911a71d3e",
+      "release_sha256": "03593c1f9c0071ce840b407386de9ef8329538503291595bb6bbe26911a71d3e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/environment.yml",
+      "source_sha256": "b302baa5c2fe601e627044b2cf854a3c0061cf1f73fd5b83d792ebf18dc21120",
+      "release_sha256": "b302baa5c2fe601e627044b2cf854a3c0061cf1f73fd5b83d792ebf18dc21120",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/pyproject.toml",
+      "source_sha256": "11662e28cc0dac2c7b51f5445e10655b9345b7f21bb6ef7d77762bf54ba37d3e",
+      "release_sha256": "11662e28cc0dac2c7b51f5445e10655b9345b7f21bb6ef7d77762bf54ba37d3e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/requirements-dev.txt",
+      "source_sha256": "8333627e426ae4ad861e6cab7abc3532805e70a8e02b7e83534ff15cd93846ee",
+      "release_sha256": "8333627e426ae4ad861e6cab7abc3532805e70a8e02b7e83534ff15cd93846ee",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/requirements-web.txt",
+      "source_sha256": "1902ce6344a4c408896263708696e848b689f49ed8d91c78a334d0441108e401",
+      "release_sha256": "1902ce6344a4c408896263708696e848b689f49ed8d91c78a334d0441108e401",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/requirements.txt",
+      "source_sha256": "1e99c5253160cd72c1a3b5511908d65043592fd0e60f8267d667e84c0cb62bff",
+      "release_sha256": "1e99c5253160cd72c1a3b5511908d65043592fd0e60f8267d667e84c0cb62bff",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/ai_mcq_status_20260919.py",
+      "source_sha256": "8d115d4a122d08f9d594e505f0c5235d621becd90b34efe0474d2bcd3ee01068",
+      "release_sha256": "8d115d4a122d08f9d594e505f0c5235d621becd90b34efe0474d2bcd3ee01068",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/apply_domain_bias_calibrator.py",
+      "source_sha256": "a4d4555650fbf4e14f1b2a0bea84e01d855dfa2fa50192631ab0031fc1095cd5",
+      "release_sha256": "a4d4555650fbf4e14f1b2a0bea84e01d855dfa2fa50192631ab0031fc1095cd5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/audit_equal_supervision_configs.py",
+      "source_sha256": "bb2b8ce66d812f372336e33e24dc5a8b77b3b89058a6a1f92f7cad872bbe1c5d",
+      "release_sha256": "bb2b8ce66d812f372336e33e24dc5a8b77b3b89058a6a1f92f7cad872bbe1c5d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/audit_mil_feature_cache.py",
+      "source_sha256": "3825dce68927c06cf8820cb2efa929af69facfdc0cb7e280e394504c1dfc42c8",
+      "release_sha256": "3825dce68927c06cf8820cb2efa929af69facfdc0cb7e280e394504c1dfc42c8",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/audit_report_capacity.py",
+      "source_sha256": "cb411769bd607ad11efd46a4ec606a07bf49ecf78527ec6b73ba2cc58b48e07a",
+      "release_sha256": "cb411769bd607ad11efd46a4ec606a07bf49ecf78527ec6b73ba2cc58b48e07a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/audit_source_heldout_feasibility.py",
+      "source_sha256": "8b292ee730e07ca937e7c1334463c3ddd272946c00b4abd8dfa128185d5a6b90",
+      "release_sha256": "8b292ee730e07ca937e7c1334463c3ddd272946c00b4abd8dfa128185d5a6b90",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/bootstrap_china_mirrors.sh",
+      "source_sha256": "c9b1f56c3287bd6d28af6066ae09f8f9ea93249a4b07ce9d26eff9eb4b33ee3c",
+      "release_sha256": "c9b1f56c3287bd6d28af6066ae09f8f9ea93249a4b07ce9d26eff9eb4b33ee3c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/build_fixed_equal_ensemble.py",
+      "source_sha256": "fddb189afd74bd68192fd8a6899c6e0c11fc8f05137501ba3260d7e385e43123",
+      "release_sha256": "fddb189afd74bd68192fd8a6899c6e0c11fc8f05137501ba3260d7e385e43123",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/build_generic_text_anchors.py",
+      "source_sha256": "4a789a6a28001186c4300973d74350596393773f6664bea772c82d81b881d148",
+      "release_sha256": "4a789a6a28001186c4300973d74350596393773f6664bea772c82d81b881d148",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/build_manifest.py",
+      "source_sha256": "e43ca6b75b1af023cd8fd16b2fab62ccfe51852a5bbde07a8ef3b3e0e5e145f0",
+      "release_sha256": "e43ca6b75b1af023cd8fd16b2fab62ccfe51852a5bbde07a8ef3b3e0e5e145f0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/cache_hf_pathology_features.py",
+      "source_sha256": "24c0df1bc8177e4f2b687c780e44f363e641f83db36a28301417e8de03ca058c",
+      "release_sha256": "24c0df1bc8177e4f2b687c780e44f363e641f83db36a28301417e8de03ca058c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/cache_mil_features.py",
+      "source_sha256": "78d8d20f915a495bbf26a9156ce1d1e688d471eae0ada4ff8598bda757a9e036",
+      "release_sha256": "78d8d20f915a495bbf26a9156ce1d1e688d471eae0ada4ff8598bda757a9e036",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/cache_moozy_case_features.py",
+      "source_sha256": "9dd2aadff1e1388820ada52152678e7431cb31a35b98438844b4d6cb1e0a3eb6",
+      "release_sha256": "9dd2aadff1e1388820ada52152678e7431cb31a35b98438844b4d6cb1e0a3eb6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/cache_unicas_features.py",
+      "source_sha256": "0f0566cb61deb0298d47cb658bb01048ca8776c6e3550c473c1473ec37721c21",
+      "release_sha256": "0f0566cb61deb0298d47cb658bb01048ca8776c6e3550c473c1473ec37721c21",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/calibrate_report_gate.py",
+      "source_sha256": "bbeac6eaf1cb20cce9d88a95dae13c525f69db15d090b38c9ebc212f793dacc8",
+      "release_sha256": "bbeac6eaf1cb20cce9d88a95dae13c525f69db15d090b38c9ebc212f793dacc8",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/check_binary_ai_readers_20260919.py",
+      "source_sha256": "9912ef6e9dda13bd4637c677e352480ddbd086eda3cc04ee78e0cfd8ab10848a",
+      "release_sha256": "9912ef6e9dda13bd4637c677e352480ddbd086eda3cc04ee78e0cfd8ab10848a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/check_clinical_eq_table_20260919.py",
+      "source_sha256": "25f603cf751bb7d925ed22575357eab4821859e282de354d6de807e3d0da4b0e",
+      "release_sha256": "25f603cf751bb7d925ed22575357eab4821859e282de354d6de807e3d0da4b0e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/check_environment.py",
+      "source_sha256": "8a8fb3bdeb6be4a5da8e4e4248f8f5c82b426206022eaf1cd68eb76f25d09e3f",
+      "release_sha256": "8a8fb3bdeb6be4a5da8e4e4248f8f5c82b426206022eaf1cd68eb76f25d09e3f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/check_source_heldout_ready.py",
+      "source_sha256": "32b89619887895b03735f49645575826cdc58944b4e36a455e71fc12952fe973",
+      "release_sha256": "32b89619887895b03735f49645575826cdc58944b4e36a455e71fc12952fe973",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/check_unicas_integration.py",
+      "source_sha256": "0371e3c7339c9dd9d54bafce48221f000babe0363d7597a1a848b7974eb70b24",
+      "release_sha256": "0371e3c7339c9dd9d54bafce48221f000babe0363d7597a1a848b7974eb70b24",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/compare_historical_test_predictions.py",
+      "source_sha256": "1c8722605508c2cc547c86e829d5487e42ea3acbe1e2cadea63c66c9d321375b",
+      "release_sha256": "1c8722605508c2cc547c86e829d5487e42ea3acbe1e2cadea63c66c9d321375b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/continue_ai_evaluation_20260919.py",
+      "source_sha256": "7b54d2520493879d539b764ff70613489d0ad1fd7a2ecf92d2239f02230e1d03",
+      "release_sha256": "7b54d2520493879d539b764ff70613489d0ad1fd7a2ecf92d2239f02230e1d03",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/download_datasets.py",
+      "source_sha256": "d8cff4bdf2964feaf8df8166b8d763d363b2793f7fdb084c99e1f2fd320313d1",
+      "release_sha256": "d8cff4bdf2964feaf8df8166b8d763d363b2793f7fdb084c99e1f2fd320313d1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/download_openai_clip_after_unicas.sh",
+      "source_sha256": "3d19eed00e3bcbaffc86ec4870aab6d89e404d8164694085bb74a454a8b7006f",
+      "release_sha256": "3d19eed00e3bcbaffc86ec4870aab6d89e404d8164694085bb74a454a8b7006f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/evaluate_ablation.py",
+      "source_sha256": "b00ae9ae422d00ed2b3e914df3f6dfa9e543bb78d16ecfde3ee6d7adaee0e06b",
+      "release_sha256": "b00ae9ae422d00ed2b3e914df3f6dfa9e543bb78d16ecfde3ee6d7adaee0e06b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/evaluate_all.py",
+      "source_sha256": "12d623325dd59a61dbf53e5d8ff8c5616a270be5aa6507b217d8660ed1388e2b",
+      "release_sha256": "12d623325dd59a61dbf53e5d8ff8c5616a270be5aa6507b217d8660ed1388e2b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/evaluate_dec.py",
+      "source_sha256": "457375ce14cbe7c46ac8a43c9d70c6b9d5c36134400ae8741d62325205383c1f",
+      "release_sha256": "457375ce14cbe7c46ac8a43c9d70c6b9d5c36134400ae8741d62325205383c1f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/evaluate_dec_ensemble.py",
+      "source_sha256": "18cb7239f3d3559402333d78d0657bced4a5ff01cfdc1997418a3a9ed79cb732",
+      "release_sha256": "18cb7239f3d3559402333d78d0657bced4a5ff01cfdc1997418a3a9ed79cb732",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/evaluate_domain_selector.py",
+      "source_sha256": "85be03cb5e9fea80a37430f5edbff531bfd1e7888a2802c35cd25892f64a08e0",
+      "release_sha256": "85be03cb5e9fea80a37430f5edbff531bfd1e7888a2802c35cd25892f64a08e0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/evaluate_group_calibrator.py",
+      "source_sha256": "e039214f095b309dfd7dc474c5a5c1ba34a1884581ed5f995b187662b59b8d67",
+      "release_sha256": "e039214f095b309dfd7dc474c5a5c1ba34a1884581ed5f995b187662b59b8d67",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/evaluate_positive_mil.py",
+      "source_sha256": "f5800d7e701fc793d90ccb271f70e4fe06ed3f75000de71c19b803e2b492c6d3",
+      "release_sha256": "f5800d7e701fc793d90ccb271f70e4fe06ed3f75000de71c19b803e2b492c6d3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/evaluate_validation_bias.py",
+      "source_sha256": "f6327ad17c06242190db09205ae32d52f75b8dd700dd5cabe87245a7327d2993",
+      "release_sha256": "f6327ad17c06242190db09205ae32d52f75b8dd700dd5cabe87245a7327d2993",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/export_dec_predictions.py",
+      "source_sha256": "31fb260d0eff2555bc4a955616003c780e82f58f78608ca545eec7a1c1c517f1",
+      "release_sha256": "31fb260d0eff2555bc4a955616003c780e82f58f78608ca545eec7a1c1c517f1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/export_mil_topk.py",
+      "source_sha256": "cc3c204c6bca4518a5b0bce5831aba4cac4275bb72a7135d22df239f98c7977e",
+      "release_sha256": "cc3c204c6bca4518a5b0bce5831aba4cac4275bb72a7135d22df239f98c7977e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/export_semproto_topk.py",
+      "source_sha256": "19cbd9b7933699feb400add990c4e97d2198d86ab84a97b69e925507a4c9d8c7",
+      "release_sha256": "19cbd9b7933699feb400add990c4e97d2198d86ab84a97b69e925507a4c9d8c7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/extract_archives.py",
+      "source_sha256": "8ee21cd22ae01a052cab71ea4c4cb1dcd5db857de90a94e415bf4587cbe2b392",
+      "release_sha256": "8ee21cd22ae01a052cab71ea4c4cb1dcd5db857de90a94e415bf4587cbe2b392",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/extract_riva_crossfit_features.py",
+      "source_sha256": "0dc006d07ddd27476fad21d42fd223e380c5b14fc06130491fbac70a602fae4b",
+      "release_sha256": "0dc006d07ddd27476fad21d42fd223e380c5b14fc06130491fbac70a602fae4b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/fetch_riva_annotations.py",
+      "source_sha256": "1c42a3bddc0c9131ca54af914f945f80390cd141264b0ad38596572af6becd48",
+      "release_sha256": "1c42a3bddc0c9131ca54af914f945f80390cd141264b0ad38596572af6becd48",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/finalize_foundation_model_environment.sh",
+      "source_sha256": "d5de726e7f4060a077c24a97c01a7574c28942249f8b8fde14553f06f1f3a45e",
+      "release_sha256": "d5de726e7f4060a077c24a97c01a7574c28942249f8b8fde14553f06f1f3a45e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/fit_domain_bias_calibrator.py",
+      "source_sha256": "b12bd5f8d586487d70dfcb8bea4aa3d7b38ba90d2d66f350329fb7eb72992a53",
+      "release_sha256": "b12bd5f8d586487d70dfcb8bea4aa3d7b38ba90d2d66f350329fb7eb72992a53",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/freeze_foundation_experiment_config.py",
+      "source_sha256": "5199da55bd78f541b8aa3386a2304532bf8f355523afd9c95bd46af181ec1341",
+      "release_sha256": "5199da55bd78f541b8aa3386a2304532bf8f355523afd9c95bd46af181ec1341",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/generate_report_pool.py",
+      "source_sha256": "bd89245b00ef9bdccc3de716535bbcd7c9b98e9380a7798327e2356c7accdad4",
+      "release_sha256": "bd89245b00ef9bdccc3de716535bbcd7c9b98e9380a7798327e2356c7accdad4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/import_current_doctor_reviews.py",
+      "source_sha256": "d2669775c47a4e288ad27022bf5d97c7f5fed6b2fbf0e1a4718d2b68b7a855d3",
+      "release_sha256": "d2669775c47a4e288ad27022bf5d97c7f5fed6b2fbf0e1a4718d2b68b7a855d3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/import_doctor_reviews.py",
+      "source_sha256": "7b9ee7298b4b6098cc462cdff782ba64570057e7753e4596bee1861ef62b8006",
+      "release_sha256": "7b9ee7298b4b6098cc462cdff782ba64570057e7753e4596bee1861ef62b8006",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/make_locked_confirmation_split.py",
+      "source_sha256": "02e82a5884e3deb00b42879470c5a7825ac776db366741c160307b06dc7ed418",
+      "release_sha256": "02e82a5884e3deb00b42879470c5a7825ac776db366741c160307b06dc7ed418",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/materialize_rois.py",
+      "source_sha256": "75f3fbe49875afec0c3ccee3951869eb9f0350c13915fd4abb69e5b2751a96dc",
+      "release_sha256": "75f3fbe49875afec0c3ccee3951869eb9f0350c13915fd4abb69e5b2751a96dc",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/prepare_foundation_model_environment.sh",
+      "source_sha256": "adb61c7c88353f325fbf8edfab5c7f13c3d95d6a710f9a3e2e20dfa07bcb4522",
+      "release_sha256": "adb61c7c88353f325fbf8edfab5c7f13c3d95d6a710f9a3e2e20dfa07bcb4522",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/prepare_source_heldout.py",
+      "source_sha256": "8099a8986bfde251773463a47b5dc96bc9de96dde4479a0510b4b7d726f4638e",
+      "release_sha256": "8099a8986bfde251773463a47b5dc96bc9de96dde4479a0510b4b7d726f4638e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/probe_public_model_download_20260918.py",
+      "source_sha256": "858b0b33aa27a8d1e4beb57d9b75a2311efdfa6ced3b2be2fba098c5d511e24e",
+      "release_sha256": "858b0b33aa27a8d1e4beb57d9b75a2311efdfa6ced3b2be2fba098c5d511e24e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/queue_ai_mcq_20260919.py",
+      "source_sha256": "82a187d04b243d7f63f9fb1e98a63d723cec4272c2a7065b381ced16bb1a39a3",
+      "release_sha256": "82a187d04b243d7f63f9fb1e98a63d723cec4272c2a7065b381ced16bb1a39a3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/queue_ai_mcq_20260919_v2_archived.py",
+      "source_sha256": "4922fddea58f0c50d6645b6a427183c6e2bca264422786ae0e6edee5d797eb1f",
+      "release_sha256": "4922fddea58f0c50d6645b6a427183c6e2bca264422786ae0e6edee5d797eb1f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/queue_ai_mcq_20260919_v4_archived.py",
+      "source_sha256": "4bff1f77b44507f94e820409a6f9c0f357a4ea970f65c1af638039299337e89d",
+      "release_sha256": "4bff1f77b44507f94e820409a6f9c0f357a4ea970f65c1af638039299337e89d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/queue_ai_report_audits_20260918.py",
+      "source_sha256": "de4ab7a2d1d9b4840c2cc5fcd041dcf45e366cfbd536d23da7472ba3c95592d9",
+      "release_sha256": "de4ab7a2d1d9b4840c2cc5fcd041dcf45e366cfbd536d23da7472ba3c95592d9",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/queue_dec_evidence_validity_after_comparisons.sh",
+      "source_sha256": "c85b5bed061ec1a8486c2164cc4c1527bf471ada08d37d581750a81e7dd6e817",
+      "release_sha256": "c85b5bed061ec1a8486c2164cc4c1527bf471ada08d37d581750a81e7dd6e817",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/queue_remaining_non_doctor_experiments.sh",
+      "source_sha256": "b62dca1b09abfa98c49d0b09bd65cb129c52c54a049dfb0bf18be2f921d27110",
+      "release_sha256": "b62dca1b09abfa98c49d0b09bd65cb129c52c54a049dfb0bf18be2f921d27110",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/recover_ai_report_queue_20260918.py",
+      "source_sha256": "2c29d51b7d88e0b424dd40682128c9164222819bf0762bc4a44f5acbd4b2e90a",
+      "release_sha256": "2c29d51b7d88e0b424dd40682128c9164222819bf0762bc4a44f5acbd4b2e90a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/register_manual_dataset.py",
+      "source_sha256": "1f756144397246d2c9a32906777c8836ad8d6e8cd16483cb3362a6ddd5e04791",
+      "release_sha256": "1f756144397246d2c9a32906777c8836ad8d6e8cd16483cb3362a6ddd5e04791",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/resume_dec_evidence_validity_after_conflict_fix.sh",
+      "source_sha256": "9b1a462b5c99bee2fb99c4143f9faae65907b8693ebf5448449852eb89f260d6",
+      "release_sha256": "9b1a462b5c99bee2fb99c4143f9faae65907b8693ebf5448449852eb89f260d6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/resume_public_weights_20260918.before_curl.py",
+      "source_sha256": "eb2349e69fa7a6894cb0433dd0e5461284dec8bde1cbbbcdb96996b3d049f5e2",
+      "release_sha256": "eb2349e69fa7a6894cb0433dd0e5461284dec8bde1cbbbcdb96996b3d049f5e2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/resume_public_weights_20260918.py",
+      "source_sha256": "90717e09a8c742d739662f9b8327a148d2de487901df0d3ebaa6914647bc4fa3",
+      "release_sha256": "90717e09a8c742d739662f9b8327a148d2de487901df0d3ebaa6914647bc4fa3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_ablations.py",
+      "source_sha256": "a221527b2e250689bc6e91663e6170c30bbc2049bdf1db57cd890784e9849c4c",
+      "release_sha256": "a221527b2e250689bc6e91663e6170c30bbc2049bdf1db57cd890784e9849c4c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_ai_report_audit_20260918.before_medr1.py",
+      "source_sha256": "ff3cef82b0ac4a2d763a0356cfd147533f7f21746c620c427480393069c9bd37",
+      "release_sha256": "ff3cef82b0ac4a2d763a0356cfd147533f7f21746c620c427480393069c9bd37",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_ai_report_audit_20260918.pre_recovery.py",
+      "source_sha256": "1aada8e84fcbe36a29827d7e574b2a47936d286d151fc6077077b2fbf9e40cea",
+      "release_sha256": "1aada8e84fcbe36a29827d7e574b2a47936d286d151fc6077077b2fbf9e40cea",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_ai_report_audit_20260918.py",
+      "source_sha256": "49f4b1172c7bac2b9888315af5f1cb13b77d2b7a12d14a65475a7b8640dfdb65",
+      "release_sha256": "49f4b1172c7bac2b9888315af5f1cb13b77d2b7a12d14a65475a7b8640dfdb65",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_ai_report_audit_mcq_20260919.py",
+      "source_sha256": "574f6647f0273876bf460aa9d712c7fe9e0b1cbbc3c64fee0a2e17d82bbad697",
+      "release_sha256": "574f6647f0273876bf460aa9d712c7fe9e0b1cbbc3c64fee0a2e17d82bbad697",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_ai_report_audit_mcq_20260919_v2_archived.py",
+      "source_sha256": "889d652e69fdc97b85c77830662942c4617eda5b58d3a7e8425bc055b528b0ec",
+      "release_sha256": "889d652e69fdc97b85c77830662942c4617eda5b58d3a7e8425bc055b528b0ec",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_ai_report_audit_mcq_20260919_v4_archived.py",
+      "source_sha256": "39f4dd6b9c6586edaa574446ec99bf98c707ea1cb7a427668b5468146bd2bd55",
+      "release_sha256": "39f4dd6b9c6586edaa574446ec99bf98c707ea1cb7a427668b5468146bd2bd55",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_dec_experiment.py",
+      "source_sha256": "685fd1f2821a022b236c9b1573f1b5267707a1de206511fbaae5d0bc5f537304",
+      "release_sha256": "685fd1f2821a022b236c9b1573f1b5267707a1de206511fbaae5d0bc5f537304",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_doctor_consensus_suite.py",
+      "source_sha256": "75a1843080bc3c9b4c5eda731638f6ba63d4e643c8d5c9c6c36f9968b0e68375",
+      "release_sha256": "75a1843080bc3c9b4c5eda731638f6ba63d4e643c8d5c9c6c36f9968b0e68375",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_doctor_fixed_roi_reruns.py",
+      "source_sha256": "be19206edc04b66b4c5f80d0d95342db86774d0ef26937e6d504ec9f943ce51e",
+      "release_sha256": "be19206edc04b66b4c5f80d0d95342db86774d0ef26937e6d504ec9f943ce51e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_equal_supervision.py",
+      "source_sha256": "954bbdca8b16e4f45e86525c963878585c2a0696cb7a94365deb44f91ba0f868",
+      "release_sha256": "954bbdca8b16e4f45e86525c963878585c2a0696cb7a94365deb44f91ba0f868",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_mil_baseline.py",
+      "source_sha256": "e5f455b172b2d9102281ca723422eaa8ea8e0427e8254405a037106716227e32",
+      "release_sha256": "e5f455b172b2d9102281ca723422eaa8ea8e0427e8254405a037106716227e32",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_mil_tbs_same_head.py",
+      "source_sha256": "e1a183fceaf69929bb44269ec9aaa0b1b1e991425eeaee9035e75ca4f906c5e2",
+      "release_sha256": "e1a183fceaf69929bb44269ec9aaa0b1b1e991425eeaee9035e75ca4f906c5e2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_pipeline.py",
+      "source_sha256": "863831dbdd9651ff41e6a809a53a87cb11bab9b265fa1b1294f0ec90878df6b6",
+      "release_sha256": "863831dbdd9651ff41e6a809a53a87cb11bab9b265fa1b1294f0ec90878df6b6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_quality_gate.py",
+      "source_sha256": "edd4f6d78cd9b8e8ab8b7eab1355a4de52af6e5d286c6ee6959a47cacc970310",
+      "release_sha256": "edd4f6d78cd9b8e8ab8b7eab1355a4de52af6e5d286c6ee6959a47cacc970310",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_source_heldout.py",
+      "source_sha256": "4b0ab5b116b66c65a50fccf1b10224e28c19117212cd0551c37a3de2ed32885a",
+      "release_sha256": "4b0ab5b116b66c65a50fccf1b10224e28c19117212cd0551c37a3de2ed32885a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/run_source_heldout_suite.py",
+      "source_sha256": "0b4bc7cf7b53e39bbf66493c5505b2fb0de056347dd1b0a4c3c8c0563942b01f",
+      "release_sha256": "0b4bc7cf7b53e39bbf66493c5505b2fb0de056347dd1b0a4c3c8c0563942b01f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/screen_validation_case_prototype.py",
+      "source_sha256": "2774170963539126cbd2f824f565aa82618469d8fbe1b6d0227cc6dec12e62b5",
+      "release_sha256": "2774170963539126cbd2f824f565aa82618469d8fbe1b6d0227cc6dec12e62b5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/screen_validation_roi_counts.py",
+      "source_sha256": "e476a8ed14b144952e8304673b07817007acbc944659dd03f25610c34c95d06e",
+      "release_sha256": "e476a8ed14b144952e8304673b07817007acbc944659dd03f25610c34c95d06e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/serve_strict_report_review.py",
+      "source_sha256": "e74ac643e7064ff0e04f9ab06c33c1fd76530d83e0720d4f303b8a91833e96de",
+      "release_sha256": "e74ac643e7064ff0e04f9ab06c33c1fd76530d83e0720d4f303b8a91833e96de",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/smoke_test_review_web.py",
+      "source_sha256": "0324e1a23c95832639f9c11dc0386a90931208be27b347c1759d993409d543de",
+      "release_sha256": "0324e1a23c95832639f9c11dc0386a90931208be27b347c1759d993409d543de",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/split_manifest.py",
+      "source_sha256": "4d5e768ecfa3afc81de869b1d23e749f40c63c8e4543ce9427754bab07f0aab7",
+      "release_sha256": "4d5e768ecfa3afc81de869b1d23e749f40c63c8e4543ce9427754bab07f0aab7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_ablation_tmux.sh",
+      "source_sha256": "1b39b7c4a19e07d126b398946179d9ee1efffab89bd502d0602cae3ffaf2b95a",
+      "release_sha256": "1b39b7c4a19e07d126b398946179d9ee1efffab89bd502d0602cae3ffaf2b95a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_dec_support_prioritized_validation.sh",
+      "source_sha256": "b3f696c41ff80213a026572aa6888ee793d9110920b68270a076ebf5a46231f3",
+      "release_sha256": "b3f696c41ff80213a026572aa6888ee793d9110920b68270a076ebf5a46231f3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_dec_tta_queue_tmux.sh",
+      "source_sha256": "f674a3a482e5a9354a06b0f40d217cfabf8c89e4e5fe095b7341a59624b4e2f5",
+      "release_sha256": "f674a3a482e5a9354a06b0f40d217cfabf8c89e4e5fe095b7341a59624b4e2f5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_hard_scc_queue_tmux.sh",
+      "source_sha256": "927e68219d62cef7a67df2d0c2c8125ca0fc9ff7a950a781b54f7f3d0046b271",
+      "release_sha256": "927e68219d62cef7a67df2d0c2c8125ca0fc9ff7a950a781b54f7f3d0046b271",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_low_result_reruns_20260913.sh",
+      "source_sha256": "92a83c5be32dec42f06160b2fad5f005a552347530a12fbf6d375ce02aed402d",
+      "release_sha256": "92a83c5be32dec42f06160b2fad5f005a552347530a12fbf6d375ce02aed402d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_mil_comparison_tmux.sh",
+      "source_sha256": "6582bd96354362fa4eac309345cf085171a7977d547430ca5c1cb16888f3a56e",
+      "release_sha256": "6582bd96354362fa4eac309345cf085171a7977d547430ca5c1cb16888f3a56e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_mil_tbs_same_head_suite.sh",
+      "source_sha256": "0fe915757dd2bea541a162dd01456744cdd2cd64e5bb7e06c580666273c84644",
+      "release_sha256": "0fe915757dd2bea541a162dd01456744cdd2cd64e5bb7e06c580666273c84644",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_ordinal_scc_queue_tmux.sh",
+      "source_sha256": "51d22f12f21ee45b0aa90610863de04a9343062b1891edfa9c019bf99b39b2d5",
+      "release_sha256": "51d22f12f21ee45b0aa90610863de04a9343062b1891edfa9c019bf99b39b2d5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/start_ordinal_scc_tmux.sh",
+      "source_sha256": "f0230578fe6bbec3102552209c3730be9bcbb25cd04a83fe30e3648e9409c627",
+      "release_sha256": "f0230578fe6bbec3102552209c3730be9bcbb25cd04a83fe30e3648e9409c627",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_ablations.py",
+      "source_sha256": "5aefba67c69e60498054fe63a6d059b606fa37e0c1a40f3e64973ecc21d36c58",
+      "release_sha256": "5aefba67c69e60498054fe63a6d059b606fa37e0c1a40f3e64973ecc21d36c58",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_dec_evidence_validity.py",
+      "source_sha256": "8aee6c75b1b8b6bec7c2aa7f51fd20c9ced2a96a6ad41f1fbc7b54445de3fd80",
+      "release_sha256": "8aee6c75b1b8b6bec7c2aa7f51fd20c9ced2a96a6ad41f1fbc7b54445de3fd80",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_dec_reweighting_validation.py",
+      "source_sha256": "8696b5157dae12b7b405d3230925daca27f15999c7bd8b6609e9fd25eb2e516e",
+      "release_sha256": "8696b5157dae12b7b405d3230925daca27f15999c7bd8b6609e9fd25eb2e516e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_dec_runs.py",
+      "source_sha256": "13b41c9ddc3649f9d28a9855ce2ff67c40418dfcae2dc0f52c21221fcaae6850",
+      "release_sha256": "13b41c9ddc3649f9d28a9855ce2ff67c40418dfcae2dc0f52c21221fcaae6850",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_doctor_fixed_roi_models.py",
+      "source_sha256": "408b98d65721d878e94901d87eda9e52020cbf6c1541c751fae1ee95da7cdce2",
+      "release_sha256": "408b98d65721d878e94901d87eda9e52020cbf6c1541c751fae1ee95da7cdce2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_doctor_reader_study.py",
+      "source_sha256": "1716246ca9f7dc2210eec39ebd376b1063dca0a92a4d033569fb6e70a06dd681",
+      "release_sha256": "1716246ca9f7dc2210eec39ebd376b1063dca0a92a4d033569fb6e70a06dd681",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_equal_supervision.py",
+      "source_sha256": "7fa0e090cb73f8f9d0877062da2028bf1d0b0766336a14c23385303d2b11d32d",
+      "release_sha256": "7fa0e090cb73f8f9d0877062da2028bf1d0b0766336a14c23385303d2b11d32d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_generic_semantic_alignment.py",
+      "source_sha256": "77f667c7dc0d6613b81d1132f00663394359b569521b7a59e512277f81a4b569",
+      "release_sha256": "77f667c7dc0d6613b81d1132f00663394359b569521b7a59e512277f81a4b569",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_mil_comparison.py",
+      "source_sha256": "80b79224ab7a04fc66cdc01ae29229b737c48fa717bd681d796654a268d00160",
+      "release_sha256": "80b79224ab7a04fc66cdc01ae29229b737c48fa717bd681d796654a268d00160",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/summarize_source_heldout.py",
+      "source_sha256": "74c3fc443842a1fddc899b7447ffd90c91292774af2ee21ba54c1c632ddeac0d",
+      "release_sha256": "74c3fc443842a1fddc899b7447ffd90c91292774af2ee21ba54c1c632ddeac0d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/test_ai_mcq_adapter_20260919.py",
+      "source_sha256": "270d1634fbb46ac717ea42544d11a62537420ed95fb8e15e893b4d20258a1649",
+      "release_sha256": "270d1634fbb46ac717ea42544d11a62537420ed95fb8e15e893b4d20258a1649",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/train_locator.py",
+      "source_sha256": "7e6ad4e815e2b1d4704a508bf162f2cda6c0b5ee3f8dd3ef7eac925ee7e38e20",
+      "release_sha256": "7e6ad4e815e2b1d4704a508bf162f2cda6c0b5ee3f8dd3ef7eac925ee7e38e20",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/train_riva_crossfit_adapters.py",
+      "source_sha256": "cf1b13046beabfb752d9195604a60fe898f153b975e2888c8a9f7b7610174680",
+      "release_sha256": "cf1b13046beabfb752d9195604a60fe898f153b975e2888c8a9f7b7610174680",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/train_segmenter.py",
+      "source_sha256": "c0c640e1d163cf734f26f89466875338a7f536422513e46a60b4317cf3b56f1b",
+      "release_sha256": "c0c640e1d163cf734f26f89466875338a7f536422513e46a60b4317cf3b56f1b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/train_semproto.py",
+      "source_sha256": "8ae8ff2c2c3b7d8a10330221fba137fd6044deda6e47dc9bd929d644f6544e36",
+      "release_sha256": "8ae8ff2c2c3b7d8a10330221fba137fd6044deda6e47dc9bd929d644f6544e36",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/validate_reference_style_reports.py",
+      "source_sha256": "a280e0a24bf7aeceb9682dca6b6f044d8593bae128c3b322aee449bfaf6a5af2",
+      "release_sha256": "a280e0a24bf7aeceb9682dca6b6f044d8593bae128c3b322aee449bfaf6a5af2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/__init__.py",
+      "source_sha256": "eabe50c1fa9138a8adfbacff4f5db18232b4f1cf37153bbf7d0f59d3d8f6d246",
+      "release_sha256": "eabe50c1fa9138a8adfbacff4f5db18232b4f1cf37153bbf7d0f59d3d8f6d246",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/config.py",
+      "source_sha256": "c936578f72ce5d265fe6c167acbe273bffc27bd43c6000991766e88c6a12f056",
+      "release_sha256": "c936578f72ce5d265fe6c167acbe273bffc27bd43c6000991766e88c6a12f056",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/constants.py",
+      "source_sha256": "ed34acf7b0bd3a63afd1aee87a0e021fdcbd8555e6fd4c76dce52940d09b18da",
+      "release_sha256": "ed34acf7b0bd3a63afd1aee87a0e021fdcbd8555e6fd4c76dce52940d09b18da",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/__init__.py",
+      "source_sha256": "2448d80580505602fc304ea5f02aab3bd28f67558fb7ad044fcc5bb0a3612d8b",
+      "release_sha256": "2448d80580505602fc304ea5f02aab3bd28f67558fb7ad044fcc5bb0a3612d8b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/datasets.py",
+      "source_sha256": "8ab675677ef6413e233670078f3e054da8bff6ae0fd0c1287ce4b9dd8593826c",
+      "release_sha256": "8ab675677ef6413e233670078f3e054da8bff6ae0fd0c1287ce4b9dd8593826c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/doctor_feedback.py",
+      "source_sha256": "db1847dbb8978cd4fe89ccb5731e24a2bd6d9744ce68f02da56550b2af5796b0",
+      "release_sha256": "db1847dbb8978cd4fe89ccb5731e24a2bd6d9744ce68f02da56550b2af5796b0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/doctor_feedback_v2.py",
+      "source_sha256": "5ecbc6f3afa0ef415617b040bb49e48294e8bf6f42e174694e6da4968ce919e4",
+      "release_sha256": "5ecbc6f3afa0ef415617b040bb49e48294e8bf6f42e174694e6da4968ce919e4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/download.py",
+      "source_sha256": "60bf1a11195236e632c40ecdc23d9a60ce1ae4ac0581752c3d29513a71ea7546",
+      "release_sha256": "60bf1a11195236e632c40ecdc23d9a60ce1ae4ac0581752c3d29513a71ea7546",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/indexing.py",
+      "source_sha256": "2794847d84ba8ff28497be27f15d5eecab2fbcbbeea66a63e885051e713f8eb2",
+      "release_sha256": "2794847d84ba8ff28497be27f15d5eecab2fbcbbeea66a63e885051e713f8eb2",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/quality.py",
+      "source_sha256": "76ffc50f8dcbced097c4bbb78c655e1c8babd37c58a145ef444fbd4ea37a316b",
+      "release_sha256": "76ffc50f8dcbced097c4bbb78c655e1c8babd37c58a145ef444fbd4ea37a316b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/roi_linkage.py",
+      "source_sha256": "0ca921546f1ba43bc1f66bffeeb78d27a815cd7056f93dbf610fbb28650806d5",
+      "release_sha256": "0ca921546f1ba43bc1f66bffeeb78d27a815cd7056f93dbf610fbb28650806d5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/schema.py",
+      "source_sha256": "660331d2f144831c9696d06ea89f4cfd2da69e2ca28bef74309dbcb5d722a9c4",
+      "release_sha256": "660331d2f144831c9696d06ea89f4cfd2da69e2ca28bef74309dbcb5d722a9c4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/splitting.py",
+      "source_sha256": "8db433df4899de2df0b15cc09c782af84bd61d62f4c3ad060a5bb1e80d9679fa",
+      "release_sha256": "8db433df4899de2df0b15cc09c782af84bd61d62f4c3ad060a5bb1e80d9679fa",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/dec.py",
+      "source_sha256": "d25422cd7413b71ebc9459840fd8ccc784b50a9115791069bf0ae2e6b3a9901a",
+      "release_sha256": "d25422cd7413b71ebc9459840fd8ccc784b50a9115791069bf0ae2e6b3a9901a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/__init__.py",
+      "source_sha256": "1d916f5a0e7d9aec6e104993e9367ffad536fcc1bc0bb02419cad824a071958a",
+      "release_sha256": "1d916f5a0e7d9aec6e104993e9367ffad536fcc1bc0bb02419cad824a071958a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/calibration_diagnostics.py",
+      "source_sha256": "652232dcb2ffaf2872df99b921c7576ca57397934869cfbc5a1fcfd972ea5413",
+      "release_sha256": "652232dcb2ffaf2872df99b921c7576ca57397934869cfbc5a1fcfd972ea5413",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/equal_supervision.py",
+      "source_sha256": "690cee8337342f086351250ac0fb2c8d0165e68e92612f2cb7402256af67d800",
+      "release_sha256": "690cee8337342f086351250ac0fb2c8d0165e68e92612f2cb7402256af67d800",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/grouped.py",
+      "source_sha256": "6df1ca98ae7856e946b98a22f2c125be8d3dbde5450e042a4d7d244276ba3416",
+      "release_sha256": "6df1ca98ae7856e946b98a22f2c125be8d3dbde5450e042a4d7d244276ba3416",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/metrics.py",
+      "source_sha256": "8bc0d4bb3101b860de2e5441f6b0da120f7c16253f519e445f03b003f45fa8c5",
+      "release_sha256": "8bc0d4bb3101b860de2e5441f6b0da120f7c16253f519e445f03b003f45fa8c5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/run.py",
+      "source_sha256": "4b4813a192d8e5a1ef02f77268d7768015a46e6c2b3b891f9faf8246a2be3653",
+      "release_sha256": "4b4813a192d8e5a1ef02f77268d7768015a46e6c2b3b891f9faf8246a2be3653",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/source_heldout.py",
+      "source_sha256": "ee54728d27d1148a3ce624a94d2bd0ce8ade425839168478e1621d814a4cb8f3",
+      "release_sha256": "ee54728d27d1148a3ce624a94d2bd0ce8ade425839168478e1621d814a4cb8f3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/explainability/__init__.py",
+      "source_sha256": "f570a193bbfdaf08a2fd4bc550b30fe61e36fe74825a089805c3d927cc6db320",
+      "release_sha256": "f570a193bbfdaf08a2fd4bc550b30fe61e36fe74825a089805c3d927cc6db320",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/explainability/morphometry.py",
+      "source_sha256": "81a15d50e813570f4752c57c069e34056d22a299ebb3691c4f01d248bdc87e11",
+      "release_sha256": "81a15d50e813570f4752c57c069e34056d22a299ebb3691c4f01d248bdc87e11",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/inference/__init__.py",
+      "source_sha256": "c649357291c8bb647e533a322f8963e02db8054203c5bc9e07cc147e17d1da6d",
+      "release_sha256": "c649357291c8bb647e533a322f8963e02db8054203c5bc9e07cc147e17d1da6d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/inference/materialize.py",
+      "source_sha256": "89ccec7aff1577bd17797d0fad07da066f473f7500cc9463bcb571ed49f20ca4",
+      "release_sha256": "89ccec7aff1577bd17797d0fad07da066f473f7500cc9463bcb571ed49f20ca4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/io.py",
+      "source_sha256": "a97be6faba03069c64da492b9bd7dc15dd665e1c48110f408642ccc44b2e0ccf",
+      "release_sha256": "a97be6faba03069c64da492b9bd7dc15dd665e1c48110f408642ccc44b2e0ccf",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/__init__.py",
+      "source_sha256": "34fca5795d30f49284d42c9859b2141c48a8fc81040d691793dcf220abf277e6",
+      "release_sha256": "34fca5795d30f49284d42c9859b2141c48a8fc81040d691793dcf220abf277e6",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/blocks.py",
+      "source_sha256": "a312708da19cdc55ff1d859d43033cde69cb14bd70af4f72576fd28897927461",
+      "release_sha256": "a312708da19cdc55ff1d859d43033cde69cb14bd70af4f72576fd28897927461",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/diagnosis.py",
+      "source_sha256": "580974b993003a194ebc7b562903f1c0261250caa424f044ee4061a40db52df7",
+      "release_sha256": "580974b993003a194ebc7b562903f1c0261250caa424f044ee4061a40db52df7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/dual_scale_locator.py",
+      "source_sha256": "32c26c54ec27f59c1bc055161a6a1ffe65cbc5aaa554e6f2e6670c4b1bf43d83",
+      "release_sha256": "32c26c54ec27f59c1bc055161a6a1ffe65cbc5aaa554e6f2e6670c4b1bf43d83",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/factory.py",
+      "source_sha256": "79fcf3a22feefc0e4ac533e23b779963935ad8a7b11e1f70ae2026b76bb0061c",
+      "release_sha256": "79fcf3a22feefc0e4ac533e23b779963935ad8a7b11e1f70ae2026b76bb0061c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/hf_pathology.py",
+      "source_sha256": "bc4c783c3fec7bdeea353e7510cf11db71086e3ceba4c8827b05a869e6e026ac",
+      "release_sha256": "bc4c783c3fec7bdeea353e7510cf11db71086e3ceba4c8827b05a869e6e026ac",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/instance_segmenter.py",
+      "source_sha256": "b079bb7c11fee4dbe0b7478829c745a9434f0ae37922efeba30296c74c3a13b0",
+      "release_sha256": "b079bb7c11fee4dbe0b7478829c745a9434f0ae37922efeba30296c74c3a13b0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/mil_baselines.py",
+      "source_sha256": "f33f9145d45259138fc9b490ebfea54dbc353c362043649f334329e25db394ef",
+      "release_sha256": "f33f9145d45259138fc9b490ebfea54dbc353c362043649f334329e25db394ef",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/moozy.py",
+      "source_sha256": "9d4d142f90997409b8469926a93fbc77d5a69fed52108e94185674621c2eb9e4",
+      "release_sha256": "9d4d142f90997409b8469926a93fbc77d5a69fed52108e94185674621c2eb9e4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/postprocess.py",
+      "source_sha256": "fa51198fd45a956359be2bc35509023e240d12556880f198e596eed31202f5bf",
+      "release_sha256": "fa51198fd45a956359be2bc35509023e240d12556880f198e596eed31202f5bf",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/riva_crossfit.py",
+      "source_sha256": "b472e84cc53f3eca584b42352c7ff2a6bd48d4bd7d1d1d379d587dce89cb0f7d",
+      "release_sha256": "b472e84cc53f3eca584b42352c7ff2a6bd48d4bd7d1d1d379d587dce89cb0f7d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/roi_selection.py",
+      "source_sha256": "9a5d39e20f57ef35683048992319ae18bb68681208ae4749d437c02dc1be4cf7",
+      "release_sha256": "9a5d39e20f57ef35683048992319ae18bb68681208ae4749d437c02dc1be4cf7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/semproto.py",
+      "source_sha256": "308475b288fcd120cd9947b41adabbe76c26a6a5912db8307f7f767ed4cfad6b",
+      "release_sha256": "308475b288fcd120cd9947b41adabbe76c26a6a5912db8307f7f767ed4cfad6b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/tbs_mil_aggregators.py",
+      "source_sha256": "0307c52efe3a7f7232c69563093a21bee975c43596776861d702b416c23be976",
+      "release_sha256": "0307c52efe3a7f7232c69563093a21bee975c43596776861d702b416c23be976",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/text_anchors.py",
+      "source_sha256": "d139e72a05120fde046a36fe6d592450ed7cd1c09d533e4e2ebca38353358265",
+      "release_sha256": "d139e72a05120fde046a36fe6d592450ed7cd1c09d533e4e2ebca38353358265",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/unicas.py",
+      "source_sha256": "853a268ce50642607594a375c7d03515567094156d942ac1798575cd4625021b",
+      "release_sha256": "853a268ce50642607594a375c7d03515567094156d942ac1798575cd4625021b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/reporting/__init__.py",
+      "source_sha256": "7dfea65ab878f624ec4fe9409dcc53da7b06dc7b82a0ab8fad55b7c75a13a503",
+      "release_sha256": "7dfea65ab878f624ec4fe9409dcc53da7b06dc7b82a0ab8fad55b7c75a13a503",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/reporting/calibration.py",
+      "source_sha256": "7a7bee17c107fc8c43c5df8b1c3b0c72e4d7a75eb035a68121b8ad1008e88500",
+      "release_sha256": "7a7bee17c107fc8c43c5df8b1c3b0c72e4d7a75eb035a68121b8ad1008e88500",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/reporting/generator.py",
+      "source_sha256": "aa7aa991b5ab3b31f33b40701f31de65f6500800dca81a799317fada4c8491d8",
+      "release_sha256": "aa7aa991b5ab3b31f33b40701f31de65f6500800dca81a799317fada4c8491d8",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/training/__init__.py",
+      "source_sha256": "aacc22186ee4976d308aab4edef2317907330bd786431cf2e0dfdb0b96e63980",
+      "release_sha256": "aacc22186ee4976d308aab4edef2317907330bd786431cf2e0dfdb0b96e63980",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/training/engine.py",
+      "source_sha256": "c2a5d1b6b5b758c73b3463064855871012eba36335c4044206fac066bd0c1423",
+      "release_sha256": "c2a5d1b6b5b758c73b3463064855871012eba36335c4044206fac066bd0c1423",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/training/losses.py",
+      "source_sha256": "589d76d60b4edbda81ff84dd98b45f985a90304cd96ca8be77cfac7adc4cc266",
+      "release_sha256": "589d76d60b4edbda81ff84dd98b45f985a90304cd96ca8be77cfac7adc4cc266",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/training/runtime.py",
+      "source_sha256": "46e3a6ea247ea2832cb944d3fd977734b2f54e833336e42667f902b20e77bf82",
+      "release_sha256": "46e3a6ea247ea2832cb944d3fd977734b2f54e833336e42667f902b20e77bf82",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_ablation_registry.py",
+      "source_sha256": "21c6407896f32c450518e2f65d7d5ef522be9442950875a03fc021ab6726eae1",
+      "release_sha256": "21c6407896f32c450518e2f65d7d5ef522be9442950875a03fc021ab6726eae1",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_apcdata_indexing.py",
+      "source_sha256": "0a46060611d7df3e488b25331b51078a92dca7beec5747195109104a5b5cf90c",
+      "release_sha256": "0a46060611d7df3e488b25331b51078a92dca7beec5747195109104a5b5cf90c",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_balanced_softmax_loss.py",
+      "source_sha256": "6ee21edce2aff84a6ad929293d5b04cff799a8d81b3b381e4a4c113f28a24d5e",
+      "release_sha256": "6ee21edce2aff84a6ad929293d5b04cff799a8d81b3b381e4a4c113f28a24d5e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_calibration_metrics.py",
+      "source_sha256": "affcfa948c1a36b57ecc21300c6c24bbd9ef0b904dd8a78f8f78e2db1f0bb47f",
+      "release_sha256": "affcfa948c1a36b57ecc21300c6c24bbd9ef0b904dd8a78f8f78e2db1f0bb47f",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_constants.py",
+      "source_sha256": "60bcebe940ed7cad7fdabb7643eb81bc7aa5dcc49458a8f58bf4f56ff8a2d910",
+      "release_sha256": "60bcebe940ed7cad7fdabb7643eb81bc7aa5dcc49458a8f58bf4f56ff8a2d910",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_crop_coordinates.py",
+      "source_sha256": "377f23cd641fcf0c526496b1e5f826b511acdab563f7f60b16713006a00ea946",
+      "release_sha256": "377f23cd641fcf0c526496b1e5f826b511acdab563f7f60b16713006a00ea946",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_dec.py",
+      "source_sha256": "ff91c8e4e7372c25223fb46e4d671d13a4a527c7ed9c0e7f8feda1b443d2d60e",
+      "release_sha256": "ff91c8e4e7372c25223fb46e4d671d13a4a527c7ed9c0e7f8feda1b443d2d60e",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_dec_evidence_validity_summary.py",
+      "source_sha256": "3520bfabfc41c0466255ee87bcd75158f6ddb4466c5eb763ccc167c21d59b5ce",
+      "release_sha256": "3520bfabfc41c0466255ee87bcd75158f6ddb4466c5eb763ccc167c21d59b5ce",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_diagnosis_probability.py",
+      "source_sha256": "69b9008565ae5f854ccefdbba0ea2f2dc1a758bb646981c325e11bf1fe60cd4a",
+      "release_sha256": "69b9008565ae5f854ccefdbba0ea2f2dc1a758bb646981c325e11bf1fe60cd4a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_doctor_feedback.py",
+      "source_sha256": "26e859d973f01775c210718980cf951dd76bdbc257eadd953021bf646de24985",
+      "release_sha256": "26e859d973f01775c210718980cf951dd76bdbc257eadd953021bf646de24985",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_doctor_feedback_v2.py",
+      "source_sha256": "7214cf69a78f852a64835ea65e580e39fe14964a891849a7ee11f468d41aaa8d",
+      "release_sha256": "7214cf69a78f852a64835ea65e580e39fe14964a891849a7ee11f468d41aaa8d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_equal_supervision_protocol.py",
+      "source_sha256": "10ddec314d400f7871fa35996df4889c7f9706fe43a0fcdc3620dbdd6bb10290",
+      "release_sha256": "10ddec314d400f7871fa35996df4889c7f9706fe43a0fcdc3620dbdd6bb10290",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_equal_supervision_runner.py",
+      "source_sha256": "d9b57f9c8f7bbf30adc22789d0aa10ec9e851ac1563f57add632d96c8de95d54",
+      "release_sha256": "d9b57f9c8f7bbf30adc22789d0aa10ec9e851ac1563f57add632d96c8de95d54",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_equal_supervision_summary.py",
+      "source_sha256": "db6d416baeb9492136fdf2e27373ed44412ee7a6d77c40a7969f7004607cde5b",
+      "release_sha256": "db6d416baeb9492136fdf2e27373ed44412ee7a6d77c40a7969f7004607cde5b",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_evaluation_runtime.py",
+      "source_sha256": "0d21ece301e0a5eca9f44522c6a017de125664bf64997105d07042e1fe60618a",
+      "release_sha256": "0d21ece301e0a5eca9f44522c6a017de125664bf64997105d07042e1fe60618a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_focal_loss.py",
+      "source_sha256": "c3bb45fdda0999ab4922ac18c67e80de7a42988a630165c1ab017d1b02b5406d",
+      "release_sha256": "c3bb45fdda0999ab4922ac18c67e80de7a42988a630165c1ab017d1b02b5406d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_generic_semantic_summary.py",
+      "source_sha256": "076c82da705c232ac58374e795b49742a542252838008d934a13ece0a67cc7ae",
+      "release_sha256": "076c82da705c232ac58374e795b49742a542252838008d934a13ece0a67cc7ae",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_generic_text_alignment.py",
+      "source_sha256": "b436418b38aa5b208822f7bd62deaaf1f7bf875d151a10f07fcfb6cb924b6dbc",
+      "release_sha256": "b436418b38aa5b208822f7bd62deaaf1f7bf875d151a10f07fcfb6cb924b6dbc",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_group_balanced_sampler.py",
+      "source_sha256": "17f38187f5a6c72cb75078d5f7ccf777dfeda10a1f1bd63adaa10a4ee55128cc",
+      "release_sha256": "17f38187f5a6c72cb75078d5f7ccf777dfeda10a1f1bd63adaa10a4ee55128cc",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_grouped_evaluation.py",
+      "source_sha256": "1d34c6ba1c80a93d623de4948ce4e2022ae22ea6640fd9eb720876b04dae33d0",
+      "release_sha256": "1d34c6ba1c80a93d623de4948ce4e2022ae22ea6640fd9eb720876b04dae33d0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_hf_pathology_integration.py",
+      "source_sha256": "f774172582c91f611d98125e16eed62987dfbc692274a2420c66a4b68c5fa61d",
+      "release_sha256": "f774172582c91f611d98125e16eed62987dfbc692274a2420c66a4b68c5fa61d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_historical_test_paired_comparison.py",
+      "source_sha256": "29a72517053d2ae3f30753d297ee25b7791ccb2f1a10cabb7f71d005f60f9715",
+      "release_sha256": "29a72517053d2ae3f30753d297ee25b7791ccb2f1a10cabb7f71d005f60f9715",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_mil_baselines.py",
+      "source_sha256": "dffe0e61b21eaae46b00c16f8bbe44fbc5b61f793c8a0f09dc77f448bbeef131",
+      "release_sha256": "dffe0e61b21eaae46b00c16f8bbe44fbc5b61f793c8a0f09dc77f448bbeef131",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_mil_tbs_same_head_protocol.py",
+      "source_sha256": "aa4bc76a2780337e7ae3f1f0df3859e94dcdf512620f2a183a6f31f825d17de5",
+      "release_sha256": "aa4bc76a2780337e7ae3f1f0df3859e94dcdf512620f2a183a6f31f825d17de5",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_mil_topk_export.py",
+      "source_sha256": "ecb66e4929f3d8aba650dad7b3326c21f0a34ac66284fa5d268af411f4321c91",
+      "release_sha256": "ecb66e4929f3d8aba650dad7b3326c21f0a34ac66284fa5d268af411f4321c91",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_model_shapes.py",
+      "source_sha256": "489e9d61ec1b2a37da2d4b7360b3cf004b3a48793854cc4783891405bc7d2e3d",
+      "release_sha256": "489e9d61ec1b2a37da2d4b7360b3cf004b3a48793854cc4783891405bc7d2e3d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_moozy_integration.py",
+      "source_sha256": "d27788c52aecbed9dbe2b54e4adeb4b99d710b4d8d6828fe8d8f2ba9150a3630",
+      "release_sha256": "d27788c52aecbed9dbe2b54e4adeb4b99d710b4d8d6828fe8d8f2ba9150a3630",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_positive_mil_grouping.py",
+      "source_sha256": "50617452c6ca369efbbed96eccd1c698de75203139e6d3a0ed78faed78af92f0",
+      "release_sha256": "50617452c6ca369efbbed96eccd1c698de75203139e6d3a0ed78faed78af92f0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_quality.py",
+      "source_sha256": "3036973b623534e31cfa5f1a72b70e66e7fc295529ceea3d70612be0f6220dc4",
+      "release_sha256": "3036973b623534e31cfa5f1a72b70e66e7fc295529ceea3d70612be0f6220dc4",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_report_clinical_semantics.py",
+      "source_sha256": "babe6456879005840f6f76f039f6923a7661c3f7dc3884e5d25e62af86f17325",
+      "release_sha256": "babe6456879005840f6f76f039f6923a7661c3f7dc3884e5d25e62af86f17325",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_review_web_supplement.py",
+      "source_sha256": "d986ff75cd3b9f969c48174844880835b177da5cb7de1225d6ad0b581e3ed6c3",
+      "release_sha256": "d986ff75cd3b9f969c48174844880835b177da5cb7de1225d6ad0b581e3ed6c3",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_riva_crossfit.py",
+      "source_sha256": "8fb53f98f20dfa94ea10483e50b764ed0aef13f695cdd6c5a6d7dfdaa67dc771",
+      "release_sha256": "8fb53f98f20dfa94ea10483e50b764ed0aef13f695cdd6c5a6d7dfdaa67dc771",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_riva_indexing.py",
+      "source_sha256": "77f0680dae8e7e4396eac7cbbb6fd59ff2bb95fd49588275e43f14af865085e0",
+      "release_sha256": "77f0680dae8e7e4396eac7cbbb6fd59ff2bb95fd49588275e43f14af865085e0",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_roi_bag_conflicts.py",
+      "source_sha256": "654e9e5ca1a882b12503403a0dff40b343cebe10b35254cef83fe46eaa6ecf8a",
+      "release_sha256": "654e9e5ca1a882b12503403a0dff40b343cebe10b35254cef83fe46eaa6ecf8a",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_roi_selection.py",
+      "source_sha256": "81bd0de94b51854490d27dfb10b96ca11e3e36b6e9cd4f273566ce82fba8fcf9",
+      "release_sha256": "81bd0de94b51854490d27dfb10b96ca11e3e36b6e9cd4f273566ce82fba8fcf9",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_semantic_head_modes.py",
+      "source_sha256": "a7d2954ff9010cb1af4cb1dbd865fa80eedf81096264ac1a7ee45c2374df6bd7",
+      "release_sha256": "a7d2954ff9010cb1af4cb1dbd865fa80eedf81096264ac1a7ee45c2374df6bd7",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_semproto_topk_export.py",
+      "source_sha256": "81c4cf630cc59866c273cdd1028680d0a2f42d836bdfeab4059527d605326431",
+      "release_sha256": "81c4cf630cc59866c273cdd1028680d0a2f42d836bdfeab4059527d605326431",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_source_heldout_protocol.py",
+      "source_sha256": "116203711cb4ad4bc662c4d9bc4a2da7029b12289f00810d47e71b813077a9fb",
+      "release_sha256": "116203711cb4ad4bc662c4d9bc4a2da7029b12289f00810d47e71b813077a9fb",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_source_heldout_runner_guards.py",
+      "source_sha256": "7ec6c790d18daec767beb7560c26f1413fc03829670ebe22bcf626e7d6e0c073",
+      "release_sha256": "7ec6c790d18daec767beb7560c26f1413fc03829670ebe22bcf626e7d6e0c073",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_splitting.py",
+      "source_sha256": "92f2e12569e38103ea8c1aa720ff987b23c472adbc3db5feeceb8cd5175049b9",
+      "release_sha256": "92f2e12569e38103ea8c1aa720ff987b23c472adbc3db5feeceb8cd5175049b9",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_tbs_mil_aggregators.py",
+      "source_sha256": "72a5d896a73bb3511af2c28c2943797c5cc54ca61f25e967aceda0182e9805cb",
+      "release_sha256": "72a5d896a73bb3511af2c28c2943797c5cc54ca61f25e967aceda0182e9805cb",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_unicas_integration.py",
+      "source_sha256": "2f07005069fc149fd28ab93373caccf765c56e17ddfaed2322079fbae141b29d",
+      "release_sha256": "2f07005069fc149fd28ab93373caccf765c56e17ddfaed2322079fbae141b29d",
+      "credential_literals_redacted": false
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/test_validation_bias.py",
+      "source_sha256": "2a13bb12c546f6fc0d0b0201ddd84ec16e8abd4470d456363b76cef4988f9248",
+      "release_sha256": "2a13bb12c546f6fc0d0b0201ddd84ec16e8abd4470d456363b76cef4988f9248",
+      "credential_literals_redacted": false
+    }
+  ],
+  "excluded_source": [
+    {
+      "path": "projects/TBSV6_DEC/._FULL_DEC_TOP6_FEASIBILITY_2026-09-08.md",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._dec_evidence_validity_common_override.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._dec_evidence_validity_suite.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._dec_support_prioritized_balanced_override.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._equal_supervision_flat_multitask_independent.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._equal_supervision_hierarchical_independent_heads.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._equal_supervision_hierarchical_learned_prototypes.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._equal_supervision_hierarchical_learned_prototypes_dec.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_comparison_dsmil.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_comparison_midnight.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_comparison_moozy.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_comparison_moozy_lunit.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_comparison_phikon_v2.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_comparison_plip.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_comparison_unicas_multi_aggregator.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_tbs_abmil.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_tbs_clam_style.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_tbs_conv_mil.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_tbs_dsmil_style.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_tbs_mean_mil.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._mil_tbs_same_head_common.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/configs/._source_heldout_fixed_roi.yaml",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/._DEC_EVIDENCE_VALIDITY_PROTOCOL.md",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/._DEC_SUPPORT_PRIORITIZED_REWEIGHTING_20260915.md",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/._DSMIL_COMPARISON_PROTOCOL.md",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/._EQUAL_SUPERVISION_PROTOCOL.md",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/._MIL_TBS_SAME_HEAD_PROTOCOL.md",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/docs/._SOURCE_HELDOUT_PROTOCOL.md",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._audit_equal_supervision_configs.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._audit_source_heldout_feasibility.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._cache_hf_pathology_features.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._cache_mil_features.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._cache_moozy_case_features.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._check_source_heldout_ready.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._check_unicas_integration.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._evaluate_positive_mil.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._export_dec_predictions.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._export_mil_topk.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._export_semproto_topk.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._import_current_doctor_reviews.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._prepare_source_heldout.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._queue_dec_evidence_validity_after_comparisons.sh",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._resume_dec_evidence_validity_after_conflict_fix.sh",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._run_equal_supervision.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._run_mil_baseline.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._run_mil_tbs_same_head.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._run_source_heldout.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._run_source_heldout_suite.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._start_dec_support_prioritized_validation.sh",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._start_mil_tbs_same_head_suite.sh",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._summarize_dec_evidence_validity.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._summarize_dec_reweighting_validation.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._summarize_equal_supervision.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._summarize_mil_comparison.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/scripts/._summarize_source_heldout.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/._datasets.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/._doctor_feedback_v2.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/data/._roi_linkage.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/._equal_supervision.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/._run.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/evaluation/._source_heldout.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/._factory.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/._hf_pathology.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/._mil_baselines.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/._moozy.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/._semproto.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/models/._unicas.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/reporting/._calibration.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tbsv6/training/._engine.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_dec_evidence_validity_summary.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_equal_supervision_protocol.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_equal_supervision_runner.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_equal_supervision_summary.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_hf_pathology_integration.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_mil_baselines.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_mil_tbs_same_head_protocol.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_mil_topk_export.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_moozy_integration.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_semantic_head_modes.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_semproto_topk_export.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_source_heldout_protocol.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_source_heldout_runner_guards.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    },
+    {
+      "path": "projects/TBSV6_DEC/tests/._test_unicas_integration.py",
+      "reason": "non-UTF-8; requires manual text/secret inspection",
+      "source_sha256": "4b0a741004115fb7a22ffb11abf9630e24376bbbaa05e0e6e7a64025d37c2aa5"
+    }
+  ]
+}

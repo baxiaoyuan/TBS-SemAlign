@@ -1,0 +1,6 @@
+experiment:
+  id: clam_style_tbs
+  label: CLAM-style aggregator + identical TBS explanation head
+  algorithm_fidelity: style_not_full_clam
+semalign:
+  case_aggregator: clam_style

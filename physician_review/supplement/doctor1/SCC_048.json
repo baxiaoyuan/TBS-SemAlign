@@ -1,0 +1,78 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "SCC_048",
+  "reviewer": "doctor1",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.5504891872406006,
+  "source_group_id": "lbc:image:7f1f228a31e29300705b",
+  "source_record_id": "lbc:920217bb0279fc62fe5d",
+  "evidence_sufficiency": "insufficient",
+  "contradiction_level": "strong",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "basal_parabasal",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "other"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "repair",
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "repair",
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "repair"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "repair"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "out_of_focus",
+        "other"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+schema_version: 2
+protocol_name: fixed_official_midnight12k_conv_mil_v1
+backbone: midnight12k_dinov2_vitg14
+pretrained: true
+feature_encoder:
+  provider: huggingface_official
+  kind: midnight
+  repository_id: kaiko-ai/midnight
+  revision: adc6b15679c981cce6f9b018bbad09d16eeeda9f
+  model_class: transformers.AutoModel
+  processor_class: torchvision.transforms.v2.Compose
+  model_dir: assets/foundation_models/midnight
+  weight_filename: model.safetensors
+  expected_weight_sha256: 52c14f20386ca17c2af8a7bf32c31c352668a8fbf6aefc88d86be6eaa0c72ca1
+  expected_config_sha256: 0362e014a3f3b1ad2f2faf115d21cbc05ed48b3a6114bdb4ddec897bc83cc0fd
+  expected_transform_sha256: c6e0734d6b09f288708613c66934aac60e07a64ef626782dbb830bbfb5f14f0a
+  input_size: 224
+  output_dimension: 3072
+
+roi_count: 24
+roi_size: 224
+feature_batch_size: 1
+encoder_microbatch_size: 24
+hidden_dim: 256
+train_batch_size: 64
+epochs: 80
+minimum_epochs: 15
+early_stopping_patience: 12
+learning_rate: 0.001
+weight_decay: 0.0001
+label_smoothing: 0.05
+case_class_weights: [0.75, 1.50, 1.75, 3.00]
+selection_metric: macro_f1
+models: [conv_mil]
+seeds: [260830, 260831, 260832]
+clam_k_sample: 8
+clam_subtyping: true
+clam_instance_loss_weight: 0.3
+group_aggregation: mean_probability
+group_conflict_policy: exclude
+bootstrap_repetitions: 2000
+confidence_level: 0.95

@@ -1,0 +1,41 @@
+[
+  {
+    "accuracy_mean": 0.8160919540229884,
+    "accuracy_std": 0.03887284269674909,
+    "balanced_accuracy_mean": 0.8292725646611815,
+    "balanced_accuracy_std": 0.01986603169183702,
+    "binary_accuracy_mean": 0.8591954022988505,
+    "binary_accuracy_std": 0.03292080240629198,
+    "binary_auroc_mean": 0.9625950176864605,
+    "binary_auroc_std": 0.0027663093173010134,
+    "class_0_recall_mean": 0.8062015503875969,
+    "class_0_recall_std": 0.06345234706877868,
+    "class_1_recall_mean": 0.8947368421052632,
+    "class_1_recall_std": 0.09116056881941456,
+    "class_2_recall_mean": 0.6756756756756758,
+    "class_2_recall_std": 0.09744733176929704,
+    "class_3_recall_mean": 0.9404761904761906,
+    "class_3_recall_std": 0.041239304942116105,
+    "macro_auroc_mean": 0.961843366233846,
+    "macro_auroc_std": 0.006505666405224563,
+    "macro_f1_mean": 0.7815364454151159,
+    "macro_f1_std": 0.03936749752112546,
+    "model": "dsmil",
+    "multiclass_brier_mean": 0.27334058430303254,
+    "multiclass_brier_std": 0.04608350970801041,
+    "multiclass_nll_mean": 0.503492009015619,
+    "multiclass_nll_std": 0.0680911403826018,
+    "seed_ids": [
+      260830,
+      260831,
+      260832
+    ],
+    "seeds": 3,
+    "sensitivity_mean": 0.970873786407767,
+    "sensitivity_std": 0.009708737864077666,
+    "specificity_mean": 0.7700258397932817,
+    "specificity_std": 0.0645477829291824,
+    "top_label_ece_15bin_mean": 0.06598240359180574,
+    "top_label_ece_15bin_std": 0.01619774385486015
+  }
+]

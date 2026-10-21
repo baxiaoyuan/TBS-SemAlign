@@ -1,0 +1,34 @@
+{
+  "stage": "semproto",
+  "best": {
+    "accuracy": 0.7553763440860215,
+    "balanced_accuracy": 0.708082869511441,
+    "macro_f1": 0.7208222320225586,
+    "macro_recall": 0.708082869511441,
+    "macro_auroc": 0.8865953825709975,
+    "class_0_recall": 0.9455782312925171,
+    "class_0_f1": 0.9205298013245033,
+    "class_1_recall": 0.64,
+    "class_1_f1": 0.6666666666666666,
+    "class_2_recall": 0.6285714285714286,
+    "class_2_f1": 0.5569620253164557,
+    "class_3_recall": 0.6181818181818182,
+    "class_3_f1": 0.7391304347826086,
+    "epoch": 78,
+    "train_loss": 0.9193327375304647,
+    "doctor_replay_loss": 0.0003465519662391859,
+    "val_loss": 2.3199123919651075,
+    "learning_rate_backbone": 1.063576449632933e-05,
+    "learning_rate_heads": 5.29905966423769e-05
+  },
+  "doctor_ranker_pretrain": {
+    "rows": 1390,
+    "epochs": 20,
+    "last_loss": 0.10223354991027263
+  },
+  "semantic_pretrain": {
+    "rows": 1979,
+    "epochs": 30,
+    "last_loss": 0.8906053805592085
+  }
+}

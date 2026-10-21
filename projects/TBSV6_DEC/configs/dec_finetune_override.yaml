@@ -1,0 +1,43 @@
+schema_version: 1
+seed: 260826
+runtime:
+  workers: 12
+  deterministic: true
+semalign:
+  # Warm-start only; optimizer state and test predictions are not reused.
+  initial_checkpoint: /hy-tmp/TBS/TBSV6/results/main/semproto/best.pt
+  pretrained: false
+  use_doctor_feedback: false
+  doctor_ranker_pretrain_epochs: 0
+  doctor_replay_weight: 0.0
+  semantic_pretrain_epochs: 0
+  epochs: 40
+  minimum_epochs: 15
+  early_stopping_patience: 12
+  learning_rate: 0.00003
+  backbone_learning_rate: 0.000003
+  selection_metric: group_macro_f1
+  group_aggregation: mean_probability
+  group_conflict_policy: exclude
+  losses:
+    diagnosis: 1.0
+    binary: 0.35
+    positive_subtype: 0.75
+    roi_diagnosis: 1.0
+    phenotype: 0.6
+    evidence: 0.8
+    confounder: 0.6
+    prototype: 0.0
+    dec: 0.35
+    ordinal: 0.25
+    clinical_ranker: 0.8
+    domain_adversarial: 0.15
+  dec:
+    topk: 4
+    support_weight: 0.55
+    sufficiency_weight: 0.35
+    contradiction_weight: 0.10
+    margin: 0.15
+evaluation:
+  bootstrap_repetitions: 2000
+  confidence_level: 0.95

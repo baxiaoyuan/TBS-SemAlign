@@ -1,0 +1,121 @@
+{
+  "snapshot_utc": "2026-10-21T05:15:27.457620+00:00",
+  "class_summary": {
+    "NILM": {
+      "reports": 50,
+      "initial_available": [
+        50,
+        50
+      ],
+      "supplement_available": [
+        50,
+        50
+      ],
+      "support_counts": [
+        50,
+        48,
+        48
+      ],
+      "sufficient_counts": [
+        49,
+        49,
+        49
+      ],
+      "strict_eq_counts": [
+        49,
+        49,
+        49
+      ]
+    },
+    "LSIL": {
+      "reports": 50,
+      "initial_available": [
+        50,
+        50
+      ],
+      "supplement_available": [
+        50,
+        50
+      ],
+      "support_counts": [
+        9,
+        0,
+        0
+      ],
+      "sufficient_counts": [
+        10,
+        0,
+        0
+      ],
+      "strict_eq_counts": [
+        10,
+        0,
+        0
+      ]
+    },
+    "HSIL": {
+      "reports": 50,
+      "initial_available": [
+        50,
+        50
+      ],
+      "supplement_available": [
+        50,
+        50
+      ],
+      "support_counts": [
+        22,
+        1,
+        1
+      ],
+      "sufficient_counts": [
+        21,
+        1,
+        0
+      ],
+      "strict_eq_counts": [
+        21,
+        1,
+        0
+      ]
+    },
+    "SCC": {
+      "reports": 50,
+      "initial_available": [
+        50,
+        50
+      ],
+      "supplement_available": [
+        50,
+        50
+      ],
+      "support_counts": [
+        34,
+        9,
+        9
+      ],
+      "sufficient_counts": [
+        30,
+        3,
+        3
+      ],
+      "strict_eq_counts": [
+        28,
+        3,
+        3
+      ]
+    }
+  },
+  "count_order": [
+    "Reader 1",
+    "Reader 2",
+    "intersection"
+  ],
+  "report_count": 200,
+  "source_counts": {
+    "lbc": 185,
+    "riva": 15
+  },
+  "unique_source_groups": 188,
+  "missing_is_not_negative": true
+}

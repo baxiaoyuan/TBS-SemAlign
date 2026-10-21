@@ -1,0 +1,702 @@
+{
+  "version": "20260919_mcq_v4",
+  "option_order_version": "20260919_mcq_v2",
+  "model": "MBZUAI/MedMO-4B",
+  "revision": "0e220705d851598b37725326aadb852aa8b37f43",
+  "script_sha256": "5eef3ca0cfd927a00b2aaaa18e377e3dd70657d26fc2a8d57332793e18b2e3f6",
+  "rules": "Research evaluation of displayed cervical cytology images only, not clinical diagnosis. Judge only visible evidence. No reference diagnosis or human ratings are provided. Do not assume a proposed diagnosis is correct. If the image does not permit a judgment, choose the uncertainty option. A normal cell alone cannot establish NILM for a whole case. ",
+  "answer_format": "Choose exactly one option. Return only its letter enclosed in <answer> and </answer>, for example <answer>B</answer>. Do not repeat the options or produce JSON.",
+  "questions_template": [
+    [
+      "blind.diagnosis",
+      null,
+      "Which diagnosis is supported by this LIMITED displayed image set?",
+      [
+        "NILM",
+        "LSIL",
+        "HSIL",
+        "SCC",
+        "other",
+        "indeterminate"
+      ]
+    ],
+    [
+      "blind.assessable",
+      null,
+      "Is this displayed image set interpretable for the requested cytology assessment?",
+      [
+        "yes",
+        "no"
+      ]
+    ],
+    [
+      "report.evidence_sufficiency",
+      null,
+      "The report proposes PROPOSED_DIAGNOSIS. How sufficient is the displayed evidence to support this proposal?",
+      [
+        "sufficient",
+        "borderline",
+        "insufficient",
+        "unassessable"
+      ]
+    ],
+    [
+      "report.contradiction_level",
+      null,
+      "The report proposes PROPOSED_DIAGNOSIS. Does the displayed evidence actively contradict the proposal? Missing support is not by itself a contradiction.",
+      [
+        "none",
+        "weak",
+        "strong",
+        "unassessable"
+      ]
+    ],
+    [
+      "report.overall_compatibility",
+      null,
+      "The report proposes PROPOSED_DIAGNOSIS. How compatible is this proposal with the displayed evidence?",
+      [
+        "compatible",
+        "partially_compatible",
+        "incompatible",
+        "unassessable"
+      ]
+    ],
+    [
+      "report.strongest_alternative_diagnosis",
+      null,
+      "The report proposes PROPOSED_DIAGNOSIS. What is the strongest supported alternative? Choose none if no alternative is supported, or indeterminate if this cannot be assessed.",
+      [
+        "NILM",
+        "LSIL",
+        "HSIL",
+        "SCC",
+        "other",
+        "none",
+        "indeterminate"
+      ]
+    ],
+    [
+      "R1.readability",
+      0,
+      "How readable is this individual ROI for cytological assessment?",
+      [
+        "adequate",
+        "limited",
+        "unassessable"
+      ]
+    ],
+    [
+      "R1.support",
+      0,
+      "The report proposes PROPOSED_DIAGNOSIS. Does THIS ROI contain visible evidence supporting that diagnosis? Judge this ROI, not the entire slide.",
+      [
+        "supports",
+        "does_not_support",
+        "indeterminate"
+      ]
+    ],
+    [
+      "R1.confounder.inflammation",
+      0,
+      "Is inflammation present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R1.confounder.repair_metaplasia",
+      0,
+      "Is repair metaplasia present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R1.confounder.cell_overlap",
+      0,
+      "Is cell overlap present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R1.confounder.mucus_debris",
+      0,
+      "Is mucus debris present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R1.confounder.non_epithelial",
+      0,
+      "Is non epithelial present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R1.confounder.out_of_focus",
+      0,
+      "Is out of focus present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R1.confounder.poor_stain",
+      0,
+      "Is poor stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R1.confounder.other",
+      0,
+      "Is another visual confounding factor not covered by inflammation, repair/metaplasia, cell overlap, mucus/debris, non-epithelial material, focus or stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.readability",
+      1,
+      "How readable is this individual ROI for cytological assessment?",
+      [
+        "adequate",
+        "limited",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.support",
+      1,
+      "The report proposes PROPOSED_DIAGNOSIS. Does THIS ROI contain visible evidence supporting that diagnosis? Judge this ROI, not the entire slide.",
+      [
+        "supports",
+        "does_not_support",
+        "indeterminate"
+      ]
+    ],
+    [
+      "R2.confounder.inflammation",
+      1,
+      "Is inflammation present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.confounder.repair_metaplasia",
+      1,
+      "Is repair metaplasia present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.confounder.cell_overlap",
+      1,
+      "Is cell overlap present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.confounder.mucus_debris",
+      1,
+      "Is mucus debris present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.confounder.non_epithelial",
+      1,
+      "Is non epithelial present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.confounder.out_of_focus",
+      1,
+      "Is out of focus present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.confounder.poor_stain",
+      1,
+      "Is poor stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R2.confounder.other",
+      1,
+      "Is another visual confounding factor not covered by inflammation, repair/metaplasia, cell overlap, mucus/debris, non-epithelial material, focus or stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.readability",
+      2,
+      "How readable is this individual ROI for cytological assessment?",
+      [
+        "adequate",
+        "limited",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.support",
+      2,
+      "The report proposes PROPOSED_DIAGNOSIS. Does THIS ROI contain visible evidence supporting that diagnosis? Judge this ROI, not the entire slide.",
+      [
+        "supports",
+        "does_not_support",
+        "indeterminate"
+      ]
+    ],
+    [
+      "R3.confounder.inflammation",
+      2,
+      "Is inflammation present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.confounder.repair_metaplasia",
+      2,
+      "Is repair metaplasia present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.confounder.cell_overlap",
+      2,
+      "Is cell overlap present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.confounder.mucus_debris",
+      2,
+      "Is mucus debris present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.confounder.non_epithelial",
+      2,
+      "Is non epithelial present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.confounder.out_of_focus",
+      2,
+      "Is out of focus present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.confounder.poor_stain",
+      2,
+      "Is poor stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R3.confounder.other",
+      2,
+      "Is another visual confounding factor not covered by inflammation, repair/metaplasia, cell overlap, mucus/debris, non-epithelial material, focus or stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.readability",
+      3,
+      "How readable is this individual ROI for cytological assessment?",
+      [
+        "adequate",
+        "limited",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.support",
+      3,
+      "The report proposes PROPOSED_DIAGNOSIS. Does THIS ROI contain visible evidence supporting that diagnosis? Judge this ROI, not the entire slide.",
+      [
+        "supports",
+        "does_not_support",
+        "indeterminate"
+      ]
+    ],
+    [
+      "R4.confounder.inflammation",
+      3,
+      "Is inflammation present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.confounder.repair_metaplasia",
+      3,
+      "Is repair metaplasia present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.confounder.cell_overlap",
+      3,
+      "Is cell overlap present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.confounder.mucus_debris",
+      3,
+      "Is mucus debris present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.confounder.non_epithelial",
+      3,
+      "Is non epithelial present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.confounder.out_of_focus",
+      3,
+      "Is out of focus present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.confounder.poor_stain",
+      3,
+      "Is poor stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R4.confounder.other",
+      3,
+      "Is another visual confounding factor not covered by inflammation, repair/metaplasia, cell overlap, mucus/debris, non-epithelial material, focus or stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.readability",
+      4,
+      "How readable is this individual ROI for cytological assessment?",
+      [
+        "adequate",
+        "limited",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.support",
+      4,
+      "The report proposes PROPOSED_DIAGNOSIS. Does THIS ROI contain visible evidence supporting that diagnosis? Judge this ROI, not the entire slide.",
+      [
+        "supports",
+        "does_not_support",
+        "indeterminate"
+      ]
+    ],
+    [
+      "R5.confounder.inflammation",
+      4,
+      "Is inflammation present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.confounder.repair_metaplasia",
+      4,
+      "Is repair metaplasia present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.confounder.cell_overlap",
+      4,
+      "Is cell overlap present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.confounder.mucus_debris",
+      4,
+      "Is mucus debris present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.confounder.non_epithelial",
+      4,
+      "Is non epithelial present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.confounder.out_of_focus",
+      4,
+      "Is out of focus present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.confounder.poor_stain",
+      4,
+      "Is poor stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R5.confounder.other",
+      4,
+      "Is another visual confounding factor not covered by inflammation, repair/metaplasia, cell overlap, mucus/debris, non-epithelial material, focus or stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.readability",
+      5,
+      "How readable is this individual ROI for cytological assessment?",
+      [
+        "adequate",
+        "limited",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.support",
+      5,
+      "The report proposes PROPOSED_DIAGNOSIS. Does THIS ROI contain visible evidence supporting that diagnosis? Judge this ROI, not the entire slide.",
+      [
+        "supports",
+        "does_not_support",
+        "indeterminate"
+      ]
+    ],
+    [
+      "R6.confounder.inflammation",
+      5,
+      "Is inflammation present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.confounder.repair_metaplasia",
+      5,
+      "Is repair metaplasia present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.confounder.cell_overlap",
+      5,
+      "Is cell overlap present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.confounder.mucus_debris",
+      5,
+      "Is mucus debris present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.confounder.non_epithelial",
+      5,
+      "Is non epithelial present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.confounder.out_of_focus",
+      5,
+      "Is out of focus present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.confounder.poor_stain",
+      5,
+      "Is poor stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ],
+    [
+      "R6.confounder.other",
+      5,
+      "Is another visual confounding factor not covered by inflammation, repair/metaplasia, cell overlap, mucus/debris, non-epithelial material, focus or stain present as a potentially misleading factor in this ROI?",
+      [
+        "present",
+        "absent",
+        "unassessable"
+      ]
+    ]
+  ],
+  "image_protocol": "Original six ROIs; report questions see all six; ROI questions see only that ROI; aspect ratio retained, 256^2 to 512^2 processor pixel budget",
+  "manifest_sha256": "ef29371624dbf76e0513266bb0c2a9fa943bd579ff8d2e93bdf93ec630ed28e8",
+  "seed": 260919,
+  "decode": "unconstrained greedy, max_new_tokens=128",
+  "processor_use_fast": false,
+  "option_order": "Deterministic shuffled options by version, blind_id and question; identical between models",
+  "batch_size": 4,
+  "n_reports": 200,
+  "pilot_reports": 4,
+  "invalid_handling": "Retain raw output, do not impute or score as negative; no answer-based retry",
+  "parser_change": "Accept exact single-letter answer or matching letter plus complete option text; no free-text inference",
+  "reused_pilot": "Reparse every existing v2 question record once, including invalid records, without regenerating. Same prompts, option ordering, model, seed and input hashes. Preserve source protocol hash and original status.",
+  "human_scores_in_prompt": false,
+  "ground_truth_in_prompt": false,
+  "limits": [
+    "AI sensitivity analysis, not human adjudication",
+    "No clinical validity implied by valid format",
+    "Previously selected/used report cohort, not untouched external evaluation",
+    "New MCQ protocol, not directly pooled with v1 free JSON audit",
+    "No free-text morphological justification collected in this MCQ protocol",
+    "No human consensus gold standard; possible model-family and option-position effects"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "clinical_ranker": {
+    "accuracy": 0.8811475409836066,
+    "auroc": 0.9228235294117647,
+    "f1": 0.8663594470046083,
+    "status": "held_out_by_review_case",
+    "support": 244
+  },
+  "diagnosis": {
+    "accuracy": 0.7884615384615384,
+    "balanced_accuracy": 0.7688714484353429,
+    "binary_accuracy": 0.8884615384615384,
+    "binary_auroc": 0.9225187406296852,
+    "class_0_f1": 0.8962962962962963,
+    "class_0_recall": 0.8344827586206897,
+    "class_1_f1": 0.6666666666666666,
+    "class_1_recall": 0.7837837837837838,
+    "class_2_f1": 0.5333333333333333,
+    "class_2_recall": 0.5454545454545454,
+    "class_3_f1": 0.8493150684931506,
+    "class_3_recall": 0.9117647058823529,
+    "macro_auroc": 0.9240927721700051,
+    "macro_f1": 0.7364028411973617,
+    "macro_recall": 0.7688714484353429,
+    "sensitivity": 0.9739130434782609,
+    "specificity": 0.8206896551724138,
+    "support_cases": 260
+  },
+  "evidence": {
+    "publication_metric_available": false,
+    "status": "awaiting_direct_pathologist_evidence_labels",
+    "support": 0
+  },
+  "locator": {
+    "average_precision": 0.21871128022976866,
+    "f1": 0.03745583038869258,
+    "matched_class_accuracy": 0.7857142857142857,
+    "matched_class_support": 56,
+    "positive_field_recall_at_6": 0.9,
+    "precision": 0.01909221902017291,
+    "recall": 0.9814814814814815,
+    "support_fields": 183
+  },
+  "segmenter": {
+    "boundary_f1": 0.4067639021822914,
+    "cell_dice": 0.8781857676176374,
+    "cell_iou": 0.794979589290103,
+    "nucleus_dice": 0.925921036655128,
+    "nucleus_iou": 0.8660767553785856,
+    "support_cells": 521
+  }
+}

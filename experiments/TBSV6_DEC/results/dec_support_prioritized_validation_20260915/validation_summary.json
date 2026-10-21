@@ -1,0 +1,76 @@
+{
+  "status": "validation_only_complete",
+  "test_predictions_read": false,
+  "selection_boundary": "Exploratory candidate may proceed to a frozen test only if validation Macro-F1 does not fall by more than 0.5 percentage points versus the registered default, and compatibility or target margin improves.",
+  "per_seed": [
+    {
+      "seed": 260830,
+      "support_groups": 246,
+      "case_macro_f1": 0.9282424031043887,
+      "compatibility_accuracy": 0.926829268292683,
+      "target_margin_mean": 0.4729968271747062,
+      "predicted_support_mean": 0.8159798487597771,
+      "predicted_sufficiency_mean": 0.575461064092134,
+      "predicted_contradiction_mean": 0.2633639457306468,
+      "qualification_q20_for_80pct_coverage": 0.18246965110301971,
+      "prediction_sha256": "5b1af947c6210c3a7f0bc43caab5b5dc2e53156efae18998a8da6d3450818058",
+      "checkpoint_sha256": "b28a8a0b6db1d1d85512079127c3d6057fe63ff67a9bbadcaade541e8a44354f"
+    },
+    {
+      "seed": 260831,
+      "support_groups": 246,
+      "case_macro_f1": 0.9226821535272239,
+      "compatibility_accuracy": 0.926829268292683,
+      "target_margin_mean": 0.47549811561095234,
+      "predicted_support_mean": 0.8092352098558628,
+      "predicted_sufficiency_mean": 0.5813959220104636,
+      "predicted_contradiction_mean": 0.2623605833723351,
+      "qualification_q20_for_80pct_coverage": 0.19405603408813477,
+      "prediction_sha256": "57694aefc878525139da56a1329b06af56ee3ad658856e55781e38403476c2fb",
+      "checkpoint_sha256": "fda945a224b0d0f9e7ad5adbc7e09c9ed305b0009e119207ac762a56a291e12a"
+    },
+    {
+      "seed": 260832,
+      "support_groups": 246,
+      "case_macro_f1": 0.9205701530960385,
+      "compatibility_accuracy": 0.9105691056910569,
+      "target_margin_mean": 0.4591066014453518,
+      "predicted_support_mean": 0.7999588282089197,
+      "predicted_sufficiency_mean": 0.575770958722156,
+      "predicted_contradiction_mean": 0.2677067112597553,
+      "qualification_q20_for_80pct_coverage": 0.1849612593650818,
+      "prediction_sha256": "66ffd707a7e9e88df7671cd834e84e15df7e17af43e5cafae720d437a3f8e2ba",
+      "checkpoint_sha256": "3d0013c2faf3dd33ff697582d6746b135a49fb0dcbeb1f15a743d32fedf6b87d"
+    }
+  ],
+  "summary": {
+    "case_macro_f1": {
+      "mean": 0.923831569909217,
+      "sd": 0.003963170897406871
+    },
+    "compatibility_accuracy": {
+      "mean": 0.9214092140921409,
+      "sd": 0.009387809255115917
+    },
+    "target_margin_mean": {
+      "mean": 0.46920051474367014,
+      "sd": 0.008830595971722408
+    },
+    "predicted_support_mean": {
+      "mean": 0.8083912956081866,
+      "sd": 0.008043781344356777
+    },
+    "predicted_sufficiency_mean": {
+      "mean": 0.5775426482749179,
+      "sd": 0.003340628313837698
+    },
+    "predicted_contradiction_mean": {
+      "mean": 0.2644770801209124,
+      "sd": 0.0028415791340832006
+    },
+    "qualification_q20_for_80pct_coverage": {
+      "mean": 0.18716231485207876,
+      "sd": 0.006098733607239333
+    }
+  }
+}

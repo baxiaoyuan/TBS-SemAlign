@@ -1,0 +1,5 @@
+schema_version: 1
+semalign:
+  # Select checkpoints on the same fixed, group-level aggregation rule used for
+  # final evaluation. This metric is computed on validation data only.
+  selection_metric: group_positive_mil_balanced_accuracy

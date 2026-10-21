@@ -1,0 +1,41 @@
+schema_version: 1
+data:
+  group_balance_sampling: true
+  positive_sampling_weights: {NILM: 1.0, LSIL: 2.5, HSIL: 3.0, SCC: 6.0}
+  dataset_diagnosis_sampling_weights:
+    cccid_v2: {NILM: 0.75, LSIL: 1.5, HSIL: 2.0, SCC: 3.0}
+    lbc: {NILM: 0.75, LSIL: 3.0, HSIL: 2.5, SCC: 3.0}
+    apcdata: {NILM: 1.0, LSIL: 1.5, HSIL: 1.5, SCC: 1.0}
+    riva: {NILM: 1.0, LSIL: 1.25, HSIL: 1.25, SCC: 2.0}
+semalign:
+  epochs: 40
+  minimum_epochs: 15
+  early_stopping_patience: 12
+  learning_rate: 0.00003
+  backbone_learning_rate: 0.000003
+  label_smoothing: 0.0
+  case_class_weights: [0.75, 1.75, 2.25, 5.00]
+  roi_class_weights: [0.50, 2.00, 3.00, 5.00]
+  selection_metric: group_macro_f1
+  losses:
+    diagnosis: 1.0
+    binary: 0.35
+    positive_subtype: 1.0
+    roi_diagnosis: 1.0
+    phenotype: 0.6
+    evidence: 0.8
+    confounder: 0.6
+    prototype: 0.0
+    dec: 0.25
+    ordinal: 0.25
+    clinical_ranker: 0.8
+    domain_adversarial: 0.20
+  dec:
+    topk: 4
+    support_weight: 0.75
+    sufficiency_weight: 0.15
+    contradiction_weight: 0.10
+    margin: 0.15
+    diagnosis_focal_gamma: 1.5
+evaluation:
+  bootstrap_repetitions: 2000

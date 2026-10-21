@@ -1,0 +1,63 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "NILM_029",
+  "reviewer": "doctor2",
+  "label": "NILM",
+  "model_prediction": "NILM",
+  "model_confidence": 0.9982725381851196,
+  "source_group_id": "lbc:image:e1ee1e86bfd389ce9827",
+  "source_record_id": "lbc:5d421c9eab97bbc2bd45",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "non_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "non_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+experiment:
+  id: dsmil_style_tbs
+  label: DSMIL-style aggregator + identical TBS explanation head
+  algorithm_fidelity: style_not_full_dsmil
+semalign:
+  case_aggregator: dsmil_style

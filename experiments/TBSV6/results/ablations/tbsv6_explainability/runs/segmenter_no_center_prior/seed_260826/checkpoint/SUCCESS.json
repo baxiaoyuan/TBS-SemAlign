@@ -1,0 +1,9 @@
+{
+  "stage": "segmenter",
+  "best": {
+    "epoch": 23,
+    "train_loss": 0.17165917380255943,
+    "val_loss": 0.2885173041373491,
+    "learning_rate": 0.00017706279861544018
+  }
+}

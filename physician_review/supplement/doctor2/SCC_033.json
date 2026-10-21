@@ -1,0 +1,65 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "SCC_033",
+  "reviewer": "doctor2",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.8262682557106018,
+  "source_group_id": "lbc:image:428f1e0a09eb7af203b8",
+  "source_record_id": "lbc:892bdf4dc59171b9c0ff",
+  "evidence_sufficiency": "insufficient",
+  "contradiction_level": "strong",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "non_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "mucus_debris"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "inflammatory",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "non_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "non_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": []
+    }
+  ]
+}

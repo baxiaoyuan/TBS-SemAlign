@@ -1,0 +1,77 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "LSIL_014",
+  "reviewer": "doctor1",
+  "label": "LSIL",
+  "model_prediction": "LSIL",
+  "model_confidence": 0.97007155418396,
+  "source_group_id": "lbc:image:1f01385f4761184fc9da",
+  "source_record_id": "lbc:022a327a8bda845cca05",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "koilocyte_lsil",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "coarse_chromatin"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "cell_overlap"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "inflammatory",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "inflammatory",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    }
+  ]
+}

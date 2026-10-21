@@ -1,0 +1,116 @@
+{
+  "claim_boundary": "This is a frozen-ROI, fixed-feature semantic-stage source-held-out diagnosis experiment; it is not end-to-end external validation.",
+  "code_bundle_sha256": "09c1eab4328420e5c73fbc0cf347c66cfb304776daa24351fba3040a280377e5",
+  "config_path": "/hy-tmp/TBS/TBSV6_DEC/configs/source_heldout_fixed_roi_unweighted.yaml",
+  "config_sha256": "76f196349e9b42e5822858a619f7b6743d65c5a147e46153d6e5b5eb6fbc3c8f",
+  "configuration": {
+    "backbone": "convnextv2_tiny.fcmae_ft_in22k_in1k",
+    "bootstrap_repetitions": 2000,
+    "cache_schema_version": 2,
+    "calibration_bins": 15,
+    "case_class_weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "claim_boundary": "not_end_to_end_and_not_external_validation",
+    "clam_instance_loss_weight": 0.3,
+    "clam_k_sample": 8,
+    "clam_subtyping": true,
+    "class_names": [
+      "NILM",
+      "LSIL",
+      "HSIL",
+      "SCC"
+    ],
+    "confidence_level": 0.95,
+    "early_stopping_patience": 12,
+    "encoder_frozen": true,
+    "epochs": 80,
+    "expected_sources": [
+      "apcdata",
+      "cccid_v2",
+      "lbc",
+      "riva"
+    ],
+    "gradient_clip_norm": 5.0,
+    "group_aggregation": "mean_probability",
+    "group_conflict_policy": "exclude",
+    "hidden_dim": 256,
+    "label_smoothing": 0.05,
+    "learning_rate": 0.001,
+    "minimum_epochs": 15,
+    "minimum_learning_rate": 1e-06,
+    "minimum_support": {
+      "heldout_groups_per_class": 8,
+      "train_groups_per_class": 8,
+      "validation_groups_per_class": 2
+    },
+    "models": [
+      "mean_mil",
+      "clam",
+      "conv_mil"
+    ],
+    "pretrained": true,
+    "protocol_display_name": "fixed-ROI semantic-stage source-held-out (unweighted ERM rerun)",
+    "protocol_role": "fixed_roi_semantic_stage_source_held_out",
+    "resource_estimate": {
+      "gpu_minutes_per_run_range": [
+        1.0,
+        3.0
+      ],
+      "pilot_runs_before_full_suite": 1,
+      "recommended_gpu_concurrency": 1,
+      "run_artifact_disk_reserve_gb": 1.0,
+      "schema_v2_feature_cache_expected_records": 2595,
+      "schema_v2_feature_cache_expected_valid_rois": 27478,
+      "schema_v2_feature_cache_gpu_minutes_range": [
+        12.0,
+        40.0
+      ],
+      "schema_v2_feature_cache_reserve_gb": 0.25
+    },
+    "roi_count": 24,
+    "runtime": {
+      "accelerator": "cuda",
+      "deterministic": true,
+      "precision": "bf16"
+    },
+    "sampling_class_weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "schema_version": 1,
+    "seeds": [
+      260830,
+      260831,
+      260832
+    ],
+    "selection_metric": "macro_f1",
+    "split_seed": 260901,
+    "train_batch_size": 128,
+    "validation_fraction": 0.15,
+    "weight_decay": 0.0001
+  },
+  "fold_assignment_sha256": "c44eb11826687b05f5946d2cd8b8146fdef83575aa78a9cf5109ceeca30f4eb4",
+  "fold_manifest_sha256": "8a669b4a99ef32b1b12a3f92abba876441603ca1aadb90c0ef5edef3b6007f30",
+  "heldout_source": "lbc",
+  "model": "clam",
+  "protocol_display_name": "fixed-ROI semantic-stage source-held-out",
+  "protocol_plan_sha256": "d7609488a01abab56a96d110bd5c8773387d2f741118a80495abcc201047a64d",
+  "protocol_role": "fixed_roi_semantic_stage_source_held_out",
+  "runtime_environment": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "schema_version": 1,
+  "seed": 260832,
+  "selection": {
+    "heldout_cache_opened_during_train_val_stage": false,
+    "historical_mixed_source_checkpoint_reuse_permitted": false,
+    "metric": "macro_f1",
+    "split": "validation_from_non_heldout_sources_only"
+  }
+}

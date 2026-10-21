@@ -1,0 +1,56 @@
+{
+  "started": 1789775315.2373803,
+  "selection_reason": "transport availability and official 2026 medical publication, not favorable output",
+  "models": [
+    "yuxianglai117/Med-R1",
+    "MBZUAI/MedMO-4B"
+  ],
+  "paused": [
+    "MBZUAI/MedMO-4B-Next"
+  ],
+  "runs": [
+    {
+      "model": "yuxianglai117/Med-R1",
+      "stage": "download",
+      "attempt": 1,
+      "log": "/hy-tmp/TBS/TBSV6_DEC/results/ai_report_audit_20260918/Med-R1.download.20260919_074835.attempt1.log",
+      "started": 1789775315.2373962,
+      "pid": 16096,
+      "return_code": 0,
+      "finished": 1789776095.2771573
+    },
+    {
+      "model": "yuxianglai117/Med-R1",
+      "stage": "pilot_4_reports",
+      "attempt": 1,
+      "log": "/hy-tmp/TBS/TBSV6_DEC/results/ai_report_audit_20260918/Med-R1.pilot_4_reports.20260919_074835.attempt1.log",
+      "started": 1789776095.2776062,
+      "pid": 22886,
+      "return_code": 1,
+      "finished": 1789776125.279514
+    },
+    {
+      "model": "MBZUAI/MedMO-4B",
+      "stage": "download",
+      "attempt": 1,
+      "log": "/hy-tmp/TBS/TBSV6_DEC/results/ai_report_audit_20260918/MedMO-4B.download.20260919_074835.attempt1.log",
+      "started": 1789776125.2800019,
+      "pid": 22996,
+      "return_code": 0,
+      "finished": 1789776650.313588
+    },
+    {
+      "model": "MBZUAI/MedMO-4B",
+      "stage": "pilot_4_reports",
+      "attempt": 1,
+      "log": "/hy-tmp/TBS/TBSV6_DEC/results/ai_report_audit_20260918/MedMO-4B.pilot_4_reports.20260919_074835.attempt1.log",
+      "started": 1789776650.3140109,
+      "pid": 27372,
+      "return_code": 1,
+      "finished": 1789776710.3164434
+    }
+  ],
+  "all_completed": false,
+  "current": null,
+  "finished": 1789776710.3168805
+}

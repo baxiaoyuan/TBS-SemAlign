@@ -1,0 +1,19 @@
+schema_version: 1
+data:
+  split_manifest: data/processed/manifests/splits_confirmation_seed260854.jsonl
+  roi_manifest: data/processed/rois/roi_manifest_confirmation_seed260854.jsonl
+semalign:
+  # A checkpoint trained on the original train set would leak confirmation groups.
+  initial_checkpoint: null
+  initial_checkpoint_strict: true
+  initial_checkpoint_allow_shape_mismatch: false
+  pretrained: true
+  semantic_pretrain_epochs: 5
+  semantic_pretrain_roi_count: 4
+  epochs: 40
+  minimum_epochs: 15
+  early_stopping_patience: 12
+  batch_size: 4
+  accumulate_grad_batches: 4
+evaluation:
+  bootstrap_repetitions: 2000

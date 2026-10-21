@@ -1,0 +1,129 @@
+schema_version: 1
+seed: 260826
+project_root: .
+data:
+  manifest: data/processed/manifests/eligible.jsonl
+  split_manifest: data/processed/manifests/splits.jsonl
+  doctor_roi_feedback: data/processed/doctor_reviews/roi_consensus.jsonl
+  roi_manifest: data/processed/rois/roi_manifest.jsonl
+  group_priority: [patient_id, slide_id, specimen_id, source_case_id]
+  train_fraction: 0.70
+  val_fraction: 0.15
+  test_fraction: 0.15
+  minimum_per_class_per_split: 8
+  label_order: [NILM, LSIL, HSIL, SCC]
+  positive_sampling_weights: {NILM: 1.0, LSIL: 2.0, HSIL: 2.0, SCC: 4.0}
+  dataset_diagnosis_sampling_weights:
+    lbc: {NILM: 0.75, LSIL: 5.0, HSIL: 4.0, SCC: 6.0}
+    apcdata: {NILM: 1.0, LSIL: 1.25, HSIL: 1.25, SCC: 1.5}
+    riva: {NILM: 1.0, LSIL: 1.0, HSIL: 1.0, SCC: 1.5}
+    cccid_v2: {NILM: 0.75, LSIL: 1.0, HSIL: 1.0, SCC: 1.5}
+runtime:
+  accelerator: cuda
+  devices: 1
+  precision: bf16
+  workers: 12
+  deterministic: true
+  compile: true
+locator:
+  name: hilo_cyto_locator
+  overview_size: 768
+  native_tile_size: 512
+  native_tile_stride: 384
+  feature_channels: 128
+  epochs: 100
+  minimum_epochs: 30
+  early_stopping_patience: 20
+  batch_size: 8
+  learning_rate: 0.0002
+  weight_decay: 0.0001
+  warmup_epochs: 5
+  center_radius_px: 12
+  class_weights: [0.50, 2.00, 2.50, 4.00]
+  positive_score_threshold: 0.15
+  max_candidates_per_field: 256
+segmenter:
+  name: center_boundary_cytoseg
+  crop_size: 384
+  feature_channels: 96
+  inference_batch_size: 32
+  postprocess_workers: 12
+  epochs: 100
+  minimum_epochs: 30
+  early_stopping_patience: 20
+  batch_size: 16
+  learning_rate: 0.0002
+  weight_decay: 0.0001
+  losses: {dice: 1.0, focal: 1.0, boundary: 1.0, distance: 0.5, topology: 0.25}
+semalign:
+  name: tbs_semproto
+  backbone: convnextv2_tiny.fcmae_ft_in22k_in1k
+  pretrained: true
+  embedding_dim: 384
+  roi_per_field: 24
+  materialize_roi_count: 64
+  report_candidate_count: 64
+  report_roi_count: 6
+  epochs: 160
+  minimum_epochs: 60
+  early_stopping_patience: 30
+  batch_size: 4
+  accumulate_grad_batches: 4
+  learning_rate: 0.0001
+  backbone_learning_rate: 0.00002
+  weight_decay: 0.0001
+  label_smoothing: 0.05
+  case_class_weights: [0.75, 1.50, 1.75, 3.00]
+  roi_class_weights: [0.50, 2.00, 2.50, 4.00]
+  losses:
+    diagnosis: 1.0
+    binary: 0.35
+    positive_subtype: 0.75
+    roi_diagnosis: 1.0
+    phenotype: 0.6
+    evidence: 0.8
+    confounder: 0.6
+    prototype: 0.5
+    ordinal: 0.25
+    clinical_ranker: 0.8
+    domain_adversarial: 0.15
+  doctor_ranker_pretrain_epochs: 20
+  doctor_replay_weight: 0.8
+  doctor_confounder_replay_weight: 0.5
+  doctor_roi_diagnosis_replay_weight: 0.5
+  semantic_pretrain_epochs: 30
+  weak_evidence_weight: 0.35
+roi_selection:
+  max_iou: 0.10
+  min_center_distance_fraction: 0.08
+  max_cosine_similarity: 0.96
+  min_clinical_quality: 0.80
+  max_confounder_probability: 0.50
+  calibration_path: results/main/report_gate_calibration.json
+  calibration_target_precision: 0.90
+  calibration_minimum_accepted: 20
+  positive_minimum: 4
+  confounder_maximum: 1
+evaluation:
+  bootstrap_repetitions: 2000
+  confidence_level: 0.95
+  primary_metrics: [macro_f1, macro_recall, balanced_accuracy, macro_auroc]
+  clinical_metrics: [sensitivity, specificity, positive_recall_at_6, evidence_macro_f1, confounder_auroc]
+  target_development_threshold: 0.90
+report_pool:
+  domain_adapter_path: results/main/riva_crossfit_adapters.json
+  per_class: 50
+  total: 200
+  require_correct_prediction: true
+  require_label_agreement: true
+  require_quality_gate: true
+  require_source_coordinates: true
+  require_six_distinct_rois: true
+  require_unique_source_field_within_class: true
+  max_reports_per_source_group: 5
+  minimum_localization_groups_per_class: 3
+  minimum_field_groups_per_class: {NILM: 20, LSIL: 20, HSIL: 20, SCC: 15}
+  reserve_before_training: true
+  allowed_splits: [review]
+  class_quota: {NILM: 50, LSIL: 50, HSIL: 50, SCC: 50}
+  candidate_buffer_multiplier: 2

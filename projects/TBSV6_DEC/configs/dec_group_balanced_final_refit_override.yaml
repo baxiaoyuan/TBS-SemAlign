@@ -1,0 +1,10 @@
+schema_version: 1
+semalign:
+  # Epoch count was fixed from the mean validation curve of the three
+  # train-only group-balanced runs. The final refit uses train+val and the
+  # last checkpoint, so the test split is never used for epoch selection.
+  training_splits: [train, val]
+  epochs: 5
+  minimum_epochs: 5
+  early_stopping_patience: 0
+  evaluation_checkpoint: last

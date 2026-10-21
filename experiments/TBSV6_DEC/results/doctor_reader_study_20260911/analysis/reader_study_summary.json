@@ -1,0 +1,665 @@
+{
+  "agreement": {
+    "initial.overview_readable": {
+      "n": 199,
+      "agreement": 0.7738693467336684,
+      "kappa": 0.021204503224396057
+    },
+    "initial.roi_coordinates_correct": {
+      "n": 199,
+      "agreement": 0.02512562814070352,
+      "kappa": 0.004794803052175707
+    },
+    "initial.roi_nonoverlap": {
+      "n": 199,
+      "agreement": 0.5979899497487438,
+      "kappa": -0.010024108615657754
+    },
+    "initial.diagnosis_acceptable": {
+      "n": 199,
+      "agreement": 0.628140703517588,
+      "kappa": 0.3761755485893418
+    },
+    "initial.cell_semantics_correct": {
+      "n": 192,
+      "agreement": 0.020833333333333332,
+      "kappa": 0.0001108033240997226
+    },
+    "initial.morphology_evidence_correct": {
+      "n": 192,
+      "agreement": 0.265625,
+      "kappa": 0.01735027223230489
+    },
+    "initial.review_conclusion": {
+      "n": 200,
+      "agreement": 0.43,
+      "kappa": 0.10640799529688422
+    },
+    "supplement.evidence_sufficiency": {
+      "n": 200,
+      "agreement": 0.63,
+      "kappa": 0.3892625758263525
+    },
+    "supplement.contradiction_level": {
+      "n": 200,
+      "agreement": 0.665,
+      "kappa": 0.4387904678142146
+    },
+    "supplement.strongest_alternative_diagnosis": {
+      "n": 200,
+      "agreement": 0.67,
+      "kappa": 0.44732875565231967
+    },
+    "supplement.target_vs_alternative": {
+      "n": 200,
+      "agreement": 0.69,
+      "kappa": 0.4459338695263627
+    },
+    "supplement.overall_compatibility": {
+      "n": 200,
+      "agreement": 0.635,
+      "kappa": 0.40797210169903897
+    },
+    "supplement.compatibility_confidence": {
+      "n": 200,
+      "agreement": 0.245,
+      "kappa": 0.07466985323405952
+    },
+    "initial.roi_status": {
+      "n": 1200,
+      "agreement": 0.8025,
+      "kappa": 0.5241346076620352
+    }
+  },
+  "clinical_endpoints": {
+    "by_reader": {
+      "doctor1": {
+        "model_correct": {
+          "successes": 200,
+          "total": 200,
+          "rate": 1.0,
+          "ci95": [
+            0.9811546736227335,
+            1.0
+          ]
+        },
+        "evidence_sufficient": {
+          "successes": 110,
+          "total": 200,
+          "rate": 0.55,
+          "ci95": [
+            0.48075615138475697,
+            0.6173593159775166
+          ]
+        },
+        "no_strong_contradiction": {
+          "successes": 123,
+          "total": 200,
+          "rate": 0.615,
+          "ci95": [
+            0.5459986722024608,
+            0.6796669027307678
+          ]
+        },
+        "overall_compatible": {
+          "successes": 106,
+          "total": 200,
+          "rate": 0.53,
+          "ci95": [
+            0.4609168291500183,
+            0.5979524512673458
+          ]
+        },
+        "evidence_qualified_correct": {
+          "successes": 109,
+          "total": 200,
+          "rate": 0.545,
+          "ci95": [
+            0.47578611372488105,
+            0.6125178069011651
+          ]
+        }
+      },
+      "doctor2": {
+        "model_correct": {
+          "successes": 200,
+          "total": 200,
+          "rate": 1.0,
+          "ci95": [
+            0.9811546736227335,
+            1.0
+          ]
+        },
+        "evidence_sufficient": {
+          "successes": 53,
+          "total": 200,
+          "rate": 0.265,
+          "ci95": [
+            0.2086815414710911,
+            0.3301757619262242
+          ]
+        },
+        "no_strong_contradiction": {
+          "successes": 68,
+          "total": 200,
+          "rate": 0.34,
+          "ci95": [
+            0.27791545970908793,
+            0.4081150447316374
+          ]
+        },
+        "overall_compatible": {
+          "successes": 52,
+          "total": 200,
+          "rate": 0.26,
+          "ci95": [
+            0.20413830063574687,
+            0.32490745602534116
+          ]
+        },
+        "evidence_qualified_correct": {
+          "successes": 53,
+          "total": 200,
+          "rate": 0.265,
+          "ci95": [
+            0.2086815414710911,
+            0.3301757619262242
+          ]
+        }
+      }
+    },
+    "strict_two_reader": {
+      "model_correct": {
+        "successes": 200,
+        "total": 200,
+        "rate": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "evidence_sufficient": {
+        "successes": 52,
+        "total": 200,
+        "rate": 0.26,
+        "ci95": [
+          0.20413830063574687,
+          0.32490745602534116
+        ]
+      },
+      "no_strong_contradiction": {
+        "successes": 67,
+        "total": 200,
+        "rate": 0.335,
+        "ci95": [
+          0.2732408697841632,
+          0.40297808792033485
+        ]
+      },
+      "overall_compatible": {
+        "successes": 52,
+        "total": 200,
+        "rate": 0.26,
+        "ci95": [
+          0.20413830063574687,
+          0.32490745602534116
+        ]
+      },
+      "evidence_qualified_correct": {
+        "successes": 52,
+        "total": 200,
+        "rate": 0.26,
+        "ci95": [
+          0.20413830063574687,
+          0.32490745602534116
+        ]
+      }
+    },
+    "per_class": {
+      "NILM": {
+        "doctor1": {
+          "model_correct": {
+            "successes": 50,
+            "total": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.9286524008666414,
+              1.0
+            ]
+          },
+          "evidence_sufficient": {
+            "successes": 49,
+            "total": 50,
+            "rate": 0.98,
+            "ci95": [
+              0.8950455641036219,
+              0.9964607407283539
+            ]
+          },
+          "no_strong_contradiction": {
+            "successes": 49,
+            "total": 50,
+            "rate": 0.98,
+            "ci95": [
+              0.8950455641036219,
+              0.9964607407283539
+            ]
+          },
+          "overall_compatible": {
+            "successes": 49,
+            "total": 50,
+            "rate": 0.98,
+            "ci95": [
+              0.8950455641036219,
+              0.9964607407283539
+            ]
+          },
+          "evidence_qualified_correct": {
+            "successes": 49,
+            "total": 50,
+            "rate": 0.98,
+            "ci95": [
+              0.8950455641036219,
+              0.9964607407283539
+            ]
+          }
+        },
+        "doctor2": {
+          "model_correct": {
+            "successes": 50,
+            "total": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.9286524008666414,
+              1.0
+            ]
+          },
+          "evidence_sufficient": {
+            "successes": 49,
+            "total": 50,
+            "rate": 0.98,
+            "ci95": [
+              0.8950455641036219,
+              0.9964607407283539
+            ]
+          },
+          "no_strong_contradiction": {
+            "successes": 49,
+            "total": 50,
+            "rate": 0.98,
+            "ci95": [
+              0.8950455641036219,
+              0.9964607407283539
+            ]
+          },
+          "overall_compatible": {
+            "successes": 49,
+            "total": 50,
+            "rate": 0.98,
+            "ci95": [
+              0.8950455641036219,
+              0.9964607407283539
+            ]
+          },
+          "evidence_qualified_correct": {
+            "successes": 49,
+            "total": 50,
+            "rate": 0.98,
+            "ci95": [
+              0.8950455641036219,
+              0.9964607407283539
+            ]
+          }
+        }
+      },
+      "LSIL": {
+        "doctor1": {
+          "model_correct": {
+            "successes": 50,
+            "total": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.9286524008666414,
+              1.0
+            ]
+          },
+          "evidence_sufficient": {
+            "successes": 10,
+            "total": 50,
+            "rate": 0.2,
+            "ci95": [
+              0.1124375001577611,
+              0.3303710593222542
+            ]
+          },
+          "no_strong_contradiction": {
+            "successes": 12,
+            "total": 50,
+            "rate": 0.24,
+            "ci95": [
+              0.1429739139699173,
+              0.3741268375794292
+            ]
+          },
+          "overall_compatible": {
+            "successes": 10,
+            "total": 50,
+            "rate": 0.2,
+            "ci95": [
+              0.1124375001577611,
+              0.3303710593222542
+            ]
+          },
+          "evidence_qualified_correct": {
+            "successes": 10,
+            "total": 50,
+            "rate": 0.2,
+            "ci95": [
+              0.1124375001577611,
+              0.3303710593222542
+            ]
+          }
+        },
+        "doctor2": {
+          "model_correct": {
+            "successes": 50,
+            "total": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.9286524008666414,
+              1.0
+            ]
+          },
+          "evidence_sufficient": {
+            "successes": 0,
+            "total": 50,
+            "rate": 0.0,
+            "ci95": [
+              6.938893903907228e-18,
+              0.07134759913335872
+            ]
+          },
+          "no_strong_contradiction": {
+            "successes": 0,
+            "total": 50,
+            "rate": 0.0,
+            "ci95": [
+              6.938893903907228e-18,
+              0.07134759913335872
+            ]
+          },
+          "overall_compatible": {
+            "successes": 0,
+            "total": 50,
+            "rate": 0.0,
+            "ci95": [
+              6.938893903907228e-18,
+              0.07134759913335872
+            ]
+          },
+          "evidence_qualified_correct": {
+            "successes": 0,
+            "total": 50,
+            "rate": 0.0,
+            "ci95": [
+              6.938893903907228e-18,
+              0.07134759913335872
+            ]
+          }
+        }
+      },
+      "HSIL": {
+        "doctor1": {
+          "model_correct": {
+            "successes": 50,
+            "total": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.9286524008666414,
+              1.0
+            ]
+          },
+          "evidence_sufficient": {
+            "successes": 21,
+            "total": 50,
+            "rate": 0.42,
+            "ci95": [
+              0.2937500335471198,
+              0.5576655823142176
+            ]
+          },
+          "no_strong_contradiction": {
+            "successes": 27,
+            "total": 50,
+            "rate": 0.54,
+            "ci95": [
+              0.40398871399157477,
+              0.6703034780777566
+            ]
+          },
+          "overall_compatible": {
+            "successes": 19,
+            "total": 50,
+            "rate": 0.38,
+            "ci95": [
+              0.25862789310193596,
+              0.5184955306900703
+            ]
+          },
+          "evidence_qualified_correct": {
+            "successes": 21,
+            "total": 50,
+            "rate": 0.42,
+            "ci95": [
+              0.2937500335471198,
+              0.5576655823142176
+            ]
+          }
+        },
+        "doctor2": {
+          "model_correct": {
+            "successes": 50,
+            "total": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.9286524008666414,
+              1.0
+            ]
+          },
+          "evidence_sufficient": {
+            "successes": 1,
+            "total": 50,
+            "rate": 0.02,
+            "ci95": [
+              0.003539259271646236,
+              0.10495443589637815
+            ]
+          },
+          "no_strong_contradiction": {
+            "successes": 1,
+            "total": 50,
+            "rate": 0.02,
+            "ci95": [
+              0.003539259271646236,
+              0.10495443589637815
+            ]
+          },
+          "overall_compatible": {
+            "successes": 1,
+            "total": 50,
+            "rate": 0.02,
+            "ci95": [
+              0.003539259271646236,
+              0.10495443589637815
+            ]
+          },
+          "evidence_qualified_correct": {
+            "successes": 1,
+            "total": 50,
+            "rate": 0.02,
+            "ci95": [
+              0.003539259271646236,
+              0.10495443589637815
+            ]
+          }
+        }
+      },
+      "SCC": {
+        "doctor1": {
+          "model_correct": {
+            "successes": 50,
+            "total": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.9286524008666414,
+              1.0
+            ]
+          },
+          "evidence_sufficient": {
+            "successes": 30,
+            "total": 50,
+            "rate": 0.6,
+            "ci95": [
+              0.4618143774758936,
+              0.7239161026974346
+            ]
+          },
+          "no_strong_contradiction": {
+            "successes": 35,
+            "total": 50,
+            "rate": 0.7,
+            "ci95": [
+              0.562496495355466,
+              0.8089644649911906
+            ]
+          },
+          "overall_compatible": {
+            "successes": 28,
+            "total": 50,
+            "rate": 0.56,
+            "ci95": [
+              0.4230602802165686,
+              0.6883780078874284
+            ]
+          },
+          "evidence_qualified_correct": {
+            "successes": 29,
+            "total": 50,
+            "rate": 0.58,
+            "ci95": [
+              0.4423344176857823,
+              0.7062499664528802
+            ]
+          }
+        },
+        "doctor2": {
+          "model_correct": {
+            "successes": 50,
+            "total": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.9286524008666414,
+              1.0
+            ]
+          },
+          "evidence_sufficient": {
+            "successes": 3,
+            "total": 50,
+            "rate": 0.06,
+            "ci95": [
+              0.02061497034897397,
+              0.16217091688838173
+            ]
+          },
+          "no_strong_contradiction": {
+            "successes": 18,
+            "total": 50,
+            "rate": 0.36,
+            "ci95": [
+              0.24138749651846741,
+              0.49858983123887307
+            ]
+          },
+          "overall_compatible": {
+            "successes": 2,
+            "total": 50,
+            "rate": 0.04,
+            "ci95": [
+              0.011038884327619805,
+              0.1346009068750702
+            ]
+          },
+          "evidence_qualified_correct": {
+            "successes": 3,
+            "total": 50,
+            "rate": 0.06,
+            "ci95": [
+              0.02061497034897397,
+              0.16217091688838173
+            ]
+          }
+        }
+      }
+    }
+  },
+  "roi_metrics": {
+    "doctor1": {
+      "support_precision_at_6": {
+        "successes": 346,
+        "total": 1200,
+        "rate": 0.28833333333333333,
+        "ci95": [
+          0.2634110926933986,
+          0.31460643089509244
+        ]
+      },
+      "top6_any_confounder_intrusion": {
+        "successes": 198,
+        "total": 200,
+        "rate": 0.99,
+        "ci95": [
+          0.9642782382838231,
+          0.9972533418664555
+        ]
+      },
+      "top6_hard_confounder_intrusion": {
+        "successes": 143,
+        "total": 200,
+        "rate": 0.715,
+        "ci95": [
+          0.6488465397039482,
+          0.7730499699538271
+        ]
+      }
+    },
+    "doctor2": {
+      "support_precision_at_6": {
+        "successes": 181,
+        "total": 1200,
+        "rate": 0.15083333333333335,
+        "ci95": [
+          0.1317002233328742,
+          0.17219482542136902
+        ]
+      },
+      "top6_any_confounder_intrusion": {
+        "successes": 7,
+        "total": 200,
+        "rate": 0.035,
+        "ci95": [
+          0.017055542008567192,
+          0.07047061152229073
+        ]
+      },
+      "top6_hard_confounder_intrusion": {
+        "successes": 5,
+        "total": 200,
+        "rate": 0.025,
+        "ci95": [
+          0.010724719651761264,
+          0.05717834040664198
+        ]
+      }
+    }
+  }
+}

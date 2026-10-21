@@ -1,0 +1,1805 @@
+{
+  "reports": [
+    {
+      "confidence": 0.9999749660491943,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_001",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:d0dba7339d436e1079f2",
+      "source_record_id": "lbc:5c0ce4410a61f4da3eef"
+    },
+    {
+      "confidence": 0.9999645948410034,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_002",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:1fcea712ae9595ab84bb",
+      "source_record_id": "lbc:27908a34965c986ef172"
+    },
+    {
+      "confidence": 0.999937891960144,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_003",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:45d76c71077b26226f98",
+      "source_record_id": "lbc:d7f20ef74165f75580db"
+    },
+    {
+      "confidence": 0.99991774559021,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_004",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:95c7fa2c8f99ff6c8809",
+      "source_record_id": "lbc:0ed17baa25e22e2adc16"
+    },
+    {
+      "confidence": 0.9998464584350586,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_005",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:d29916f161e4af81ce39",
+      "source_record_id": "lbc:82903a99e8b315e33ead"
+    },
+    {
+      "confidence": 0.9998260140419006,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_006",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:31295883880cc3035d0d",
+      "source_record_id": "lbc:eac409d2b447c56aa6ff"
+    },
+    {
+      "confidence": 0.9998089671134949,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_007",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:db302868708ad22add8d",
+      "source_record_id": "lbc:d844a9b79877992cef26"
+    },
+    {
+      "confidence": 0.9997346997261047,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_008",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:716eac394f368b468c1e",
+      "source_record_id": "lbc:13c93b062ca39ef6b183"
+    },
+    {
+      "confidence": 0.9996849298477173,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_009",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:153a629de909613c32be",
+      "source_record_id": "lbc:c99f9682d029021db4ef"
+    },
+    {
+      "confidence": 0.9996699094772339,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_010",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:eafd96a913c57140a60d",
+      "source_record_id": "lbc:77fdbf3b8b846d7ba842"
+    },
+    {
+      "confidence": 0.9996646642684937,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_011",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:3bc6b236cce8989dce6a",
+      "source_record_id": "lbc:0b69d8b3cada0d64017b"
+    },
+    {
+      "confidence": 0.9994887113571167,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_012",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:35591b39c8f80b558af0",
+      "source_record_id": "lbc:784e218209960fc7da1d"
+    },
+    {
+      "confidence": 0.9993833303451538,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_013",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:ff308bca30199ed82a7d",
+      "source_record_id": "lbc:5dacf8c99d0c852e80ae"
+    },
+    {
+      "confidence": 0.9993013143539429,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_014",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:ec57772575eb140aa55a",
+      "source_record_id": "lbc:2c17321679d960b3ea18"
+    },
+    {
+      "confidence": 0.9993013143539429,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_015",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:4535d5cbed6abfdffa67",
+      "source_record_id": "lbc:ace4f78f40db39ee836e"
+    },
+    {
+      "confidence": 0.9991832375526428,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_016",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:9d49281986f8b6860d6e",
+      "source_record_id": "lbc:b8e4cdfc5ed63a2f5ce3"
+    },
+    {
+      "confidence": 0.9990302324295044,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_017",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:88a24ac6fad4ba46e6dd",
+      "source_record_id": "lbc:e5977fed462b974461a6"
+    },
+    {
+      "confidence": 0.9990302324295044,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_018",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:146648b53c80f791099c",
+      "source_record_id": "lbc:ed6c9b6361d1d75324ac"
+    },
+    {
+      "confidence": 0.9989995360374451,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_019",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:d80d2d714507886bef99",
+      "source_record_id": "lbc:b08604642d481a3f2a4f"
+    },
+    {
+      "confidence": 0.9989182949066162,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_020",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:87a3dd5e24d1431d909f",
+      "source_record_id": "lbc:73c46ff96bbf12e1d730"
+    },
+    {
+      "confidence": 0.9987550973892212,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_021",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:5a5f4740d9746d4c2b2a",
+      "source_record_id": "lbc:61a544ae2ceeddc7d5b9"
+    },
+    {
+      "confidence": 0.9986329674720764,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_022",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:b203fadf2f75fc2cacff",
+      "source_record_id": "lbc:51559ee71a50d7e107cc"
+    },
+    {
+      "confidence": 0.9985674619674683,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_023",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:33b7da5c72f360c4c45a",
+      "source_record_id": "lbc:a821d8c5247d7e2759e5"
+    },
+    {
+      "confidence": 0.9985449314117432,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_024",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:252264ab8d86c0fdccc4",
+      "source_record_id": "lbc:8f280d07855949e3dc58"
+    },
+    {
+      "confidence": 0.9985221028327942,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_025",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:023948ecd0d49f08ba82",
+      "source_record_id": "lbc:fa44ddee5d29156c9ae9"
+    },
+    {
+      "confidence": 0.9984752535820007,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_026",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:167433715db838d59d72",
+      "source_record_id": "lbc:328544bb2927a6ea771f"
+    },
+    {
+      "confidence": 0.9984512329101562,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_027",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:2b96946cfe97c0471de7",
+      "source_record_id": "lbc:989c8f2ac25412845d3b"
+    },
+    {
+      "confidence": 0.9984269142150879,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_028",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:0664f8860dcd9561c8c4",
+      "source_record_id": "lbc:ece56d67c3f4c556c66f"
+    },
+    {
+      "confidence": 0.9982725381851196,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_029",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:e1ee1e86bfd389ce9827",
+      "source_record_id": "lbc:5d421c9eab97bbc2bd45"
+    },
+    {
+      "confidence": 0.998245358467102,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_030",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:bac17a74f299782a9b07",
+      "source_record_id": "lbc:aecb223b439a409ec130"
+    },
+    {
+      "confidence": 0.998245358467102,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_031",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:188d62dc319f7917040b",
+      "source_record_id": "lbc:938ee3b73e3e12cbd4f7"
+    },
+    {
+      "confidence": 0.998217761516571,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_032",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:a07bb8a9c46570d25d16",
+      "source_record_id": "lbc:63bb8d401c9d6112d1f7"
+    },
+    {
+      "confidence": 0.9981897473335266,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_033",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:19c6d5360b0f40d7475a",
+      "source_record_id": "lbc:c4e47e9ce41e827879c7"
+    },
+    {
+      "confidence": 0.9980732202529907,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_034",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:4c4fe7d480ffdcad87d9",
+      "source_record_id": "lbc:d26f3c26bb64443659f2"
+    },
+    {
+      "confidence": 0.9980732202529907,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_035",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:d5396726d73ca7192b39",
+      "source_record_id": "lbc:0b8c67b4dbfc1e00af40"
+    },
+    {
+      "confidence": 0.9980732202529907,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_036",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:bda7e594ff1406ddca16",
+      "source_record_id": "lbc:c038543aeb8db0b79a46"
+    },
+    {
+      "confidence": 0.9980429410934448,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_037",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:e5c5930ca7fefbf5858e",
+      "source_record_id": "lbc:3377793b216b7c550ed5"
+    },
+    {
+      "confidence": 0.9980121850967407,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_038",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:23dd716cef52fb66f34c",
+      "source_record_id": "lbc:c7ee5d8f16e21c8647d7"
+    },
+    {
+      "confidence": 0.9979810118675232,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_039",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:d61b44df987435e18ab9",
+      "source_record_id": "lbc:16060ba4566bc1c5683a"
+    },
+    {
+      "confidence": 0.9979169964790344,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_040",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:40e7c3afd08b09b5f75f",
+      "source_record_id": "lbc:3dc249253b0b7c6e819e"
+    },
+    {
+      "confidence": 0.9977481961250305,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_041",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:4f46ef1d87f4517e4eb2",
+      "source_record_id": "lbc:ad3fc22f0ed3c8227ecb"
+    },
+    {
+      "confidence": 0.9977481961250305,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_042",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:6170510a0420f83d09b9",
+      "source_record_id": "lbc:fce43332bab5f74fa80e"
+    },
+    {
+      "confidence": 0.9976403713226318,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_043",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:cb887bf9310be44f27df",
+      "source_record_id": "lbc:ff37f21c90aa89839853"
+    },
+    {
+      "confidence": 0.9975656270980835,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_044",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:f15f73c8e9ce8f895e9a",
+      "source_record_id": "lbc:5d938c780626d7fba3ab"
+    },
+    {
+      "confidence": 0.9975656270980835,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_045",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:8f45d125a45e8c852046",
+      "source_record_id": "lbc:93d052326840404242cb"
+    },
+    {
+      "confidence": 0.9975274205207825,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_046",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:6b9dfd55dcdb919e6d0e",
+      "source_record_id": "lbc:bebd47e45614ea510cf1"
+    },
+    {
+      "confidence": 0.9974090456962585,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_047",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:b36c3ee736c1251ce692",
+      "source_record_id": "lbc:ee139ae33ba871e84826"
+    },
+    {
+      "confidence": 0.997285008430481,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_048",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:528f0e1b622c3722a759",
+      "source_record_id": "lbc:16d9d82ad73c8da11f28"
+    },
+    {
+      "confidence": 0.997065007686615,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_049",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:1745bb8a793d125947b0",
+      "source_record_id": "lbc:fd13bbba5cd1b6eb38e2"
+    },
+    {
+      "confidence": 0.997065007686615,
+      "label": "NILM",
+      "model_prediction": "NILM",
+      "report_id": "NILM_050",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:978ab0e274d04c8150b3",
+      "source_record_id": "lbc:35e316ef36a1b668da08"
+    },
+    {
+      "confidence": 0.98485267162323,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_001",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:48997ec49567918201c8",
+      "source_record_id": "lbc:b13aacd61429fa9ca3fd"
+    },
+    {
+      "confidence": 0.9830344915390015,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_002",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:447e7ef9d74b34606525",
+      "source_record_id": "lbc:4dad64e159bb4c7e8433"
+    },
+    {
+      "confidence": 0.9803322553634644,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_003",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:4957e5e58c9567e008a0",
+      "source_record_id": "lbc:509cfc7ab1002a89ef03"
+    },
+    {
+      "confidence": 0.9766903519630432,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_004",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:f784d88ad8a14bf6439e",
+      "source_record_id": "lbc:b260cf7e067885111bd0"
+    },
+    {
+      "confidence": 0.9757342338562012,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_005",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:1ebe866a16a89bac0fbc",
+      "source_record_id": "lbc:9656c65105b36a02c181"
+    },
+    {
+      "confidence": 0.9738132953643799,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_006",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:e8929f43289cd3e3f79a",
+      "source_record_id": "lbc:0ba2192b5bda1bcb1867"
+    },
+    {
+      "confidence": 0.9737491607666016,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_007",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:85a3115f04648212bfb2",
+      "source_record_id": "lbc:7222653b0cf0401dd72c"
+    },
+    {
+      "confidence": 0.9737264513969421,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_008",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:42c93928716859ce7d08",
+      "source_record_id": "lbc:32ab0b12ef3c56d7ba86"
+    },
+    {
+      "confidence": 0.9720242023468018,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_009",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:d3bdd77d98447e06b79d",
+      "source_record_id": "lbc:cc050331b5d67d7f293c"
+    },
+    {
+      "confidence": 0.9714107513427734,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_010",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:78c1ae056451c2fbe5a6",
+      "source_record_id": "lbc:0dc3071447656a8370e8"
+    },
+    {
+      "confidence": 0.9712494611740112,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_011",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:d2132f43a9a96152a28b",
+      "source_record_id": "lbc:dede26e55d7f449683fa"
+    },
+    {
+      "confidence": 0.9702410101890564,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_012",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:69a24ab0e4d437dc3e68",
+      "source_record_id": "lbc:a9e1f689fed241137520"
+    },
+    {
+      "confidence": 0.9701441526412964,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_013",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:03885c0d24db25d6ef8a",
+      "source_record_id": "lbc:1b2c85092058b791c4a1"
+    },
+    {
+      "confidence": 0.97007155418396,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_014",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:1f01385f4761184fc9da",
+      "source_record_id": "lbc:022a327a8bda845cca05"
+    },
+    {
+      "confidence": 0.9696661829948425,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_015",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:0d4159a54486b868c251",
+      "source_record_id": "lbc:8bfe819dbe6987d4ee3c"
+    },
+    {
+      "confidence": 0.9683651328086853,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_016",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:2930c7539829b1f1a054",
+      "source_record_id": "lbc:ffa52b2e2b2afad70175"
+    },
+    {
+      "confidence": 0.9681841731071472,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_017",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:be2479f0efd05235a776",
+      "source_record_id": "lbc:c9e139e4e1e93596c2a4"
+    },
+    {
+      "confidence": 0.968015193939209,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_018",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:239d324fe53a0ab713c6",
+      "source_record_id": "lbc:6e8248b2c6e5bc3a748a"
+    },
+    {
+      "confidence": 0.9670957922935486,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_019",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:5e4d97fa2d5650dd59d7",
+      "source_record_id": "lbc:31602ed2bd9908c54b59"
+    },
+    {
+      "confidence": 0.9667436480522156,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_020",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:c552febfab3300dc9275",
+      "source_record_id": "lbc:5333b2f407369dd440b9"
+    },
+    {
+      "confidence": 0.9657592177391052,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_021",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:1705b32666f44f1ac6aa",
+      "source_record_id": "lbc:39c5ea0b2bad7fd32764"
+    },
+    {
+      "confidence": 0.9653500318527222,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_022",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:2ff7ac8db1327695f53c",
+      "source_record_id": "lbc:aa737724d4f1eb36188c"
+    },
+    {
+      "confidence": 0.9653106927871704,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_023",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:a3cb38a188b4a7c7f9e6",
+      "source_record_id": "lbc:4c59b31710960d9f3900"
+    },
+    {
+      "confidence": 0.9643125534057617,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_024",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:50b869a7270692fe22cc",
+      "source_record_id": "lbc:617dc062dd9b3d538a58"
+    },
+    {
+      "confidence": 0.9639856815338135,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_025",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:540b402fc0af8554105a",
+      "source_record_id": "lbc:7086d7d1c6fe0ffe3289"
+    },
+    {
+      "confidence": 0.9633464217185974,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_026",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:219134309f989c678f68",
+      "source_record_id": "lbc:c733871e2954877e9941"
+    },
+    {
+      "confidence": 0.9604025483131409,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_027",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:7373ebfadba0320025c0",
+      "source_record_id": "lbc:ea52809aeba5eb23b4e6"
+    },
+    {
+      "confidence": 0.9593966603279114,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_028",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:a2f4c38fb9c372d3c270",
+      "source_record_id": "lbc:0925cd06a18ca152128b"
+    },
+    {
+      "confidence": 0.9591840505599976,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_029",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:bc39c2da3ee089b4daaa",
+      "source_record_id": "lbc:41e61223c88a790d4b79"
+    },
+    {
+      "confidence": 0.9582828283309937,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_030",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:59b7ba4f0e8c3003a81a",
+      "source_record_id": "lbc:dbc62ef9bd511cb07f7c"
+    },
+    {
+      "confidence": 0.9581684470176697,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_031",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:08d327671936a0ad58ca",
+      "source_record_id": "lbc:0ec78331e1e095728ba3"
+    },
+    {
+      "confidence": 0.9572149515151978,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_032",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:7af8c44ac1ee7c7032c4",
+      "source_record_id": "lbc:1804318c22122b71d8c9"
+    },
+    {
+      "confidence": 0.9571616053581238,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_033",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:95dc65b18b89a47a53a3",
+      "source_record_id": "lbc:ab9484de9a37abf4d757"
+    },
+    {
+      "confidence": 0.956956148147583,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_034",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:9cab7e5a74484b7f584e",
+      "source_record_id": "lbc:29629b98e6fefccb5983"
+    },
+    {
+      "confidence": 0.9550660252571106,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_035",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:a7463bd107542a357d76",
+      "source_record_id": "lbc:ac87256dd7e5d911298c"
+    },
+    {
+      "confidence": 0.9536025524139404,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_036",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:56b00979c882e0b39e37",
+      "source_record_id": "lbc:2eac31c2196b045cabb0"
+    },
+    {
+      "confidence": 0.9534004330635071,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_037",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:fd960b10bdca08bc6589",
+      "source_record_id": "lbc:92d386f00a406ff8b507"
+    },
+    {
+      "confidence": 0.9529799222946167,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_038",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:dce4cfe875a66ebab3d5",
+      "source_record_id": "lbc:32a0f0ab1a02ed847781"
+    },
+    {
+      "confidence": 0.9511799216270447,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_039",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:1c8626bea2e407571636",
+      "source_record_id": "lbc:8570a44c056c3d980585"
+    },
+    {
+      "confidence": 0.950535237789154,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_040",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:2d34cc9b28d12701f4b7",
+      "source_record_id": "lbc:6ddb120da4f94746b9c1"
+    },
+    {
+      "confidence": 0.9502840042114258,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_041",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:6b4d47a23afd9b88e311",
+      "source_record_id": "lbc:d0ef47e5f863bade39b5"
+    },
+    {
+      "confidence": 0.9489885568618774,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_042",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:5f1da491e3a5308f284c",
+      "source_record_id": "lbc:246a7942165763a86db7"
+    },
+    {
+      "confidence": 0.9488900899887085,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_043",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:715820ef40e34b2f8650",
+      "source_record_id": "lbc:2032826bf55eeaa2f84f"
+    },
+    {
+      "confidence": 0.9485664963722229,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_044",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:79eb7b60da9f88bd28f7",
+      "source_record_id": "lbc:995c476ddb7e714e7c56"
+    },
+    {
+      "confidence": 0.9478654861450195,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_045",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:4e7bb6d6ca3569783c81",
+      "source_record_id": "lbc:61f17c33c7af78ae9c91"
+    },
+    {
+      "confidence": 0.9477994441986084,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_046",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:6c7ca8c58438b9c3a0a1",
+      "source_record_id": "lbc:3c4580ab9284c0e9eeee"
+    },
+    {
+      "confidence": 0.9465855360031128,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_047",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:82aab7c0485e48d36346",
+      "source_record_id": "lbc:da552f0e2663f6229305"
+    },
+    {
+      "confidence": 0.9456970691680908,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_048",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:bed1671666188d03d383",
+      "source_record_id": "lbc:0971dc5e19aa9c912c82"
+    },
+    {
+      "confidence": 0.9440447688102722,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_049",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:42318a31471b00fe3649",
+      "source_record_id": "lbc:d89a9aa41feb9ba03e4f"
+    },
+    {
+      "confidence": 0.9426833391189575,
+      "label": "LSIL",
+      "model_prediction": "LSIL",
+      "report_id": "LSIL_050",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:dd93cbd2f468234b2b3f",
+      "source_record_id": "lbc:9486a9fd417d4786a223"
+    },
+    {
+      "confidence": 0.9867078065872192,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_001",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:91d700e6a1ed188c221b",
+      "source_record_id": "lbc:dddfc00fdf78b957da27"
+    },
+    {
+      "confidence": 0.9827712178230286,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_002",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:275eb4c3523aed4b6ec5",
+      "source_record_id": "lbc:a2affa12825e3afddc1f"
+    },
+    {
+      "confidence": 0.9814894795417786,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_003",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:1f96ca33355d36cdc509",
+      "source_record_id": "lbc:7b9f859b56a28b145aca"
+    },
+    {
+      "confidence": 0.980634868144989,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_004",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:9d8ffdaa527abf7ac3d4",
+      "source_record_id": "lbc:2c2f4ee0949753d87f71"
+    },
+    {
+      "confidence": 0.9794394373893738,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_005",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:9e8d8c28eef0796aba55",
+      "source_record_id": "lbc:2af2f46444e9141cbb3e"
+    },
+    {
+      "confidence": 0.9746423959732056,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_006",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:8144ba9b4a1aaf8dd071",
+      "source_record_id": "lbc:34bea48aa45d26c3e4a6"
+    },
+    {
+      "confidence": 0.9729532599449158,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_007",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:8b03fe218a7b16d1ab9c",
+      "source_record_id": "lbc:e626db32dee4259f3564"
+    },
+    {
+      "confidence": 0.9727770090103149,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_008",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:bc9ecfdf59447d78f424",
+      "source_record_id": "lbc:c2047beeb0f42f39c9c9"
+    },
+    {
+      "confidence": 0.9702314734458923,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_009",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:0e12107878eb9478d2b4",
+      "source_record_id": "lbc:86c3e3a432eaebd17bf6"
+    },
+    {
+      "confidence": 0.9701932668685913,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_010",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:48095dc14af6e4daefda",
+      "source_record_id": "lbc:a72093281ead74534779"
+    },
+    {
+      "confidence": 0.9672296643257141,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_011",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:ad77c72592bc51ef9c66",
+      "source_record_id": "lbc:20abf3658a63a6a45583"
+    },
+    {
+      "confidence": 0.9628092646598816,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_012",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:af796b4fcadc657fe803",
+      "source_record_id": "lbc:58f8c05bcea26441fa89"
+    },
+    {
+      "confidence": 0.9613813757896423,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_013",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:2111149837951db74152",
+      "source_record_id": "lbc:cfd88033ec0682401b10"
+    },
+    {
+      "confidence": 0.9609464406967163,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_014",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:b8d884aef5e0e6ad53a5",
+      "source_record_id": "lbc:8ac200c0cf00057bbe2d"
+    },
+    {
+      "confidence": 0.9580172896385193,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_015",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:8bbb5b2dae467ca4f4b3",
+      "source_record_id": "lbc:baca376801579769e6c0"
+    },
+    {
+      "confidence": 0.9567319750785828,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_016",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:8441cabff088d671c71b",
+      "source_record_id": "lbc:28c8cffa885011376d03"
+    },
+    {
+      "confidence": 0.9566214084625244,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_017",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:98e950ebfad34553b49e",
+      "source_record_id": "lbc:cda686cac3937d749b5a"
+    },
+    {
+      "confidence": 0.9555680751800537,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_018",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:180e3a551d7bfe9bfabe",
+      "source_record_id": "lbc:1de8111594e818b206ba"
+    },
+    {
+      "confidence": 0.9540546536445618,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_019",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:e0984c0808159bc041d7",
+      "source_record_id": "lbc:679c6c8bf94652f39ebd"
+    },
+    {
+      "confidence": 0.9538092613220215,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_020",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:a2985b72cf16d4f3989e",
+      "source_record_id": "lbc:a839bf90605a471b08ad"
+    },
+    {
+      "confidence": 0.9529216885566711,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_021",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:5f810122ba591c6b5e1a",
+      "source_record_id": "lbc:b7bfcae84852b8a0d906"
+    },
+    {
+      "confidence": 0.9491931200027466,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_022",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:bd5a0a54f95f4332cf9f",
+      "source_record_id": "lbc:65ac67c3583a95a6fc97"
+    },
+    {
+      "confidence": 0.949016273021698,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_023",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:cfa8a2a901cfe13c5bba",
+      "source_record_id": "lbc:dce91c054080769e034a"
+    },
+    {
+      "confidence": 0.9475998282432556,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_024",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:db5e1db08680433086fe",
+      "source_record_id": "lbc:df6f7877fce9230936c1"
+    },
+    {
+      "confidence": 0.9443641304969788,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_025",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:6d951cd6986b73303093",
+      "source_record_id": "lbc:b7001ba05b1d9d37052e"
+    },
+    {
+      "confidence": 0.9426116943359375,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_026",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:bd893f7739edec3feab4",
+      "source_record_id": "lbc:d6eaf8e3c7542ba7e3f8"
+    },
+    {
+      "confidence": 0.9405232071876526,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_027",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:7755fc54a99b884e3286",
+      "source_record_id": "lbc:469b64d138eb8dfcd716"
+    },
+    {
+      "confidence": 0.9401286244392395,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_028",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:3f61dd946f98822d4597",
+      "source_record_id": "lbc:ca9a95f834d924e3f72e"
+    },
+    {
+      "confidence": 0.9383378028869629,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_029",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:2aa52a44f60cdf155b2c",
+      "source_record_id": "lbc:a11a36232db64f5fc508"
+    },
+    {
+      "confidence": 0.9368137717247009,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_030",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:e872318bf1844c457467",
+      "source_record_id": "lbc:2f260a415449ccf6f227"
+    },
+    {
+      "confidence": 0.9359152913093567,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_031",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:cebc95efc78f90cb85ce",
+      "source_record_id": "lbc:e4ce6782e6e386bc6e90"
+    },
+    {
+      "confidence": 0.9357642531394958,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_032",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:4a92f7290fc4f5e6a031",
+      "source_record_id": "lbc:c9b4cf7b58d6103a97e3"
+    },
+    {
+      "confidence": 0.9279330372810364,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_033",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:8d951bbba59053edc15e",
+      "source_record_id": "lbc:24d59933e8acc0149afe"
+    },
+    {
+      "confidence": 0.9254391193389893,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_034",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:ae10ae454f0fc8595a5e",
+      "source_record_id": "lbc:f654f747c325bcf6e448"
+    },
+    {
+      "confidence": 0.9229821562767029,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_035",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:7dd0bfeb6a9246eb1026",
+      "source_record_id": "lbc:5c5fe2bd21d166ef44c9"
+    },
+    {
+      "confidence": 0.9210779666900635,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_036",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:3aab9076c46925b4f8cb",
+      "source_record_id": "lbc:6e80add9a63783e82397"
+    },
+    {
+      "confidence": 0.9183495044708252,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_037",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:b137f74f21fd55ad785a",
+      "source_record_id": "lbc:565fd96c8ec56193f3bc"
+    },
+    {
+      "confidence": 0.917751133441925,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_038",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:19a9d8738eb4fc33697c",
+      "source_record_id": "lbc:5358e685bc2aa6f43dc3"
+    },
+    {
+      "confidence": 0.916996419429779,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_039",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:70f1e9198e5839b420c9",
+      "source_record_id": "lbc:a6312d13660c0fcfb3e6"
+    },
+    {
+      "confidence": 0.9142845869064331,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_040",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:38998f0af7d626600577",
+      "source_record_id": "lbc:65947ba8cf9e8754b72f"
+    },
+    {
+      "confidence": 0.9097075462341309,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_041",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:ef70d9b7e2d68d8bc420",
+      "source_record_id": "lbc:38f7fd18a006193cc878"
+    },
+    {
+      "confidence": 0.90850430727005,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_042",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:fd4865c62ba251c4b120",
+      "source_record_id": "lbc:20921c204cc7d84e58ab"
+    },
+    {
+      "confidence": 0.9072815775871277,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_043",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:cbe8d6cb99dab50058ab",
+      "source_record_id": "lbc:04dcf031794c60c45dd1"
+    },
+    {
+      "confidence": 0.9035778641700745,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_044",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:5c6d1d11a8cffd6ba972",
+      "source_record_id": "lbc:fbc7ef750bde467ebdda"
+    },
+    {
+      "confidence": 0.9013686776161194,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_045",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:54fa5aee97c4f777402d",
+      "source_record_id": "lbc:1cc68fe4a109b4ba178d"
+    },
+    {
+      "confidence": 0.8993297815322876,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_046",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:e338f64d078f610e5e1e",
+      "source_record_id": "lbc:189f6518478fa5701811"
+    },
+    {
+      "confidence": 0.8992863893508911,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_047",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:f7dbc05d153d7d7408fb",
+      "source_record_id": "lbc:fef3fd05f66143b1ed79"
+    },
+    {
+      "confidence": 0.885046660900116,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_048",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:63a9b2903b1df57f8dfb",
+      "source_record_id": "lbc:e510a510af89fffefe7b"
+    },
+    {
+      "confidence": 0.8768877983093262,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_049",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:7c853a92b238c3dac61b",
+      "source_record_id": "lbc:74db2ab840f814552501"
+    },
+    {
+      "confidence": 0.8600737452507019,
+      "label": "HSIL",
+      "model_prediction": "HSIL",
+      "report_id": "HSIL_050",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:ccf6724ef55daa9818be",
+      "source_record_id": "lbc:b7e534318903058f33d9"
+    },
+    {
+      "confidence": 0.9940289203945085,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_001",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_1",
+      "source_record_id": "riva:SCC_1_7"
+    },
+    {
+      "confidence": 0.9900430115880496,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_002",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_1",
+      "source_record_id": "riva:SCC_1_4"
+    },
+    {
+      "confidence": 0.9889370203018188,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_003",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:3555d8dbf30821a5ae64",
+      "source_record_id": "lbc:bcdcff9247249e830295"
+    },
+    {
+      "confidence": 0.9873276241084809,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_004",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_1",
+      "source_record_id": "riva:SCC_1_1"
+    },
+    {
+      "confidence": 0.9844508141685822,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_005",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_2",
+      "source_record_id": "riva:SCC_2_5"
+    },
+    {
+      "confidence": 0.9843793511390686,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_006",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:30ace2f971a3f7636af1",
+      "source_record_id": "lbc:3dc05fd9ba360e88369a"
+    },
+    {
+      "confidence": 0.976434281371945,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_007",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_4",
+      "source_record_id": "riva:SCC_4_5"
+    },
+    {
+      "confidence": 0.9717762770417964,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_008",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_1",
+      "source_record_id": "riva:SCC_1_5"
+    },
+    {
+      "confidence": 0.9713837504386902,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_009",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:a0a7e073a746cc1eae8c",
+      "source_record_id": "lbc:b1507886b91c53271fe2"
+    },
+    {
+      "confidence": 0.9625409245491028,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_010",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:35614563c87f24ed3b37",
+      "source_record_id": "lbc:377978997a2a6cb3fb81"
+    },
+    {
+      "confidence": 0.9617195129394531,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_011",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:ae05dbaa33e7900c1af8",
+      "source_record_id": "lbc:67c1b261562337356e49"
+    },
+    {
+      "confidence": 0.9595156311988831,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_012",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:c64c52deb1622a752125",
+      "source_record_id": "lbc:4926c60dd2a028e1beb0"
+    },
+    {
+      "confidence": 0.9559770226478577,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_013",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:0e2d999b01e3d27aaf4d",
+      "source_record_id": "lbc:cf65179f53579dd77bc1"
+    },
+    {
+      "confidence": 0.9504943490028381,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_014",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:ab6444b4c0a7237e9255",
+      "source_record_id": "lbc:9c0f381279049d50cfce"
+    },
+    {
+      "confidence": 0.948019970597602,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_015",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_4",
+      "source_record_id": "riva:SCC_4_17"
+    },
+    {
+      "confidence": 0.9477075338363647,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_016",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:7aa033721a07dd3dce66",
+      "source_record_id": "lbc:07e5ab9907828b6a747d"
+    },
+    {
+      "confidence": 0.9469966292381287,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_017",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:a857804a2fefb43caa87",
+      "source_record_id": "lbc:59fb422907a4f137278c"
+    },
+    {
+      "confidence": 0.9452305436134338,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_018",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:61c5fb2ef0e2535bc549",
+      "source_record_id": "lbc:2e4de8c51056abade82e"
+    },
+    {
+      "confidence": 0.9348199963569641,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_019",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:12619d8e320881c7a285",
+      "source_record_id": "lbc:a2cc8a0ef71007692ae7"
+    },
+    {
+      "confidence": 0.9337804223949888,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_020",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_2",
+      "source_record_id": "riva:SCC_2_6"
+    },
+    {
+      "confidence": 0.9207779169082642,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_021",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:fe6bdf74a2ecdad70189",
+      "source_record_id": "lbc:4aa68ef3a4f90558afc9"
+    },
+    {
+      "confidence": 0.9185707569122314,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_022",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:377822d2d1bddfe559ce",
+      "source_record_id": "lbc:dd309c3e624d2b7542d5"
+    },
+    {
+      "confidence": 0.9104253649711609,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_023",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:f5386b6217663f7ae4e9",
+      "source_record_id": "lbc:33d19044124fe25a0fa9"
+    },
+    {
+      "confidence": 0.8984153951548489,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_024",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_2",
+      "source_record_id": "riva:SCC_2_1"
+    },
+    {
+      "confidence": 0.8926824927330017,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_025",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:e48e356e09ccefcbbf39",
+      "source_record_id": "lbc:723690507923343d9b89"
+    },
+    {
+      "confidence": 0.8879903119851358,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_026",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_1",
+      "source_record_id": "riva:SCC_1_9"
+    },
+    {
+      "confidence": 0.8726630806922913,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_027",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:88af42cfa837a212afe7",
+      "source_record_id": "lbc:a4a4d1a2566eb54bc969"
+    },
+    {
+      "confidence": 0.8599443435668945,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_028",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:81c370a0bb2926c5dc02",
+      "source_record_id": "lbc:7f18f124d5b169a4bfdd"
+    },
+    {
+      "confidence": 0.8564416170120239,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_029",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:d87d6e9443285432a3ea",
+      "source_record_id": "lbc:368ec0393b4a9f9eb1f1"
+    },
+    {
+      "confidence": 0.843860387802124,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_030",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:826060963f90b7530541",
+      "source_record_id": "lbc:9b55177ddd44bbd4b734"
+    },
+    {
+      "confidence": 0.8424701690673828,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_031",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:49db84a3114fdf7d959e",
+      "source_record_id": "lbc:82a2252efca816fb873d"
+    },
+    {
+      "confidence": 0.8384137887110246,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_032",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_2",
+      "source_record_id": "riva:SCC_2_4"
+    },
+    {
+      "confidence": 0.8262682557106018,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_033",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:428f1e0a09eb7af203b8",
+      "source_record_id": "lbc:892bdf4dc59171b9c0ff"
+    },
+    {
+      "confidence": 0.8121285904919938,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_034",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_4",
+      "source_record_id": "riva:SCC_4_2"
+    },
+    {
+      "confidence": 0.8026751279830933,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_035",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:eeb36b34791e2fd74fc6",
+      "source_record_id": "lbc:4e79f7d17e9bf0258f6d"
+    },
+    {
+      "confidence": 0.7994078294723261,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_036",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_4",
+      "source_record_id": "riva:SCC_4_6"
+    },
+    {
+      "confidence": 0.7792595624923706,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_037",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:3f20055b1975bc2f4ff9",
+      "source_record_id": "lbc:f8ced06fcc49f3265692"
+    },
+    {
+      "confidence": 0.774039089679718,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_038",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:eb9c89493b5582cb94c7",
+      "source_record_id": "lbc:384f9537c1be214efeee"
+    },
+    {
+      "confidence": 0.7723867893218994,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_039",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:08846112afdbea7a2d87",
+      "source_record_id": "lbc:771c9b84f074b46665a4"
+    },
+    {
+      "confidence": 0.7666709423065186,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_040",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:55e32e4334d57a0f2e7a",
+      "source_record_id": "lbc:ace481033ed4ba7d702a"
+    },
+    {
+      "confidence": 0.7659137845039368,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_041",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:7ed50060841a2babe7f8",
+      "source_record_id": "lbc:8cb0bc9b4d5b039add00"
+    },
+    {
+      "confidence": 0.6884855505917131,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_042",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_4",
+      "source_record_id": "riva:SCC_4_12"
+    },
+    {
+      "confidence": 0.6871499419212341,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_043",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:cb1cd8b0d12d26c63631",
+      "source_record_id": "lbc:7dc80b7f95a4cd6ac2af"
+    },
+    {
+      "confidence": 0.6695589312998496,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_044",
+      "roi_count": 6,
+      "source_group_id": "riva:slide:SCC_2",
+      "source_record_id": "riva:SCC_2_3"
+    },
+    {
+      "confidence": 0.6271048784255981,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_045",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:9c6fef83ebaf6413c7c8",
+      "source_record_id": "lbc:e8f2ff6ab320da63342e"
+    },
+    {
+      "confidence": 0.5833852291107178,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_046",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:8c107c3e663b37b27426",
+      "source_record_id": "lbc:4a9433e9495ab95ddebb"
+    },
+    {
+      "confidence": 0.5653939247131348,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_047",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:6562c9f79ede69521ec1",
+      "source_record_id": "lbc:3b4ef47da8270ba1056c"
+    },
+    {
+      "confidence": 0.5504891872406006,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_048",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:7f1f228a31e29300705b",
+      "source_record_id": "lbc:920217bb0279fc62fe5d"
+    },
+    {
+      "confidence": 0.49579623341560364,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_049",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:3e64ca201878459f5d29",
+      "source_record_id": "lbc:3d4c8442d0e226f1cc1c"
+    },
+    {
+      "confidence": 0.4890907108783722,
+      "label": "SCC",
+      "model_prediction": "SCC",
+      "report_id": "SCC_050",
+      "roi_count": 6,
+      "source_group_id": "lbc:image:54cdf5534f112a708912",
+      "source_record_id": "lbc:7cd349262f1462523b8f"
+    }
+  ],
+  "source_sha256": "ef29371624dbf76e0513266bb0c2a9fa943bd579ff8d2e93bdf93ec630ed28e8"
+}

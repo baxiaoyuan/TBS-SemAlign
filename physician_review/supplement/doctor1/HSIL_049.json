@@ -1,0 +1,80 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "HSIL_049",
+  "reviewer": "doctor1",
+  "label": "HSIL",
+  "model_prediction": "HSIL",
+  "model_confidence": 0.8768877983093262,
+  "source_group_id": "lbc:image:7c853a92b238c3dac61b",
+  "source_record_id": "lbc:74db2ab840f814552501",
+  "evidence_sufficiency": "insufficient",
+  "contradiction_level": "strong",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "basal_parabasal",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "mucus_debris",
+        "cell_overlap"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "mucus_debris"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "basal_parabasal",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "basal_parabasal",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "repair"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "mucus_debris"
+      ]
+    }
+  ]
+}

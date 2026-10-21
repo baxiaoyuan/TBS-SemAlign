@@ -1,0 +1,6 @@
+experiment:
+  id: mean_mil_tbs
+  label: Mean MIL + identical TBS explanation head
+  algorithm_fidelity: exact_aggregator_definition
+semalign:
+  case_aggregator: mean_mil

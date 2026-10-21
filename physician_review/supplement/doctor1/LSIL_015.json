@@ -1,0 +1,68 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "LSIL_015",
+  "reviewer": "doctor1",
+  "label": "LSIL",
+  "model_prediction": "LSIL",
+  "model_confidence": 0.9696661829948425,
+  "source_group_id": "lbc:image:0d4159a54486b868c251",
+  "source_record_id": "lbc:8bfe819dbe6987d4ee3c",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "no",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "repair",
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "basal_parabasal",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "no",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "no",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "koilocyte_lsil",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "cell_overlap"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "no",
+      "confounders_present": []
+    }
+  ]
+}

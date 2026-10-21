@@ -1,0 +1,52 @@
+schema_version: 2
+protocol_name: fixed_unicas_official_feature_multi_aggregator_exploratory_v1
+aggregation_protocol: exploratory_multi_aggregator
+backbone: unicas_vit_large_patch16_224
+pretrained: true
+feature_encoder:
+  provider: unicas_official
+  architecture: timm.models.VisionTransformer
+  source_repository: https://github.com/peter-fei/UniCAS
+  source_revision: 523c005648def2f59edfc032b8113f2951082f3a
+  source_checked_utc: 2026-09-08
+  checkpoint_path: /hy-tmp/TBS/TBSV6_DEC/assets/foundation_models/unicas/UniCAS.pth
+  expected_weight_sha256: 778e8da742d8b2775e70d934be9ac19536c6287d755ecdb429c097a78ee419e5
+  expected_timm_version: 1.0.7
+  input_size: 224
+  output_dimension: 1024
+  load_strict: false
+  reject_load_incompatibilities: true
+  transform:
+    implementation: tbsv6.data.datasets.image_tensor
+    rgb_conversion: PIL.Image.convert(RGB)
+    resize_size: [224, 224]
+    resize_interpolation: cv2.INTER_AREA
+    value_scale: uint8_to_float32_div_255
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+    layout: CHW
+    augmentation: false
+
+roi_count: 24
+roi_size: 224
+feature_batch_size: 1
+encoder_microbatch_size: 4
+hidden_dim: 256
+train_batch_size: 128
+epochs: 80
+minimum_epochs: 15
+early_stopping_patience: 12
+learning_rate: 0.001
+weight_decay: 0.0001
+label_smoothing: 0.05
+case_class_weights: [0.75, 1.50, 1.75, 3.00]
+selection_metric: macro_f1
+models: [mean_mil, abmil, clam, conv_mil, transformer_mil]
+seeds: [260830, 260831, 260832]
+clam_k_sample: 8
+clam_subtyping: true
+clam_instance_loss_weight: 0.3
+group_aggregation: mean_probability
+group_conflict_policy: exclude
+bootstrap_repetitions: 2000
+confidence_level: 0.95

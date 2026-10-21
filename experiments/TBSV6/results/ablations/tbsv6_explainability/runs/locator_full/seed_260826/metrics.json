@@ -1,0 +1,12 @@
+{
+  "locator": {
+    "average_precision": 0.1355024097054242,
+    "f1": 0.09986859395532194,
+    "matched_class_accuracy": 0.37551020408163266,
+    "matched_class_support": 490,
+    "positive_field_recall_at_6": 0.7630057803468208,
+    "precision": 0.05288796102992345,
+    "recall": 0.8941176470588236,
+    "support_fields": 322
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stage": "semproto",
+  "best": {
+    "accuracy": 0.8629032258064516,
+    "balanced_accuracy": 0.8536301793444652,
+    "macro_f1": 0.8499935244073261,
+    "macro_recall": 0.8536301793444652,
+    "macro_auroc": 0.969719771808396,
+    "class_0_recall": 0.9251700680272109,
+    "class_0_f1": 0.9444444444444444,
+    "class_1_recall": 0.84,
+    "class_1_f1": 0.8115942028985508,
+    "class_2_recall": 0.6857142857142857,
+    "class_2_f1": 0.7058823529411765,
+    "class_3_recall": 0.9636363636363636,
+    "class_3_f1": 0.9380530973451328,
+    "group_accuracy": 0.9715447154471545,
+    "group_balanced_accuracy": 0.9680319485832356,
+    "group_macro_f1": 0.9634287925696594,
+    "group_macro_recall": 0.9680319485832356,
+    "group_macro_auroc": 0.9978921920977741,
+    "group_class_0_recall": 0.9781021897810219,
+    "group_class_0_f1": 0.9852941176470589,
+    "group_class_1_recall": 0.9210526315789473,
+    "group_class_1_f1": 0.9210526315789473,
+    "group_class_2_recall": 0.972972972972973,
+    "group_class_2_f1": 0.9473684210526315,
+    "group_class_3_recall": 1.0,
+    "group_class_3_f1": 1.0,
+    "epoch": 4,
+    "train_loss": 0.9655049742879094,
+    "doctor_replay_loss": 0.0,
+    "val_loss": 1.6320936183134716,
+    "learning_rate_backbone": 1.2613948872584985e-06,
+    "learning_rate_heads": 1.226408329286533e-05,
+    "group_support": 246,
+    "group_conflicts_excluded": 4
+  },
+  "doctor_ranker_pretrain": {
+    "rows": 0,
+    "epochs": 0,
+    "status": "disabled_by_ablation"
+  },
+  "semantic_pretrain": {
+    "rows": 0,
+    "epochs": 0
+  }
+}

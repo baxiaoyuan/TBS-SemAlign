@@ -1,0 +1,87 @@
+schema_version: 1
+sources:
+  cccid_v2:
+    priority: P0
+    release: "2026-07-01"
+    doi: "10.5281/zenodo.20807462"
+    license_review_required: true
+    transport: zenodo
+    record_id: 20807462
+    files:
+      - CCCID_V2_NILM.zip
+      - CCCID_V2_LSIL.zip
+      - CCCID_V2_HSIL.zip
+      - CCCID_V2_SCC_Others.zip
+      - CCCID_V2_Dataset_Structure.pdf
+      - README_CCCID_V2_EN.pdf
+    roles: [diagnosis, phenotype, multifocus_morphology]
+    allowed_diagnoses: [NILM, LSIL, HSIL, SCC]
+    notes: "SCC_Others requires subtype filtering; adenocarcinoma stays outside the four-class task."
+  riva:
+    priority: P0
+    release: "2025-12-09"
+    doi: "10.5281/zenodo.17288879"
+    license_review_required: true
+    transport: zenodo
+    record_id: 17288879
+    files: [riva_1.0.zip]
+    roles: [cell_localization, expert_consensus, confounder, quality]
+    allowed_diagnoses: [NILM, LSIL, HSIL, SCC]
+    auxiliary_labels: [INF, ENDO]
+  apcdata:
+    priority: P0
+    release: "2024-06-20"
+    doi: "10.17632/ytd568rh3p.1"
+    page: "https://data.mendeley.com/datasets/ytd568rh3p/1"
+    transport: mendeley_public_zip
+    dataset_id: ytd568rh3p
+    version: 1
+    roles: [cell_localization, nucleus_center, cell_classification]
+    allowed_diagnoses: [NILM, LSIL, HSIL, SCC]
+    excluded_labels: [ASC-US, ASC-H]
+  lbc:
+    priority: P0
+    release: "2019-11-18"
+    doi: "10.17632/zddtpgzv63.4"
+    page: "https://data.mendeley.com/datasets/zddtpgzv63/4"
+    transport: mendeley_public_zip
+    dataset_id: zddtpgzv63
+    version: 4
+    roles: [field_diagnosis]
+    allowed_diagnoses: [NILM, LSIL, HSIL, SCC]
+  bmt:
+    priority: P1
+    release: "2024-12-28"
+    doi: "10.7303/syn55259257"
+    page: "https://www.synapse.org/Synapse:syn55259257"
+    transport: synapse_manual
+    roles: [clean_morphology, external_domain_validation]
+    allowed_diagnoses: [NILM, LSIL, HSIL]
+  sipakmed:
+    priority: P1
+    page: "https://www.cs.uoi.gr/~marina/sipakmed.html"
+    transport: kaggle_public_zip
+    owner: marinaeplissiti
+    slug: sipakmed
+    version: 1
+    roles: [phenotype_pretraining]
+    phenotype_only: true
+  cric:
+    priority: P1
+    doi: "10.6084/m9.figshare.c.4960286.v2"
+    page: "https://figshare.com/collections/CRIC_Cervix/4960286/2"
+    transport: figshare
+    roles: [cell_localization, cell_classification, confounder_hard_negative]
+    allowed_diagnoses: [NILM, LSIL, HSIL, SCC]
+  cx22:
+    priority: P1
+    release: "2022"
+    page: "https://github.com/LGQ330/Cx22"
+    transport: github_manual
+    roles: [nucleus_instance_segmentation, cytoplasm_instance_segmentation]
+    diagnosis_training: false
+    terms: "non-commercial research and educational use"
+  apcem_enhanced:
+    priority: excluded
+    doi: "10.17632/snzb5g6ddy.1"
+    exclusion_reason: "Enhanced derivatives lack a verified patient-level provenance map and can alter diagnostic texture."

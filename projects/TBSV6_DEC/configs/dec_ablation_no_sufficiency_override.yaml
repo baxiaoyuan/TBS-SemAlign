@@ -1,0 +1,7 @@
+schema_version: 1
+semalign:
+  dec:
+    support_weight: 0.55
+    sufficiency_weight: 0.0
+    contradiction_weight: 0.10
+

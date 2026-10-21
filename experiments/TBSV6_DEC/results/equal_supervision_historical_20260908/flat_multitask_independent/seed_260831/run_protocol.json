@@ -1,0 +1,10 @@
+{
+  "protocol": "equal_supervision_historical_semantic_stage_v1",
+  "resolved_config_sha256": "7b5db7acf043c6cdf690429d90fd91e1c308ededf699c22239ad27e84ba6234a",
+  "runtime_environment": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "seed": 260831,
+  "suite_plan_sha256": "cff87c2aff562df6da2fa5e43bbfb85da2c90dd315982264002ea89e89f62ca7",
+  "variant": "flat_multitask_independent"
+}

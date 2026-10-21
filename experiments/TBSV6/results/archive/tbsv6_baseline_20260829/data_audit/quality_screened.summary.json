@@ -1,0 +1,37 @@
+{
+  "dataset_status": {
+    "apcdata:eligible": 425,
+    "cccid_v2:eligible": 1023,
+    "cccid_v2:rejected": 88,
+    "lbc:eligible": 955,
+    "lbc:rejected": 7,
+    "riva:eligible": 881,
+    "riva:rejected": 78,
+    "sipakmed:eligible": 904,
+    "sipakmed:rejected": 62
+  },
+  "diagnosis_status": {
+    "HSIL:eligible": 772,
+    "HSIL:rejected": 31,
+    "LSIL:eligible": 770,
+    "LSIL:rejected": 42,
+    "NILM:eligible": 1243,
+    "NILM:rejected": 86,
+    "SCC:eligible": 395,
+    "SCC:rejected": 9,
+    "auxiliary:eligible": 1008,
+    "auxiliary:rejected": 67
+  },
+  "eligible": 4188,
+  "reasons": {
+    "air_bubble_area": 14,
+    "air_bubble_count": 14,
+    "focus_relative_sharpness": 42,
+    "overexposure": 39,
+    "stain_saturation": 143,
+    "tissue_fraction": 7,
+    "underexposure": 4
+  },
+  "records": 4423,
+  "rejected": 235
+}

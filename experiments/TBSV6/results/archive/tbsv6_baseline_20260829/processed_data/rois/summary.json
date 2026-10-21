@@ -1,0 +1,24 @@
+{
+  "evidence_thresholds": {
+    "coarse_chromatin": 0.08284445852041243,
+    "high_nc_ratio": 0.35976940420440506,
+    "hyperchromasia": 2.2092358350753782,
+    "irregular_nuclear_membrane": 2.7098293832883447,
+    "nuclear_enlargement": 2595.7,
+    "perinuclear_halo": 0.009186156029794728
+  },
+  "records": 2991,
+  "roi_quality_rejection_reasons": {
+    "air_bubble_area": 1,
+    "air_bubble_count": 1,
+    "focus_relative_sharpness": 591,
+    "source_edge_truncation": 16514,
+    "stain_saturation": 608,
+    "tissue_fraction": 17,
+    "underexposure": 220
+  },
+  "roi_quality_rejections": 17922,
+  "rois": 28024,
+  "traceable": 28024,
+  "valid_segmentations": 28020
+}

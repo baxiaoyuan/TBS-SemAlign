@@ -1,0 +1,44 @@
+{
+  "schema_version": "tbsv6_report_review_v1",
+  "report_id": "LSIL_002",
+  "reviewer": "doctor1",
+  "label": "LSIL",
+  "model_prediction": "LSIL",
+  "model_confidence": 0.9830344915390015,
+  "overview_readable": "uncertain",
+  "roi_coordinates_correct": "yes",
+  "roi_nonoverlap": "yes",
+  "diagnosis_acceptable": "no",
+  "epithelial_roi_count": "6",
+  "supporting_roi_count": "0",
+  "cell_semantics_correct": "yes",
+  "morphology_evidence_correct": "partial",
+  "review_conclusion": "not_clinically_usable",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R2",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R3",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R4",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R5",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R6",
+      "status": "does_not_support"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "base_config": "/hy-tmp/TBS/TBSV6/configs/train.yaml",
+  "finished_at": "2026-09-01T21:25:51.844232+00:00",
+  "registry": "/hy-tmp/TBS/TBSV6/configs/ablations.yaml",
+  "runs": {
+    "locator_full/seed_260826": {
+      "metrics": "results/ablations/tbsv6_explainability/runs/locator_full/seed_260826/metrics.json",
+      "report_audit": {},
+      "status": "completed"
+    },
+    "locator_no_cross_scale/seed_260826": {
+      "metrics": "results/ablations/tbsv6_explainability/runs/locator_no_cross_scale/seed_260826/metrics.json",
+      "report_audit": {},
+      "status": "completed"
+    },
+    "segmenter_full/seed_260826": {
+      "metrics": "results/ablations/tbsv6_explainability/runs/segmenter_full/seed_260826/metrics.json",
+      "report_audit": {},
+      "status": "completed"
+    },
+    "segmenter_no_boundary_aux/seed_260826": {
+      "metrics": "results/ablations/tbsv6_explainability/runs/segmenter_no_boundary_aux/seed_260826/metrics.json",
+      "report_audit": {},
+      "status": "completed"
+    },
+    "segmenter_no_center_prior/seed_260826": {
+      "metrics": "results/ablations/tbsv6_explainability/runs/segmenter_no_center_prior/seed_260826/metrics.json",
+      "report_audit": {},
+      "status": "completed"
+    }
+  },
+  "seeds": [
+    260826
+  ],
+  "started_at": "2026-09-01T18:48:21.732058+00:00"
+}

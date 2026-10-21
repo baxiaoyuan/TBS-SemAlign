@@ -1,0 +1,42 @@
+schema_version: 2
+protocol_name: fixed_official_phikon_v2_conv_mil_v1
+backbone: phikon_v2_dinov2_vitl16
+pretrained: true
+feature_encoder:
+  provider: huggingface_official
+  kind: phikon_v2
+  repository_id: owkin/phikon-v2
+  revision: 2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd
+  model_class: transformers.AutoModel
+  processor_class: transformers.AutoImageProcessor
+  model_dir: assets/foundation_models/phikon_v2
+  weight_filename: model.safetensors
+  expected_weight_sha256: 261ae680fa699b3b951597fd57aa19c02ef735805acb104b93af69b36d928569
+  expected_config_sha256: 31b069a93e6b68741aba703e9b44b01c2e0d00a251023fde2af8e6fd80bc77fc
+  expected_processor_sha256: dde0ea8d89652cd0c34dd25b5bf68ea9d948defc06edbeefed21aa1c103f2b51
+  input_size: 224
+  output_dimension: 1024
+
+roi_count: 24
+roi_size: 224
+feature_batch_size: 1
+encoder_microbatch_size: 8
+hidden_dim: 256
+train_batch_size: 128
+epochs: 80
+minimum_epochs: 15
+early_stopping_patience: 12
+learning_rate: 0.001
+weight_decay: 0.0001
+label_smoothing: 0.05
+case_class_weights: [0.75, 1.50, 1.75, 3.00]
+selection_metric: macro_f1
+models: [conv_mil]
+seeds: [260830, 260831, 260832]
+clam_k_sample: 8
+clam_subtyping: true
+clam_instance_loss_weight: 0.3
+group_aggregation: mean_probability
+group_conflict_policy: exclude
+bootstrap_repetitions: 2000
+confidence_level: 0.95

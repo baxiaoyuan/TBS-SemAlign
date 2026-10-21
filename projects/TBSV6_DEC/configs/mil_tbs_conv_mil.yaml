@@ -1,0 +1,6 @@
+experiment:
+  id: conv_mil_tbs
+  label: Conv MIL + identical TBS explanation head
+  algorithm_fidelity: project_conv_mil_aggregator
+semalign:
+  case_aggregator: conv_mil

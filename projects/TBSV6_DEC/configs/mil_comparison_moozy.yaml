@@ -1,0 +1,45 @@
+schema_version: 2
+protocol_name: official_moozy_eccv2026_native_case_embedding_mlp_probe_v1
+backbone: moozy_eccv2026_official_stage2
+pretrained: true
+feature_encoder:
+  provider: moozy_official
+  repository_id: AtlasAnalyticsLab/MOOZY
+  revision: cb117d58a03e19c82b13f34e386397d3042c84f4
+  package_version: 0.1.1
+  package_path: assets/foundation_models/moozy/moozy-0.1.1-py3-none-any.whl
+  expected_package_sha256: 511937cbb27fb975db0599d44fb0e61171f804391cfa1258fd08feeec89e4c2a
+  weight_path: assets/foundation_models/moozy/moozy.pt
+  expected_weight_sha256: 76bec8a2e4f51c5a505238733f01ef4f24f4a411759e2be7d624e4124fd52f5a
+  patch_repository_id: 1aurent/vit_small_patch8_224.lunit_dino
+  patch_revision: c23bc01cfbe022bc1f2a8a9306125a07818e4eb4
+  patch_weight_path: assets/foundation_models/lunit_dino/model.safetensors
+  expected_patch_weight_sha256: 0b7e0236ce430064b31485bbb6f85e661dc5eca0cde709e8f04d59f1c2b23e0b
+  patch_config_path: assets/foundation_models/lunit_dino/config.json
+  expected_patch_config_sha256: 42b371d36e69d14a0f99b95f75b30fd0294c91b9fe3e4254b65812baba8605c7
+  output_dimension: 768
+  adaptation: selected_roi_record_as_slide_group_as_case_v1
+
+roi_count: 1
+roi_size: 224
+feature_batch_size: 4
+encoder_microbatch_size: 64
+hidden_dim: 256
+train_batch_size: 128
+epochs: 80
+minimum_epochs: 15
+early_stopping_patience: 12
+learning_rate: 0.001
+weight_decay: 0.0001
+label_smoothing: 0.05
+case_class_weights: [0.75, 1.50, 1.75, 3.00]
+selection_metric: macro_f1
+models: [frozen_mlp]
+seeds: [260830, 260831, 260832]
+clam_k_sample: 8
+clam_subtyping: true
+clam_instance_loss_weight: 0.3
+group_aggregation: mean_probability
+group_conflict_policy: exclude
+bootstrap_repetitions: 2000
+confidence_level: 0.95

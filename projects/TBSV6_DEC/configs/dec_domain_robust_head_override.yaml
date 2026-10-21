@@ -1,0 +1,9 @@
+schema_version: 1
+semalign:
+  epochs: 20
+  minimum_epochs: 8
+  early_stopping_patience: 6
+  learning_rate: 0.0001
+  backbone_learning_rate: 0.0
+  losses:
+    domain_adversarial: 0.0

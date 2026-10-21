@@ -1,0 +1,16 @@
+name: tbsv6
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip>=24
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - pytorch-cuda=12.4
+  - openslide
+  - pip:
+      - -r requirements.txt
+

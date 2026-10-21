@@ -1,0 +1,80 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "HSIL_044",
+  "reviewer": "doctor1",
+  "label": "HSIL",
+  "model_prediction": "HSIL",
+  "model_confidence": 0.9035778641700745,
+  "source_group_id": "lbc:image:5c6d1d11a8cffd6ba972",
+  "source_record_id": "lbc:fbc7ef750bde467ebdda",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "dysplastic_hsil",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "inflammatory",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "inflammatory",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "unassessable",
+      "evidence_assessability": "no",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "inflammatory",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "inflammatory",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    }
+  ]
+}

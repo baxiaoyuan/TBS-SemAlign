@@ -1,0 +1,99 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "SCC_034",
+  "reviewer": "doctor1",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.8121285904919938,
+  "source_group_id": "riva:slide:SCC_4",
+  "source_record_id": "riva:SCC_4_2",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "non_epithelial"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "non_epithelial"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "non_epithelial"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "non_epithelial"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "non_epithelial"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "non_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "non_epithelial"
+      ]
+    }
+  ]
+}

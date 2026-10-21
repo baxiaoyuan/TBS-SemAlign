@@ -1,0 +1,11 @@
+{
+  "n_reports_expected": 4,
+  "valid_complete_reports": 3,
+  "question_status_counts": {
+    "ok": 263,
+    "invalid_format": 1
+  },
+  "valid_answer_count": 263,
+  "uncertainty_answer_count": 24,
+  "ai_is_not_a_human_reader": true
+}

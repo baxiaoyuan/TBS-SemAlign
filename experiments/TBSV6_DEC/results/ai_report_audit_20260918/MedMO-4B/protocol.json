@@ -1,0 +1,26 @@
+{
+  "version": "20260918_v1",
+  "model": "MBZUAI/MedMO-4B",
+  "revision": "0e220705d851598b37725326aadb852aa8b37f43",
+  "n_reports": 200,
+  "seed": 260918,
+  "decode": "greedy",
+  "image_budget": "6 displayed JPEGs, max 512x512 pixels per image; aspect ratio retained",
+  "system": "You are an AI research evaluator of cervical cytology images, not a treating physician. Do not invent findings or assume that a proposed diagnosis is correct. Return only the requested JSON object and a brief visual justification, not a chain of thought. When the visible images cannot support an assessment, use indeterminate or unassessable.",
+  "blind_prompt": "The six images are the exact displayed ROIs of a cervical cytology research report, in order R1 to R6.\nIndependently describe what this limited image set supports. No diagnosis, reference label, or human scores are provided.\nThis is not an assessment of the complete slide or patient.\nReturn {\"diagnosis\":\"NILM|LSIL|HSIL|SCC|other|indeterminate\", \"assessable\":true,\n\"visual_findings\":\"brief visible findings\", \"limitations\":\"brief limitations\"}.\nUse assessable=false if image interpretation is not possible. NILM requires adequate negative evidence and must not be inferred merely from failure to find an abnormal cell.\n",
+  "audit_prompt": "These six images are the displayed cervical cytology ROIs R1 to R6. The report proposes {target}.\nEvaluate whether the displayed evidence supports this proposal, not whether you can guess the reference label.\nNo human ratings, model scores, or diagnosis truth are available to you. A normal cell alone does not establish NILM for a whole case.\nDistinguish insufficient supporting evidence from an actual strong contradiction. An indeterminate ROI is not a negative rating.\nReturn a JSON object with:\n\"rois\": six objects in R1-R6 order, each containing \"roi_id\", \"readability\" (adequate/limited/unassessable),\n\"support\" (supports/does_not_support/indeterminate), \"confounders\" (list chosen from inflammation,repair_metaplasia,cell_overlap,mucus_debris,non_epithelial,out_of_focus,poor_stain,other),\nand \"visual_basis\" (one short sentence limited to visible features);\n\"evidence_sufficiency\" (sufficient/borderline/insufficient/unassessable),\n\"contradiction_level\" (none/weak/strong/unassessable),\n\"strongest_alternative_diagnosis\" (NILM/LSIL/HSIL/SCC/other/none/indeterminate),\n\"overall_compatibility\" (compatible/partially_compatible/incompatible/unassessable),\n\"limitations\" (brief). Do not claim a calibrated confidence probability.\n",
+  "human_scores_in_prompt": false,
+  "ground_truth_in_prompt": false,
+  "target_diagnosis_in_audit_prompt": true,
+  "training_on_reviews": false,
+  "human_adjudication": false,
+  "manifest_sha256": "ef29371624dbf76e0513266bb0c2a9fa943bd579ff8d2e93bdf93ec630ed28e8",
+  "scope": "selected report evidence only, no autonomous clinical diagnosis",
+  "limits": [
+    "retrospective gate-selected cohort",
+    "not an untouched final set",
+    "cytology domain shift",
+    "no human consensus gold standard",
+    "model variants share a family; not independent readers"
+  ]
+}

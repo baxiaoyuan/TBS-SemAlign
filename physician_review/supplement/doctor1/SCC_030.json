@@ -1,0 +1,75 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "SCC_030",
+  "reviewer": "doctor1",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.843860387802124,
+  "source_group_id": "lbc:image:826060963f90b7530541",
+  "source_record_id": "lbc:9b55177ddd44bbd4b734",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "strong",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "normal_squamous_epithelial",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "cell_overlap"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "cell_overlap"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "metaplasia"
+      ]
+    }
+  ]
+}

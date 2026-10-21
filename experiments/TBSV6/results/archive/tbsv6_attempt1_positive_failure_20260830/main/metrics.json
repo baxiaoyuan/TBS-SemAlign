@@ -1,0 +1,76 @@
+{
+  "clinical_ranker": {
+    "accuracy": 0.8983739837398373,
+    "auroc": 0.9217102348249889,
+    "f1": 0.9318801089918256,
+    "status": "held_out_by_review_case",
+    "support": 246
+  },
+  "confounder": {
+    "accuracy": 0.9629057187017002,
+    "evaluated_types": 4,
+    "macro_auroc": 0.9394201266483876,
+    "status": "held_out_two_reader_typed_confounders",
+    "support_labels": 1941
+  },
+  "diagnosis": {
+    "accuracy": 0.7595307917888563,
+    "balanced_accuracy": 0.6982924446423111,
+    "binary_accuracy": 0.9149560117302052,
+    "binary_auroc": 0.9428982380438692,
+    "class_0_f1": 0.8996539792387543,
+    "class_0_recall": 0.9629629629629629,
+    "class_1_f1": 0.7142857142857143,
+    "class_1_recall": 0.6896551724137931,
+    "class_2_f1": 0.5866666666666667,
+    "class_2_recall": 0.6197183098591549,
+    "class_3_f1": 0.6666666666666666,
+    "class_3_recall": 0.5208333333333334,
+    "macro_auroc": 0.8833486825386783,
+    "macro_f1": 0.7168182567144504,
+    "macro_recall": 0.6982924446423111,
+    "sensitivity": 0.883495145631068,
+    "specificity": 0.9629629629629629,
+    "support_cases": 341
+  },
+  "evidence": {
+    "publication_metric_available": false,
+    "status": "awaiting_direct_pathologist_evidence_labels",
+    "support": 0
+  },
+  "locator": {
+    "average_precision": 0.11743905368954616,
+    "f1": 0.05803345159655347,
+    "matched_class_accuracy": 0.5443425076452599,
+    "matched_class_support": 327,
+    "positive_field_recall_at_6": 0.7310344827586207,
+    "precision": 0.02995225949905173,
+    "recall": 0.9290060851926978,
+    "support_fields": 288
+  },
+  "roi_semantics": {
+    "accuracy": 0.712430426716141,
+    "balanced_accuracy": 0.6071635254901636,
+    "class_0_f1": 0.9089165867689357,
+    "class_0_recall": 0.9367588932806324,
+    "class_1_f1": 0.5165876777251185,
+    "class_1_recall": 0.6449704142011834,
+    "class_2_f1": 0.6144329896907217,
+    "class_2_recall": 0.6313559322033898,
+    "class_3_f1": 0.34951456310679613,
+    "class_3_recall": 0.2155688622754491,
+    "macro_auroc": 0.8359375326038847,
+    "macro_f1": 0.597362954322893,
+    "macro_recall": 0.6071635254901636,
+    "status": "direct_public_cell_labels",
+    "support_rois": 1078
+  },
+  "segmenter": {
+    "boundary_f1": 0.36532037787235855,
+    "cell_dice": 0.8555329673938885,
+    "cell_iou": 0.7675341012017874,
+    "nucleus_dice": 0.9255703412834644,
+    "nucleus_iou": 0.8649157693562687,
+    "support_cells": 516
+  }
+}

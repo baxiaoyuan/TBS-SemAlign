@@ -1,0 +1,6 @@
+schema_version: 1
+semalign:
+  initial_checkpoint: /hy-tmp/TBS/TBSV6/results/main/semproto/best.pt
+  pretrained: false
+  evaluation_checkpoint: best
+  save_last_checkpoint: false

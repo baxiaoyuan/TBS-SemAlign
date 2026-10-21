@@ -1,0 +1,149 @@
+{
+  "clinical_ranker": {
+    "accuracy": 0.8699186991869918,
+    "auroc": 0.8842268498006204,
+    "f1": 0.9153439153439153,
+    "status": "held_out_by_review_case",
+    "support": 246
+  },
+  "confounder": {
+    "accuracy": 0.9603297269448737,
+    "evaluated_types": 4,
+    "macro_auroc": 0.940578078078078,
+    "status": "held_out_two_reader_typed_confounders",
+    "support_labels": 1941
+  },
+  "confusion_subsets": {
+    "doctor_typed_confounders": {
+      "air_bubble": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      },
+      "blood_mucus": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      },
+      "debris": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      },
+      "inflammation": {
+        "false_positive_rate": 0.8,
+        "status": "available",
+        "support": 15
+      },
+      "low_quality": {
+        "false_positive_rate": 0.8333333333333334,
+        "status": "available",
+        "support": 18
+      },
+      "metaplasia": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      },
+      "non_epithelial_dominant": {
+        "false_positive_rate": 0.8695652173913043,
+        "status": "available",
+        "support": 23
+      },
+      "out_of_focus": {
+        "false_positive_rate": 0.9444444444444444,
+        "status": "available",
+        "support": 36
+      },
+      "overlap": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      },
+      "repair": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      }
+    },
+    "public_phenotypes": {
+      "atrophic_to_hsil_scc": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      },
+      "glandular_to_positive": {
+        "false_positive_rate": 0.975609756097561,
+        "status": "available",
+        "support": 41
+      },
+      "inflammatory_to_positive": {
+        "false_positive_rate": 0.4231378763866878,
+        "status": "available",
+        "support": 631
+      },
+      "metaplastic_to_lsil_hsil": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      },
+      "non_epithelial_to_positive": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      },
+      "repair_to_lsil_hsil": {
+        "false_positive_rate": NaN,
+        "status": "not_estimable",
+        "support": 0
+      }
+    }
+  },
+  "diagnosis": {
+    "accuracy": 0.7798408488063661,
+    "balanced_accuracy": 0.7226503132098341,
+    "binary_accuracy": 0.9071618037135278,
+    "binary_auroc": 0.950186799501868,
+    "class_0_f1": 0.8846153846153846,
+    "class_0_recall": 0.9452054794520548,
+    "class_1_f1": 0.7692307692307693,
+    "class_1_recall": 0.8426966292134831,
+    "class_2_f1": 0.6666666666666666,
+    "class_2_recall": 0.6129032258064516,
+    "class_3_f1": 0.631578947368421,
+    "class_3_recall": 0.4897959183673469,
+    "macro_auroc": 0.8938513461495636,
+    "macro_f1": 0.7380229419703104,
+    "macro_recall": 0.7226503132098341,
+    "sensitivity": 0.8831168831168831,
+    "specificity": 0.9452054794520548,
+    "support_cases": 377
+  },
+  "evidence": {
+    "publication_metric_available": false,
+    "status": "awaiting_direct_pathologist_evidence_labels",
+    "support": 0
+  },
+  "roi_semantics": {
+    "accuracy": 0.6900479616306955,
+    "balanced_accuracy": 0.5946204864823708,
+    "class_0_f1": 0.9189789123196448,
+    "class_0_recall": 0.9118942731277533,
+    "class_1_f1": 0.44165170556552963,
+    "class_1_recall": 0.6910112359550562,
+    "class_2_f1": 0.47692307692307695,
+    "class_2_recall": 0.5662100456621004,
+    "class_3_f1": 0.33260393873085337,
+    "class_3_recall": 0.209366391184573,
+    "macro_auroc": 0.7570365137408588,
+    "macro_f1": 0.5425394083847762,
+    "macro_recall": 0.5946204864823708,
+    "status": "direct_public_cell_labels",
+    "support_rois": 1668
+  },
+  "semantic_consistency": {
+    "consistency_rate": 0.7241379310344828,
+    "status": "model_internal_not_ground_truth",
+    "support_cases": 377
+  }
+}

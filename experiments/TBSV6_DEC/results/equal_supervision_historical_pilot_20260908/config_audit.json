@@ -1,0 +1,133 @@
+{
+  "allowed_variant_paths": [
+    "experiment.id",
+    "experiment.label",
+    "semalign.losses.dec",
+    "semalign.semantic_head_mode",
+    "semalign.use_clinical_quality_gate",
+    "semalign.use_confounder_gate",
+    "semalign.use_diagnosis_prototypes",
+    "semalign.use_topk_case_evidence"
+  ],
+  "common_protocol_sha256": "8ff81c58e3f370677ac74d9034d99fdcc4e3aa0a55b463792d2887962e9653bd",
+  "config_paths": [
+    "/hy-tmp/TBS/TBSV6_DEC/configs/equal_supervision_flat_multitask_independent.yaml",
+    "/hy-tmp/TBS/TBSV6_DEC/configs/equal_supervision_hierarchical_independent_heads.yaml",
+    "/hy-tmp/TBS/TBSV6_DEC/configs/equal_supervision_hierarchical_learned_prototypes.yaml",
+    "/hy-tmp/TBS/TBSV6_DEC/configs/equal_supervision_hierarchical_learned_prototypes_dec.yaml"
+  ],
+  "differences_from_flat_reference": {
+    "flat_multitask_independent": {},
+    "hierarchical_independent_heads": {
+      "experiment.id": {
+        "observed": "hierarchical_independent_heads",
+        "reference": "flat_multitask_independent"
+      },
+      "experiment.label": {
+        "observed": "Hierarchical independent heads",
+        "reference": "Flat multi-task (independent heads)"
+      },
+      "semalign.use_clinical_quality_gate": {
+        "observed": true,
+        "reference": false
+      },
+      "semalign.use_confounder_gate": {
+        "observed": true,
+        "reference": false
+      },
+      "semalign.use_topk_case_evidence": {
+        "observed": true,
+        "reference": false
+      }
+    },
+    "hierarchical_learned_prototypes": {
+      "experiment.id": {
+        "observed": "hierarchical_learned_prototypes",
+        "reference": "flat_multitask_independent"
+      },
+      "experiment.label": {
+        "observed": "Hierarchical learned-prototype alignment",
+        "reference": "Flat multi-task (independent heads)"
+      },
+      "semalign.semantic_head_mode": {
+        "observed": "prototype",
+        "reference": "independent"
+      },
+      "semalign.use_clinical_quality_gate": {
+        "observed": true,
+        "reference": false
+      },
+      "semalign.use_confounder_gate": {
+        "observed": true,
+        "reference": false
+      },
+      "semalign.use_diagnosis_prototypes": {
+        "observed": true,
+        "reference": false
+      },
+      "semalign.use_topk_case_evidence": {
+        "observed": true,
+        "reference": false
+      }
+    },
+    "hierarchical_learned_prototypes_dec": {
+      "experiment.id": {
+        "observed": "hierarchical_learned_prototypes_dec",
+        "reference": "flat_multitask_independent"
+      },
+      "experiment.label": {
+        "observed": "Hierarchical learned-prototype alignment + DEC",
+        "reference": "Flat multi-task (independent heads)"
+      },
+      "semalign.losses.dec": {
+        "observed": 0.25,
+        "reference": 0.0
+      },
+      "semalign.semantic_head_mode": {
+        "observed": "prototype",
+        "reference": "independent"
+      },
+      "semalign.use_clinical_quality_gate": {
+        "observed": true,
+        "reference": false
+      },
+      "semalign.use_confounder_gate": {
+        "observed": true,
+        "reference": false
+      },
+      "semalign.use_diagnosis_prototypes": {
+        "observed": true,
+        "reference": false
+      },
+      "semalign.use_topk_case_evidence": {
+        "observed": true,
+        "reference": false
+      }
+    }
+  },
+  "direct_loss_weights": {
+    "binary": 0.3,
+    "clinical_ranker": 0.6,
+    "confounder": 0.5,
+    "diagnosis": 1.0,
+    "domain_adversarial": 0.05,
+    "evidence": 0.7,
+    "ordinal": 0.75,
+    "phenotype": 0.5,
+    "positive_subtype": 1.25,
+    "roi_diagnosis": 1.0
+  },
+  "limitations": [
+    "This audit compares resolved YAML values, not manifest contents.",
+    "Server preflight must also verify split/ROI hashes and per-task valid-label counts."
+  ],
+  "protocol": "equal_supervision_historical_semantic_stage_v1",
+  "role": "historical_semantic_stage_controlled_comparison",
+  "status": "pass",
+  "variant_order": [
+    "flat_multitask_independent",
+    "hierarchical_independent_heads",
+    "hierarchical_learned_prototypes",
+    "hierarchical_learned_prototypes_dec"
+  ]
+}

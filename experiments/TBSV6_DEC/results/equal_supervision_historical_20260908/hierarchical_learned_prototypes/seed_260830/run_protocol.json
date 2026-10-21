@@ -1,0 +1,10 @@
+{
+  "protocol": "equal_supervision_historical_semantic_stage_v1",
+  "resolved_config_sha256": "1665d6892ce03996382cf2484e2547c5707485da65c08c46ec75a7df5a36fad7",
+  "runtime_environment": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "seed": 260830,
+  "suite_plan_sha256": "cff87c2aff562df6da2fa5e43bbfb85da2c90dd315982264002ea89e89f62ca7",
+  "variant": "hierarchical_learned_prototypes"
+}

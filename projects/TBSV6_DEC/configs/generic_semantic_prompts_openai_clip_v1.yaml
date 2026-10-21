@@ -1,0 +1,47 @@
+schema_version: 1
+registry_id: tbs_generic_openai_clip_prompts_v1
+language: en
+templates:
+  - "a cervical cytology image showing {description}"
+  - "a microscope image of cervical cells showing {description}"
+  - "cervical smear morphology: {description}"
+labels:
+  diagnosis:
+    NILM: "negative for intraepithelial lesion or malignancy"
+    LSIL: "a low-grade squamous intraepithelial lesion"
+    HSIL: "a high-grade squamous intraepithelial lesion"
+    SCC: "squamous cell carcinoma"
+  phenotype:
+    superficial_intermediate: "normal superficial or intermediate squamous epithelial cells"
+    parabasal_basal: "parabasal or basal squamous epithelial cells"
+    glandular: "glandular epithelial cells"
+    metaplastic: "squamous metaplastic cells"
+    repair: "reactive repair cells"
+    atrophic: "atrophic squamous epithelial cells"
+    koilocyte: "koilocytes"
+    low_grade_dysplastic: "low-grade dysplastic squamous cells"
+    high_grade_dysplastic: "high-grade dysplastic squamous cells"
+    squamous_carcinoma: "squamous carcinoma cells"
+    inflammatory: "inflammatory cells"
+    non_epithelial: "non-epithelial material or cells"
+  evidence:
+    nuclear_enlargement: "nuclear enlargement"
+    hyperchromasia: "nuclear hyperchromasia"
+    high_nc_ratio: "a high nuclear-to-cytoplasmic ratio"
+    irregular_nuclear_membrane: "an irregular nuclear membrane"
+    coarse_chromatin: "coarse chromatin"
+    perinuclear_halo: "a perinuclear halo"
+    binucleation_multinucleation: "binucleation or multinucleation"
+    cell_crowding: "cell crowding"
+  confounder:
+    inflammation: "inflammation obscuring epithelial cells"
+    repair: "reactive repair mimicking epithelial atypia"
+    metaplasia: "metaplasia mimicking epithelial atypia"
+    blood_mucus: "blood or mucus obscuring cells"
+    debris: "cellular debris"
+    out_of_focus: "out-of-focus cells"
+    air_bubble: "an air-bubble artifact"
+    low_quality: "a low-quality cytology image"
+    overlap: "overlapping cells"
+    non_epithelial_dominant: "predominantly non-epithelial material"
+

@@ -1,0 +1,20 @@
+[
+  {
+    "path": "weights/inference_artifacts/report_gate_calibration.json",
+    "restore_to": "TBSV6/results/main/report_gate_calibration.json",
+    "source_sha256": "ab4791dd3d02016ffa9297994a8e3a2670b5ec56e73c51a3b932951b4e76c06d",
+    "publication_sha256": "ab4791dd3d02016ffa9297994a8e3a2670b5ec56e73c51a3b932951b4e76c06d"
+  },
+  {
+    "path": "weights/inference_artifacts/riva_crossfit_adapters.json",
+    "restore_to": "TBSV6/results/main/riva_crossfit_adapters.json",
+    "source_sha256": "08b9718de18f1f9521126d46798e60e017b8a54a3d5caecd12e4f51ae5494c89",
+    "publication_sha256": "08b9718de18f1f9521126d46798e60e017b8a54a3d5caecd12e4f51ae5494c89"
+  },
+  {
+    "path": "weights/inference_artifacts/riva_crossfit_adapters.audit.json",
+    "restore_to": "TBSV6/results/main/riva_crossfit_adapters.audit.json",
+    "source_sha256": "78b7a528b772729332eae7ef30cc50e0bceace6f10394e884b714eed03d6fe91",
+    "publication_sha256": "78b7a528b772729332eae7ef30cc50e0bceace6f10394e884b714eed03d6fe91"
+  }
+]

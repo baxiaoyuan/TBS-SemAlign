@@ -1,0 +1,132 @@
+schema_version: 2
+protocol: dec_evidence_validity_comparison_v2
+role: retrospective_internal_dec_mechanism_comparison
+independent_confirmation: false
+
+# Registered before threshold freezing and historical-test export. A group is
+# not evaluable when its records carry more than one target; the entire group
+# is excluded rather than resolving its target from model outputs or majority vote.
+grouping:
+  unit: group_id
+  conflict_policy: exclude_entire_group_if_multiple_targets
+
+variants:
+  - without_dec
+  - support_only
+  - without_sufficiency
+  - without_contradiction
+  - full_dec
+
+seeds: [260830, 260831, 260832]
+
+training:
+  require_fresh_training: true
+  test_export_after_threshold_freeze: true
+  common_initial_checkpoint: /hy-tmp/TBS/TBSV6/results/main/semproto/best.pt
+
+threshold:
+  reference_variant: full_dec
+  score: minimum_predicted_sufficiency_noncontradiction_normalized_compatibility_margin
+  selection_rule: full_dec_validation_target_coverage_order_statistic
+  target_coverage: 0.80
+
+# These two clinical columns must remain NA until a frozen, blinded clinician
+# consensus file satisfying the protocol is registered before test analysis.
+independent_gold: null
+
+# Paths are explicit and are resolved relative to this manifest in configs/.
+runs:
+  - variant: without_dec
+    seed: 260830
+    config: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260830/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260830/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260830/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260830/test_dec_predictions.jsonl
+  - variant: without_dec
+    seed: 260831
+    config: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260831/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260831/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260831/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260831/test_dec_predictions.jsonl
+  - variant: without_dec
+    seed: 260832
+    config: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260832/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260832/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260832/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_dec/seed_260832/test_dec_predictions.jsonl
+
+  - variant: support_only
+    seed: 260830
+    config: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260830/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260830/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260830/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260830/test_dec_predictions.jsonl
+  - variant: support_only
+    seed: 260831
+    config: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260831/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260831/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260831/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260831/test_dec_predictions.jsonl
+  - variant: support_only
+    seed: 260832
+    config: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260832/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260832/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260832/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/support_only/seed_260832/test_dec_predictions.jsonl
+
+  - variant: without_sufficiency
+    seed: 260830
+    config: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260830/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260830/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260830/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260830/test_dec_predictions.jsonl
+  - variant: without_sufficiency
+    seed: 260831
+    config: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260831/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260831/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260831/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260831/test_dec_predictions.jsonl
+  - variant: without_sufficiency
+    seed: 260832
+    config: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260832/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260832/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260832/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_sufficiency/seed_260832/test_dec_predictions.jsonl
+
+  - variant: without_contradiction
+    seed: 260830
+    config: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260830/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260830/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260830/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260830/test_dec_predictions.jsonl
+  - variant: without_contradiction
+    seed: 260831
+    config: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260831/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260831/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260831/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260831/test_dec_predictions.jsonl
+  - variant: without_contradiction
+    seed: 260832
+    config: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260832/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260832/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260832/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/without_contradiction/seed_260832/test_dec_predictions.jsonl
+
+  - variant: full_dec
+    seed: 260830
+    config: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260830/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260830/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260830/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260830/test_dec_predictions.jsonl
+  - variant: full_dec
+    seed: 260831
+    config: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260831/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260831/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260831/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260831/test_dec_predictions.jsonl
+  - variant: full_dec
+    seed: 260832
+    config: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260832/resolved_config.yaml
+    checkpoint: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260832/checkpoint/best.pt
+    validation_predictions: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260832/val_dec_predictions.jsonl
+    test_predictions: ../results/dec_evidence_validity_20260908/runs/full_dec/seed_260832/test_dec_predictions.jsonl

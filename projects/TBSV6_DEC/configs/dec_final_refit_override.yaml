@@ -1,0 +1,9 @@
+semalign:
+  training_splits: [train, val]
+  epochs: 7
+  minimum_epochs: 7
+  early_stopping_patience: 0
+  selection_metric: group_macro_f1
+  evaluation_checkpoint: last
+evaluation:
+  bootstrap_repetitions: 2000

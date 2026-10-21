@@ -1,0 +1,7 @@
+{
+  "protocol": "equal_supervision_historical_semantic_stage_v1",
+  "resolved_config_sha256": "f67baac440e31a961acf0106ef317d4d01bf49aaec3cd4e219ca2cbf5f7f5eab",
+  "seed": 260830,
+  "suite_plan_sha256": "c60d3bb901bafaae2020c79653493a39f87f5ae92ee57ec8ea8ad6e3834ce5ec",
+  "variant": "hierarchical_learned_prototypes_dec"
+}

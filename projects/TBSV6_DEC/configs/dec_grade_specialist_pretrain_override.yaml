@@ -1,0 +1,7 @@
+schema_version: 1
+semalign:
+  semantic_pretrain_epochs: 5
+  semantic_pretrain_roi_count: 4
+  epochs: 20
+  minimum_epochs: 10
+  early_stopping_patience: 8

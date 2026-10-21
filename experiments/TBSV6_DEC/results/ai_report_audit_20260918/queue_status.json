@@ -1,0 +1,17 @@
+{
+  "started": 1789738017.7671132,
+  "runs": [
+    {
+      "model": "MBZUAI/MedMO-4B",
+      "return_code": 1,
+      "finished": 1789739649.5815094
+    },
+    {
+      "model": "MBZUAI/MedMO-4B-Next",
+      "return_code": 1,
+      "finished": 1789742082.882077
+    }
+  ],
+  "all_completed": false,
+  "finished": 1789742082.8825076
+}

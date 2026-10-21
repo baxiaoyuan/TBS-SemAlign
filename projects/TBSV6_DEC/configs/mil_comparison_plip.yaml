@@ -1,0 +1,42 @@
+schema_version: 2
+protocol_name: fixed_official_plip_image_encoder_conv_mil_v1
+backbone: plip_clip_vit_b32
+pretrained: true
+feature_encoder:
+  provider: huggingface_official
+  kind: plip
+  repository_id: vinid/plip
+  revision: 67ade53ddd32195868f422585f72698ef5d15094
+  model_class: transformers.CLIPModel
+  processor_class: transformers.CLIPImageProcessor
+  model_dir: assets/foundation_models/plip
+  weight_filename: pytorch_model.bin
+  expected_weight_sha256: 98a7f8d2a1f4a8fc8f6dedb3a16ff7efbe02a7ef67c93904c80bca9767c69630
+  expected_config_sha256: 79595b5c6be8867e3ba42c34b1e6b9a0f957e549c1e7f43b5c6945f4f6f59471
+  expected_processor_sha256: 910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd
+  input_size: 224
+  output_dimension: 512
+
+roi_count: 24
+roi_size: 224
+feature_batch_size: 1
+encoder_microbatch_size: 16
+hidden_dim: 256
+train_batch_size: 128
+epochs: 80
+minimum_epochs: 15
+early_stopping_patience: 12
+learning_rate: 0.001
+weight_decay: 0.0001
+label_smoothing: 0.05
+case_class_weights: [0.75, 1.50, 1.75, 3.00]
+selection_metric: macro_f1
+models: [conv_mil]
+seeds: [260830, 260831, 260832]
+clam_k_sample: 8
+clam_subtyping: true
+clam_instance_loss_weight: 0.3
+group_aggregation: mean_probability
+group_conflict_policy: exclude
+bootstrap_repetitions: 2000
+confidence_level: 0.95

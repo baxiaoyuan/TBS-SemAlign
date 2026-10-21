@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "review:HSIL": 150,
+    "review:LSIL": 151,
+    "review:NILM": 194,
+    "review:SCC": 100,
+    "review:auxiliary": 4,
+    "test:HSIL": 73,
+    "test:LSIL": 87,
+    "test:NILM": 156,
+    "test:SCC": 54,
+    "test:auxiliary": 145,
+    "train:HSIL": 483,
+    "train:LSIL": 438,
+    "train:NILM": 730,
+    "train:SCC": 184,
+    "train:auxiliary": 696,
+    "val:HSIL": 67,
+    "val:LSIL": 93,
+    "val:NILM": 164,
+    "val:SCC": 56,
+    "val:auxiliary": 163
+  },
+  "groups": 3076,
+  "records": 4188,
+  "review_quota": {
+    "HSIL": 150,
+    "LSIL": 151,
+    "NILM": 150,
+    "SCC": 89
+  }
+}

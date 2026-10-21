@@ -1,0 +1,35 @@
+{
+  "started": 1789778181.9761295,
+  "runs": [
+    {
+      "model": "yuxianglai117/Med-R1",
+      "limit": 4,
+      "started": 1789778181.9761438,
+      "log": "/hy-tmp/TBS/TBSV6_DEC/results/ai_report_audit_20260919_mcq_v4/Med-R1-Micro.4.20260919_083621.log",
+      "pid": 28205,
+      "return_code": 0,
+      "finished": 1789778201.9777415
+    },
+    {
+      "model": "MBZUAI/MedMO-4B",
+      "limit": 4,
+      "started": 1789778201.9781892,
+      "log": "/hy-tmp/TBS/TBSV6_DEC/results/ai_report_audit_20260919_mcq_v4/MedMO-4B.4.20260919_083621.log",
+      "pid": 28282,
+      "return_code": 1,
+      "finished": 1789778241.98006
+    },
+    {
+      "model": "yuxianglai117/Med-R1",
+      "limit": 200,
+      "started": 1789778241.9805677,
+      "log": "/hy-tmp/TBS/TBSV6_DEC/results/ai_report_audit_20260919_mcq_v4/Med-R1-Micro.200.20260919_083621.log",
+      "pid": 28364,
+      "return_code": 0,
+      "finished": 1789779091.9974983
+    }
+  ],
+  "current": null,
+  "all_completed": false,
+  "finished": 1789779091.9980059
+}

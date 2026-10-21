@@ -1,0 +1,20 @@
+schema_version: 1
+measurement_policy:
+  calibration_split: train
+  reference_class: NILM
+  high_quantile: 0.90
+  weak_label_source: quantitative_morphometry
+  validation_source: direct_pathologist_annotation_only
+class_evidence_priors:
+  NILM:
+    expected_absent: [high_nc_ratio, hyperchromasia, irregular_nuclear_membrane, coarse_chromatin]
+  LSIL:
+    expected_support: [nuclear_enlargement, hyperchromasia, perinuclear_halo, binucleation_multinucleation]
+  HSIL:
+    expected_support: [high_nc_ratio, hyperchromasia, irregular_nuclear_membrane, coarse_chromatin, cell_crowding]
+  SCC:
+    expected_support: [nuclear_enlargement, high_nc_ratio, hyperchromasia, irregular_nuclear_membrane, coarse_chromatin, cell_crowding]
+report_language:
+  weak_evidence_label: "定量形态学证据候选"
+  direct_evidence_label: "医生确认的TBS形态证据"
+

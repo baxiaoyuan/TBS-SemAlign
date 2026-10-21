@@ -1,0 +1,16 @@
+{
+  "started": 1789744605.1606994,
+  "runs": [
+    {
+      "model": "MBZUAI/MedMO-4B",
+      "stage": "download",
+      "return_code": 1,
+      "finished": 1789751398.992352
+    }
+  ],
+  "all_completed": false,
+  "current": {
+    "model": "MBZUAI/MedMO-4B-Next",
+    "stage": "download"
+  }
+}

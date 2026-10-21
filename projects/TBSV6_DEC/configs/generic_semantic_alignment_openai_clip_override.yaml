@@ -1,0 +1,15 @@
+# Protocol template only. It is intentionally blocked until the official CLIP
+# text-anchor artifact has been built and this placeholder is replaced by its SHA-256.
+semalign:
+  semantic_head_mode: fixed_text
+  text_anchor_path: artifacts/generic_semantic/openai_clip_vit_b32_text_anchors_384.json
+  text_anchor_sha256: REPLACE_AFTER_BUILD
+  use_diagnosis_prototypes: true
+  use_clinical_quality_gate: true
+  use_confounder_gate: true
+  use_topk_case_evidence: true
+  case_prototype_weight: 0.0
+  losses:
+    dec: 0.0
+    prototype: 0.0
+

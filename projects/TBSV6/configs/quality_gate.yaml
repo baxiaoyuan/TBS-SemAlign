@@ -1,0 +1,59 @@
+schema_version: 1
+hard_gate_profiles:
+  field:
+    min_width: 768
+    min_height: 768
+    min_relative_sharpness: 0.22
+    max_overexposed_fraction: 0.42
+    max_underexposed_fraction: 0.10
+    min_tissue_fraction: 0.08
+    min_saturation_mean: 14.0
+    max_bubble_fraction: 0.0
+    max_bubble_count: 0
+  cell:
+    min_width: 160
+    min_height: 160
+    min_relative_sharpness: 0.20
+    max_overexposed_fraction: 0.55
+    max_underexposed_fraction: 0.10
+    min_tissue_fraction: 0.05
+    min_saturation_mean: 12.0
+    max_bubble_fraction: 0.005
+    max_bubble_count: 0
+  segmentation_field:
+    min_width: 1024
+    min_height: 768
+    min_relative_sharpness: 0.20
+    max_overexposed_fraction: 0.35
+    max_underexposed_fraction: 0.05
+    min_tissue_fraction: 0.10
+    min_saturation_mean: 18.0
+    max_bubble_fraction: 0.0
+    max_bubble_count: 0
+  roi:
+    min_width: 160
+    min_height: 160
+    min_relative_sharpness: 0.24
+    max_overexposed_fraction: 0.35
+    max_underexposed_fraction: 0.08
+    min_tissue_fraction: 0.08
+    min_saturation_mean: 15.0
+    max_bubble_fraction: 0.0
+    max_bubble_count: 0
+learned_gate:
+  enabled: true
+  high_quality_probability: 0.80
+  artifact_probability: 0.20
+  require_doctor_consensus_for_report_pool: true
+quality_labels:
+  - clear
+  - acceptable
+  - blurry
+  - artifact
+artifact_labels:
+  - air_bubble
+  - out_of_focus
+  - debris
+  - blood_mucus
+  - severe_overlap
+  - empty_background

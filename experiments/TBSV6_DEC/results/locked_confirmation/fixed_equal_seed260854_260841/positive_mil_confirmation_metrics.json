@@ -1,0 +1,91 @@
+{
+  "audit": {
+    "aggregation_method": "single_record_identity_positive_mil",
+    "conflict_policy": "exclude",
+    "conflicts": [],
+    "evaluated_groups": 222,
+    "excluded_conflict_groups": 0,
+    "group_size_max": 48,
+    "group_size_median": 1.0,
+    "group_size_min": 1,
+    "input_groups": 222,
+    "input_records": 383,
+    "multi_record_screening": "maximum_positive_probability",
+    "multi_record_subtype": "positive_probability_weighted_mean"
+  },
+  "bootstrap_95_ci": {
+    "accuracy": {
+      "lower": 0.8693693693693694,
+      "point": 0.9099099099099099,
+      "upper": 0.9459459459459459
+    },
+    "balanced_accuracy": {
+      "lower": 0.8315082957993617,
+      "point": 0.8839533374325339,
+      "upper": 0.9324499032474501
+    },
+    "macro_auroc": {
+      "lower": 0.9699772556058854,
+      "point": 0.982853334129868,
+      "upper": 0.9928872292759969
+    },
+    "macro_f1": {
+      "lower": 0.8317228955459802,
+      "point": 0.8850550102539629,
+      "upper": 0.9309086809517295
+    },
+    "macro_recall": {
+      "lower": 0.8315082957993617,
+      "point": 0.8839533374325339,
+      "upper": 0.9324499032474501
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9099099099099099,
+    "balanced_accuracy": 0.8839533374325339,
+    "class_0_f1": 0.9512195121951219,
+    "class_0_recall": 0.9512195121951219,
+    "class_1_f1": 0.8,
+    "class_1_recall": 0.8571428571428571,
+    "class_2_f1": 0.8709677419354839,
+    "class_2_recall": 0.7941176470588235,
+    "class_3_f1": 0.9180327868852459,
+    "class_3_recall": 0.9333333333333333,
+    "macro_auroc": 0.982853334129868,
+    "macro_f1": 0.8850550102539629,
+    "macro_recall": 0.8839533374325339,
+    "support_groups": 222
+  },
+  "paper_target_gate": {
+    "accuracy": {
+      "observed": 0.9099099099099099,
+      "pass": false,
+      "target": 0.9284
+    },
+    "all_pass": false,
+    "balanced_accuracy": {
+      "observed": 0.8839533374325339,
+      "pass": false,
+      "target": 0.9252
+    },
+    "macro_auroc": {
+      "observed": 0.982853334129868,
+      "pass": true,
+      "target": 0.9748
+    },
+    "macro_f1": {
+      "observed": 0.8850550102539629,
+      "pass": false,
+      "target": 0.9211
+    }
+  },
+  "protocol": {
+    "aggregation": "single_record_identity_positive_mil",
+    "conflict_policy": "exclude",
+    "multi_record_screening": "maximum_positive_probability",
+    "multi_record_subtype": "positive_probability_weighted_mean",
+    "parameter_search": false,
+    "prediction_sha256": "5ad6b0b62a8fc50abc9581170dcab649cd699418c824651a8fe95f5c8261a2e9",
+    "split": "locked_internal_confirmation"
+  }
+}

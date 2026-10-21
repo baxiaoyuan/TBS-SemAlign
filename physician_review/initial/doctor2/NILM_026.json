@@ -1,0 +1,44 @@
+{
+  "schema_version": "tbsv6_report_review_v1",
+  "report_id": "NILM_026",
+  "reviewer": "doctor2",
+  "label": "NILM",
+  "model_prediction": "NILM",
+  "model_confidence": 0.9984752535820007,
+  "overview_readable": "yes",
+  "roi_coordinates_correct": "partial",
+  "roi_nonoverlap": "yes",
+  "diagnosis_acceptable": "yes",
+  "epithelial_roi_count": "4",
+  "supporting_roi_count": "4",
+  "cell_semantics_correct": "partial",
+  "morphology_evidence_correct": "partial",
+  "review_conclusion": "usable_after_revision",
+  "revision": 2,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "status": "supports"
+    },
+    {
+      "roi_id": "R2",
+      "status": "supports"
+    },
+    {
+      "roi_id": "R3",
+      "status": "supports"
+    },
+    {
+      "roi_id": "R4",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R5",
+      "status": "does_not_support"
+    },
+    {
+      "roi_id": "R6",
+      "status": "supports"
+    }
+  ]
+}

@@ -1,0 +1,2119 @@
+{
+  "variants": {
+    "four_layer_cell": {
+      "component": "semproto",
+      "group": "four_layer",
+      "label": "Diagnosis + cell",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": -0.32583074878156837,
+          "mean": 0.5824545857332744,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": -0.17646505944828228,
+          "mean": 0.7341040462427746,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": -0.3070582174137043,
+          "mean": 0.6300875837197321,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": -0.40737898224311275,
+          "mean": 0.5271657527092309,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": -0.03328050713153724,
+          "mean": 0.38510301109350237,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": 0.02917771883289122,
+          "mean": 0.7957559681697612,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": 0.02711385437461067,
+          "mean": 0.7354986749847475,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.007957559681697535,
+          "mean": 0.9045092838196287,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": -0.008687659372590972,
+          "mean": 0.9544565024017078,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.0898876404494382,
+          "mean": 0.7191011235955056,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": 0.15053763440860213,
+          "mean": 0.7741935483870968,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.02040816326530609,
+          "mean": 0.4897959183673469,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.019946477611594515,
+          "mean": 0.8830861840322268,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": 0.03422305099377032,
+          "mean": 0.7570311884303906,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": 0.02711385437461067,
+          "mean": 0.7354986749847475,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.030303030303030387,
+          "mean": 0.8701298701298701,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": 0.0273972602739726,
+          "mean": 0.958904109589041,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.042371682663409294,
+          "mean": 0.5483336074386874,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.029441922627151285,
+          "mean": 0.5926078444473153,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": -0.12732095490716178,
+          "mean": 0.5490716180371353,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "four_layer_diagnosis": {
+      "component": "semproto",
+      "group": "four_layer",
+      "label": "Diagnosis only",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": -0.4473194505981391,
+          "mean": 0.4609658839167036,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": -0.9105691056910569,
+          "mean": 0.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": -0.3601236476043277,
+          "mean": 0.5770221535291087,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": -0.4964257735996867,
+          "mean": 0.438118961352657,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": 0.5816164817749604,
+          "mean": 1.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": -0.4403183023872679,
+          "mean": 0.32625994694960214,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": -0.34180764089933435,
+          "mean": 0.3665771797108025,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.2413793103448275,
+          "mean": 0.6710875331564987,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": -0.2861442210757279,
+          "mean": 0.6769999406985708,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.6292134831460674,
+          "mean": 0.1797752808988764,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": -0.032258064516129004,
+          "mean": 0.5913978494623656,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.040816326530612235,
+          "mean": 0.5102040816326531,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.26366803663174987,
+          "mean": 0.6393646250120715,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": -0.4022719588543909,
+          "mean": 0.32053617858222944,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": -0.34180764089933435,
+          "mean": 0.3665771797108025,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": 0.09956709956709953,
+          "mean": 1.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": -0.7808219178082192,
+          "mean": 0.1506849315068493,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": -0.4165970798712899,
+          "mean": 0.08936484490398819,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": -0.313165921820164,
+          "mean": 0.25,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": 0.24933687002652516,
+          "mean": 0.9257294429708223,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "four_layer_evidence": {
+      "component": "semproto",
+      "group": "four_layer",
+      "label": "Diagnosis + cell + evidence",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": -0.3516171909614533,
+          "mean": 0.5566681435533894,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": -0.16056910569105687,
+          "mean": 0.75,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": -0.34569809376609995,
+          "mean": 0.5914477073673364,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": -0.542266859250555,
+          "mean": 0.39227787570178874,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": -0.009508716323296362,
+          "mean": 0.40887480190174325,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": 0.01326259946949604,
+          "mean": 0.7798408488063661,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": 0.014658336933009664,
+          "mean": 0.7230431575431465,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.01591511936339518,
+          "mean": 0.896551724137931,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": 0.00981438652671529,
+          "mean": 0.972958548301014,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": 0.022471910112359605,
+          "mean": 0.8314606741573034,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": 0.043010752688172005,
+          "mean": 0.6666666666666666,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.0,
+          "mean": 0.46938775510204084,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": 0.010982195842664244,
+          "mean": 0.9140148574864856,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": 0.016346360250926062,
+          "mean": 0.7391544976875464,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": 0.014658336933009664,
+          "mean": 0.7230431575431465,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.017316017316017396,
+          "mean": 0.8831168831168831,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": -0.013698630136986245,
+          "mean": 0.9178082191780822,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.04451097423916284,
+          "mean": 0.550472899014441,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.04424980710664672,
+          "mean": 0.6074157289268107,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": 0.08222811671087527,
+          "mean": 0.7586206896551724,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "four_layer_full": {
+      "component": "semproto",
+      "group": "four_layer",
+      "label": "Full four-layer TBS-SemAlign",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9082853345148427,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9105691056910569,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9371458011334364,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9345447349523437,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": 0.0,
+          "mean": 0.4183835182250396,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": 0.0,
+          "mean": 0.76657824933687,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": 0.0,
+          "mean": 0.7083848206101369,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9124668435013262,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9631441617742987,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": 0.0,
+          "mean": 0.8089887640449438,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": 0.0,
+          "mean": 0.6236559139784946,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.0,
+          "mean": 0.46938775510204084,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9030326616438213,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": 0.0,
+          "mean": 0.7228081374366203,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": 0.0,
+          "mean": 0.7083848206101369,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9004329004329005,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9315068493150684,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.gate_passed": {
+          "delta_from_reference": 0.0,
+          "mean": 1.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.minimum_class": {
+          "delta_from_reference": 0.0,
+          "mean": 50.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.total": {
+          "delta_from_reference": 0.0,
+          "mean": 271.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.0,
+          "mean": 0.5059619247752781,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.0,
+          "mean": 0.563165921820164,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": 0.0,
+          "mean": 0.6763925729442971,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "locator_full": {
+      "component": "locator",
+      "group": "localization",
+      "label": "Full HiLo-CytoLocator",
+      "metrics": {
+        "locator.average_precision": {
+          "delta_from_reference": 0.0,
+          "mean": 0.1355024097054242,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.f1": {
+          "delta_from_reference": 0.0,
+          "mean": 0.09986859395532194,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.matched_class_accuracy": {
+          "delta_from_reference": 0.0,
+          "mean": 0.37551020408163266,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.positive_field_recall_at_6": {
+          "delta_from_reference": 0.0,
+          "mean": 0.7630057803468208,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.precision": {
+          "delta_from_reference": 0.0,
+          "mean": 0.05288796102992345,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.recall": {
+          "delta_from_reference": 0.0,
+          "mean": 0.8941176470588236,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "locator_full",
+      "runs": 1
+    },
+    "locator_no_cross_scale": {
+      "component": "locator",
+      "group": "localization",
+      "label": "w/o overview-to-native context",
+      "metrics": {
+        "locator.average_precision": {
+          "delta_from_reference": -0.024772659600415997,
+          "mean": 0.11072975010500821,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.f1": {
+          "delta_from_reference": -0.021031492925887352,
+          "mean": 0.07883710102943459,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.matched_class_accuracy": {
+          "delta_from_reference": 0.0722809605770019,
+          "mean": 0.44779116465863456,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.positive_field_recall_at_6": {
+          "delta_from_reference": -0.028901734104046173,
+          "mean": 0.7341040462427746,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.precision": {
+          "delta_from_reference": -0.01165642593983092,
+          "mean": 0.04123153509009253,
+          "n": 1,
+          "std": 0.0
+        },
+        "locator.recall": {
+          "delta_from_reference": 0.0023529411764705577,
+          "mean": 0.8964705882352941,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "locator_full",
+      "runs": 1
+    },
+    "segmenter_full": {
+      "component": "segmenter",
+      "group": "segmentation",
+      "label": "Full CenterBoundary-CytoSeg",
+      "metrics": {
+        "segmenter.boundary_f1": {
+          "delta_from_reference": 0.0,
+          "mean": 0.3935535308315651,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.cell_dice": {
+          "delta_from_reference": 0.0,
+          "mean": 0.8558092885454508,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.cell_iou": {
+          "delta_from_reference": 0.0,
+          "mean": 0.7682849248778741,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.nucleus_dice": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9290152246121633,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.nucleus_iou": {
+          "delta_from_reference": 0.0,
+          "mean": 0.8701081360636014,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "segmenter_full",
+      "runs": 1
+    },
+    "segmenter_no_boundary_aux": {
+      "component": "segmenter",
+      "group": "segmentation",
+      "label": "w/o boundary-distance-topology supervision",
+      "metrics": {
+        "segmenter.boundary_f1": {
+          "delta_from_reference": -0.01954014704660062,
+          "mean": 0.37401338378496446,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.cell_dice": {
+          "delta_from_reference": 0.0016305014052523381,
+          "mean": 0.8574397899507031,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.cell_iou": {
+          "delta_from_reference": 0.00043618828627911554,
+          "mean": 0.7687211131641533,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.nucleus_dice": {
+          "delta_from_reference": 0.002104872422018955,
+          "mean": 0.9311200970341823,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.nucleus_iou": {
+          "delta_from_reference": 0.0034799935590569264,
+          "mean": 0.8735881296226583,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "segmenter_full",
+      "runs": 1
+    },
+    "segmenter_no_center_prior": {
+      "component": "segmenter",
+      "group": "segmentation",
+      "label": "w/o centre prior",
+      "metrics": {
+        "segmenter.boundary_f1": {
+          "delta_from_reference": -0.008484226290158214,
+          "mean": 0.38506930454140686,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.cell_dice": {
+          "delta_from_reference": -0.0004931486288610731,
+          "mean": 0.8553161399165897,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.cell_iou": {
+          "delta_from_reference": -0.0020175871768050024,
+          "mean": 0.7662673377010691,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.nucleus_dice": {
+          "delta_from_reference": -0.003392598893729115,
+          "mean": 0.9256226257184342,
+          "n": 1,
+          "std": 0.0
+        },
+        "segmenter.nucleus_iou": {
+          "delta_from_reference": -0.00502336365531042,
+          "mean": 0.865084772408291,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "segmenter_full",
+      "runs": 1
+    },
+    "sem_no_confounder_layer": {
+      "component": "semproto",
+      "group": "semantic_mechanism",
+      "label": "w/o confounder layer",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": -0.009968985378821404,
+          "mean": 0.8983163491360213,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": -0.009764816146820898,
+          "mean": 0.900804289544236,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": -0.3900051519835136,
+          "mean": 0.5471406491499228,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": -0.2250538582060322,
+          "mean": 0.7094908767463115,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": -0.02218700475435814,
+          "mean": 0.39619651347068147,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": 0.010610079575596787,
+          "mean": 0.7771883289124668,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": 0.01504568000173212,
+          "mean": 0.723430500611869,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.02917771883289122,
+          "mean": 0.883289124668435,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": 0.0004002846468600385,
+          "mean": 0.9635444464211588,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.0449438202247191,
+          "mean": 0.7640449438202247,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": -0.010752688172043001,
+          "mean": 0.6129032258064516,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.08163265306122441,
+          "mean": 0.5510204081632653,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.014737362743708737,
+          "mean": 0.8882952989001126,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": 0.020099586646021628,
+          "mean": 0.7429077240826419,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": 0.01504568000173212,
+          "mean": 0.723430500611869,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.06926406926406925,
+          "mean": 0.8311688311688312,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": 0.03424657534246578,
+          "mean": 0.9657534246575342,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.gate_passed": {
+          "delta_from_reference": -1.0,
+          "mean": 0.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.minimum_class": {
+          "delta_from_reference": -24.0,
+          "mean": 26.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.total": {
+          "delta_from_reference": -104.0,
+          "mean": 167.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": -0.002071218139639175,
+          "mean": 0.503890706635639,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.0017375941591242228,
+          "mean": 0.5649035159792882,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": -0.037135278514588865,
+          "mean": 0.6392572944297082,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "sem_no_consistency_loss": {
+      "component": "semproto",
+      "group": "semantic_mechanism",
+      "label": "w/o diagnosis-evidence consistency loss",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": 0.010057598582188798,
+          "mean": 0.9183429330970315,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": 0.008785733018620512,
+          "mean": 0.9193548387096774,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": 0.015455950540958274,
+          "mean": 0.9526017516743946,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": 0.0013468631675153109,
+          "mean": 0.935891598119859,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": -0.02852614896988903,
+          "mean": 0.3898573692551506,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": -0.03448275862068961,
+          "mean": 0.7320954907161804,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": -0.027795052790016705,
+          "mean": 0.6805897678201202,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.037135278514588865,
+          "mean": 0.8753315649867374,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": -0.030896044594674765,
+          "mean": 0.932248117179624,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.0561797752808989,
+          "mean": 0.7528089887640449,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": -0.07526881720430112,
+          "mean": 0.5483870967741935,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.040816326530612235,
+          "mean": 0.5102040816326531,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.033079712678538375,
+          "mean": 0.869952948965283,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": -0.02984163293910802,
+          "mean": 0.6929665044975123,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": -0.027795052790016705,
+          "mean": 0.6805897678201202,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.04329004329004338,
+          "mean": 0.8571428571428571,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": -0.0273972602739726,
+          "mean": 0.9041095890410958,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.gate_passed": {
+          "delta_from_reference": -1.0,
+          "mean": 0.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.minimum_class": {
+          "delta_from_reference": -14.0,
+          "mean": 36.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.total": {
+          "delta_from_reference": -3.0,
+          "mean": 268.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.00721943811286152,
+          "mean": 0.5131813628881396,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": -0.001033688735959215,
+          "mean": 0.5621322330842048,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": -0.3607427055702918,
+          "mean": 0.3156498673740053,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "sem_no_diagnosis_prototypes": {
+      "component": "semproto",
+      "group": "semantic_mechanism",
+      "label": "w/o diagnosis prototypes",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": -0.02405848471422234,
+          "mean": 0.8842268498006204,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": 0.0047748096528584805,
+          "mean": 0.9153439153439153,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": 0.023183925811437356,
+          "mean": 0.9603297269448737,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": 0.006033343125734336,
+          "mean": 0.940578078078078,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": 0.004754358161648209,
+          "mean": 0.4231378763866878,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": 0.01326259946949604,
+          "mean": 0.7798408488063661,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": 0.014265492599697227,
+          "mean": 0.7226503132098341,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.0053050397877983935,
+          "mean": 0.9071618037135278,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": -0.012957362272430717,
+          "mean": 0.950186799501868,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": 0.0337078651685393,
+          "mean": 0.8426966292134831,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": -0.010752688172043001,
+          "mean": 0.6129032258064516,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.02040816326530609,
+          "mean": 0.4897959183673469,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.009181315494257714,
+          "mean": 0.8938513461495636,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": 0.015214804533690063,
+          "mean": 0.7380229419703104,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": 0.014265492599697227,
+          "mean": 0.7226503132098341,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.017316017316017396,
+          "mean": 0.8831168831168831,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": 0.013698630136986356,
+          "mean": 0.9452054794520548,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.gate_passed": {
+          "delta_from_reference": -1.0,
+          "mean": 0.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.minimum_class": {
+          "delta_from_reference": -2.0,
+          "mean": 48.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.total": {
+          "delta_from_reference": -36.0,
+          "mean": 235.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.036577483609498085,
+          "mean": 0.5425394083847762,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.03145456466220675,
+          "mean": 0.5946204864823708,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": 0.04774535809018565,
+          "mean": 0.7241379310344828,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "sem_no_doctor_feedback": {
+      "component": "semproto",
+      "group": "semantic_mechanism",
+      "label": "w/o reader feedback",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": -0.5113867966326984,
+          "mean": 0.3968985378821444,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": -0.05210042819685734,
+          "mean": 0.8584686774941995,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": 0.01494075218959301,
+          "mean": 0.9520865533230294,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": -0.5747074520172346,
+          "mean": 0.359837282935109,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": -0.023771790808240878,
+          "mean": 0.39461172741679873,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": 0.0026525198938992522,
+          "mean": 0.7692307692307693,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": 0.0019843563794016417,
+          "mean": 0.7103691769895385,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": 0.0026525198938992522,
+          "mean": 0.9151193633952255,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": 0.0028168178853110737,
+          "mean": 0.9659609796596098,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.022471910112359494,
+          "mean": 0.7865168539325843,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": 0.06451612903225812,
+          "mean": 0.6881720430107527,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": -0.020408163265306145,
+          "mean": 0.4489795918367347,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.0067260698505899885,
+          "mean": 0.8963065917932314,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": -0.0025914600130610976,
+          "mean": 0.7202166774235592,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": 0.0019843563794016417,
+          "mean": 0.7103691769895385,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": 0.012987012987012991,
+          "mean": 0.9134199134199135,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": -0.013698630136986245,
+          "mean": 0.9178082191780822,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.07700604840251901,
+          "mean": 0.5829679731777971,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.05871274824428807,
+          "mean": 0.6218786700644521,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": -0.03978779840848812,
+          "mean": 0.636604774535809,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "sem_no_domain_adversarial": {
+      "component": "semproto",
+      "group": "semantic_mechanism",
+      "label": "w/o domain-adversarial loss",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": -0.02596366858661936,
+          "mean": 0.8823216659282234,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": 0.0047748096528584805,
+          "mean": 0.9153439153439153,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": 0.018547140649149974,
+          "mean": 0.9556929417825863,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": -0.01490158636897776,
+          "mean": 0.9196431485833659,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": -0.07606973058637084,
+          "mean": 0.34231378763866877,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": 0.0026525198938992522,
+          "mean": 0.7692307692307693,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": 0.000494852049167438,
+          "mean": 0.7088796726593043,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.026525198938991967,
+          "mean": 0.8859416445623343,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": -0.0009339975093399788,
+          "mean": 0.9622101642649588,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.022471910112359494,
+          "mean": 0.7865168539325843,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": 0.010752688172043001,
+          "mean": 0.6344086021505376,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.0,
+          "mean": 0.46938775510204084,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.0106178258990699,
+          "mean": 0.8924148357447514,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": 0.00588537608740114,
+          "mean": 0.7286935135240215,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": 0.000494852049167438,
+          "mean": 0.7088796726593043,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.051948051948051965,
+          "mean": 0.8484848484848485,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": 0.013698630136986356,
+          "mean": 0.9452054794520548,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.gate_passed": {
+          "delta_from_reference": -1.0,
+          "mean": 0.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.minimum_class": {
+          "delta_from_reference": -30.0,
+          "mean": 20.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.total": {
+          "delta_from_reference": -79.0,
+          "mean": 192.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.02888068383584108,
+          "mean": 0.5348426086111192,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.016305233908172956,
+          "mean": 0.579471155728337,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": 0.021220159151193574,
+          "mean": 0.6976127320954907,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "sem_no_positive_reweighting": {
+      "component": "semproto",
+      "group": "semantic_mechanism",
+      "label": "w/o positive-class reweighting",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": 0.010057598582188798,
+          "mean": 0.9183429330970315,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": 0.007013311891360674,
+          "mean": 0.9175824175824175,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": 0.012364760432766575,
+          "mean": 0.949510561566203,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": 0.012625669147408036,
+          "mean": 0.9471704040997517,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": -0.0919175911251981,
+          "mean": 0.3264659270998415,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": 0.0026525198938992522,
+          "mean": 0.7692307692307693,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": -0.003236225500542478,
+          "mean": 0.7051485951095944,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": 0.0,
+          "mean": 0.9124668435013262,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": -0.03767123287671237,
+          "mean": 0.9254729288975864,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.011235955056179803,
+          "mean": 0.797752808988764,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": 0.032258064516129004,
+          "mean": 0.6559139784946236,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": -0.04081632653061229,
+          "mean": 0.42857142857142855,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.03939295958199007,
+          "mean": 0.8636397020618313,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": -0.0005067796295071814,
+          "mean": 0.7223013578071131,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": -0.003236225500542478,
+          "mean": 0.7051485951095944,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.0043290043290044045,
+          "mean": 0.8961038961038961,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": 0.006849315068493178,
+          "mean": 0.9383561643835616,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.gate_passed": {
+          "delta_from_reference": -1.0,
+          "mean": 0.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.minimum_class": {
+          "delta_from_reference": -32.0,
+          "mean": 18.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.total": {
+          "delta_from_reference": -124.0,
+          "mean": 147.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.011169393538168815,
+          "mean": 0.5171313183134469,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": -0.003942572444949999,
+          "mean": 0.559223349375214,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": 0.0,
+          "mean": 0.6763925729442971,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "sem_no_quality_confounder_gate": {
+      "component": "semproto",
+      "group": "semantic_mechanism",
+      "label": "w/o quality/confounder attention gate",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": 0.019273371732388078,
+          "mean": 0.9275587062472308,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": 0.01084010840108407,
+          "mean": 0.9214092140921409,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": 0.01700154559505407,
+          "mean": 0.9541473467284904,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": 0.012863542890716784,
+          "mean": 0.9474082778430605,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": 0.0427892234548336,
+          "mean": 0.4611727416798732,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": -0.018567639257294433,
+          "mean": 0.7480106100795756,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": -0.018345712571920414,
+          "mean": 0.6900391080382164,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.023872679045092826,
+          "mean": 0.8885941644562334,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": -0.03964300539642995,
+          "mean": 0.9235011563778688,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.0898876404494382,
+          "mean": 0.7191011235955056,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": -0.010752688172043001,
+          "mean": 0.6129032258064516,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": 0.02040816326530609,
+          "mean": 0.4897959183673469,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": -0.041402719904442775,
+          "mean": 0.8616299417393786,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": -0.015216082165026346,
+          "mean": 0.707592055271594,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": -0.018345712571920414,
+          "mean": 0.6900391080382164,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.04329004329004338,
+          "mean": 0.8571428571428571,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": 0.006849315068493178,
+          "mean": 0.9383561643835616,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.gate_passed": {
+          "delta_from_reference": -1.0,
+          "mean": 0.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.minimum_class": {
+          "delta_from_reference": -18.0,
+          "mean": 32.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.total": {
+          "delta_from_reference": -55.0,
+          "mean": 216.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.039052762279712105,
+          "mean": 0.5450146870549902,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.042233654578711866,
+          "mean": 0.6053995763988759,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": -0.07957559681697612,
+          "mean": 0.596816976127321,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    },
+    "sem_no_topk_case_evidence": {
+      "component": "semproto",
+      "group": "semantic_mechanism",
+      "label": "w/o Top-k ROI case evidence",
+      "metrics": {
+        "clinical_ranker.auroc": {
+          "delta_from_reference": 0.0015950376606114203,
+          "mean": 0.9098803721754541,
+          "n": 1,
+          "std": 0.0
+        },
+        "clinical_ranker.f1": {
+          "delta_from_reference": -0.006825790183035529,
+          "mean": 0.9037433155080213,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.accuracy": {
+          "delta_from_reference": 0.024214322514167996,
+          "mean": 0.9613601236476044,
+          "n": 1,
+          "std": 0.0
+        },
+        "confounder.macro_auroc": {
+          "delta_from_reference": -0.0170824356965662,
+          "mean": 0.9174622992557775,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.atrophic_to_hsil_scc.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.inflammatory_to_positive.false_positive_rate": {
+          "delta_from_reference": -0.06497622820919174,
+          "mean": 0.35340729001584786,
+          "n": 1,
+          "std": 0.0
+        },
+        "confusion_subsets.public_phenotypes.metaplastic_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "confusion_subsets.public_phenotypes.repair_to_lsil_hsil.false_positive_rate": {
+          "delta_from_reference": NaN,
+          "mean": NaN,
+          "n": 0,
+          "std": NaN
+        },
+        "diagnosis.accuracy": {
+          "delta_from_reference": -0.007957559681697646,
+          "mean": 0.7586206896551724,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.balanced_accuracy": {
+          "delta_from_reference": -0.011082468507518928,
+          "mean": 0.6973023521026179,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_accuracy": {
+          "delta_from_reference": -0.010610079575596787,
+          "mean": 0.9018567639257294,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.binary_auroc": {
+          "delta_from_reference": 0.018768902330546178,
+          "mean": 0.9819130641048449,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_1_recall": {
+          "delta_from_reference": -0.0561797752808989,
+          "mean": 0.7528089887640449,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_2_recall": {
+          "delta_from_reference": 0.032258064516129004,
+          "mean": 0.6559139784946236,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.class_3_recall": {
+          "delta_from_reference": -0.020408163265306145,
+          "mean": 0.4489795918367347,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_auroc": {
+          "delta_from_reference": 0.0013516299572414736,
+          "mean": 0.9043842916010628,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_f1": {
+          "delta_from_reference": -0.012958846942168534,
+          "mean": 0.7098492904944518,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.macro_recall": {
+          "delta_from_reference": -0.011082468507518928,
+          "mean": 0.6973023521026179,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.sensitivity": {
+          "delta_from_reference": -0.012987012987012991,
+          "mean": 0.8874458874458875,
+          "n": 1,
+          "std": 0.0
+        },
+        "diagnosis.specificity": {
+          "delta_from_reference": -0.006849315068493067,
+          "mean": 0.9246575342465754,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.gate_passed": {
+          "delta_from_reference": -1.0,
+          "mean": 0.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.minimum_class": {
+          "delta_from_reference": -40.0,
+          "mean": 10.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "report_capacity.total": {
+          "delta_from_reference": -94.0,
+          "mean": 177.0,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_f1": {
+          "delta_from_reference": 0.01919480622205083,
+          "mean": 0.525156730997329,
+          "n": 1,
+          "std": 0.0
+        },
+        "roi_semantics.macro_recall": {
+          "delta_from_reference": 0.004143265583375189,
+          "mean": 0.5673091874035392,
+          "n": 1,
+          "std": 0.0
+        },
+        "semantic_consistency.consistency_rate": {
+          "delta_from_reference": 0.08222811671087527,
+          "mean": 0.7586206896551724,
+          "n": 1,
+          "std": 0.0
+        }
+      },
+      "reference": "four_layer_full",
+      "runs": 1
+    }
+  }
+}

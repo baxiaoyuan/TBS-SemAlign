@@ -1,0 +1,960 @@
+{
+  "quality_screened.jsonl": {
+    "source_sha256": "4c6f07c2699a73b5f1843612f97ba51a03b59fe48be2a8bb00d009f3573ebe30",
+    "record_count": 4423,
+    "unique_group_count": 3233,
+    "source_counts": {
+      "cccid_v2": 1111,
+      "riva": 959,
+      "apcdata": 425,
+      "lbc": 962,
+      "sipakmed": 966
+    },
+    "split_counts": {
+      "unassigned": 4423
+    },
+    "source_class_split_counts": [
+      {
+        "dataset": "apcdata",
+        "diagnosis": "HSIL",
+        "split": "unassigned",
+        "n": 103
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "unassigned",
+        "n": 151
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "unassigned",
+        "n": 141
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "None",
+        "split": "unassigned",
+        "n": 8
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "SCC",
+        "split": "unassigned",
+        "n": 22
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "HSIL",
+        "split": "unassigned",
+        "n": 152
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "LSIL",
+        "split": "unassigned",
+        "n": 159
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "NILM",
+        "split": "unassigned",
+        "n": 568
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "SCC",
+        "split": "unassigned",
+        "n": 232
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "unassigned",
+        "n": 163
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "unassigned",
+        "n": 113
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "unassigned",
+        "n": 612
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "unassigned",
+        "n": 74
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "HSIL",
+        "split": "unassigned",
+        "n": 386
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "LSIL",
+        "split": "unassigned",
+        "n": 388
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "NILM",
+        "split": "unassigned",
+        "n": 9
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "None",
+        "split": "unassigned",
+        "n": 101
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "SCC",
+        "split": "unassigned",
+        "n": 75
+      },
+      {
+        "dataset": "sipakmed",
+        "diagnosis": "None",
+        "split": "unassigned",
+        "n": 966
+      }
+    ]
+  },
+  "splits.jsonl": {
+    "source_sha256": "04217f2401457e27abf7e88fc44d748921f94adfdcc63c6d83b1aa46561d99f1",
+    "record_count": 4188,
+    "unique_group_count": 3076,
+    "source_counts": {
+      "cccid_v2": 1023,
+      "riva": 881,
+      "apcdata": 425,
+      "lbc": 955,
+      "sipakmed": 904
+    },
+    "split_counts": {
+      "train": 2695,
+      "val": 528,
+      "test": 563,
+      "review": 402
+    },
+    "source_class_split_counts": [
+      {
+        "dataset": "apcdata",
+        "diagnosis": "HSIL",
+        "split": "test",
+        "n": 16
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "HSIL",
+        "split": "train",
+        "n": 79
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "HSIL",
+        "split": "val",
+        "n": 8
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "review",
+        "n": 7
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "test",
+        "n": 2
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "train",
+        "n": 115
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "val",
+        "n": 27
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "review",
+        "n": 14
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "test",
+        "n": 24
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "train",
+        "n": 90
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "val",
+        "n": 13
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "None",
+        "split": "review",
+        "n": 3
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "None",
+        "split": "test",
+        "n": 3
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "None",
+        "split": "train",
+        "n": 2
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "SCC",
+        "split": "review",
+        "n": 1
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "SCC",
+        "split": "test",
+        "n": 21
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "HSIL",
+        "split": "test",
+        "n": 22
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "HSIL",
+        "split": "train",
+        "n": 102
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "HSIL",
+        "split": "val",
+        "n": 23
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "LSIL",
+        "split": "test",
+        "n": 23
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "LSIL",
+        "split": "train",
+        "n": 112
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "LSIL",
+        "split": "val",
+        "n": 23
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "NILM",
+        "split": "test",
+        "n": 74
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "NILM",
+        "split": "train",
+        "n": 348
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "NILM",
+        "split": "val",
+        "n": 65
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "SCC",
+        "split": "test",
+        "n": 35
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "SCC",
+        "split": "train",
+        "n": 162
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "SCC",
+        "split": "val",
+        "n": 34
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "review",
+        "n": 100
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "test",
+        "n": 10
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "train",
+        "n": 44
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "val",
+        "n": 8
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "review",
+        "n": 93
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "test",
+        "n": 4
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "train",
+        "n": 14
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "val",
+        "n": 2
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "review",
+        "n": 100
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "test",
+        "n": 72
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "train",
+        "n": 350
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "val",
+        "n": 85
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "review",
+        "n": 58
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "test",
+        "n": 1
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "train",
+        "n": 12
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "val",
+        "n": 2
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "HSIL",
+        "split": "test",
+        "n": 47
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "HSIL",
+        "split": "train",
+        "n": 283
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "HSIL",
+        "split": "val",
+        "n": 31
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "LSIL",
+        "split": "test",
+        "n": 60
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "LSIL",
+        "split": "train",
+        "n": 239
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "LSIL",
+        "split": "val",
+        "n": 48
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "NILM",
+        "split": "train",
+        "n": 9
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "None",
+        "split": "test",
+        "n": 14
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "None",
+        "split": "train",
+        "n": 82
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "SCC",
+        "split": "review",
+        "n": 26
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "SCC",
+        "split": "train",
+        "n": 20
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "SCC",
+        "split": "val",
+        "n": 22
+      },
+      {
+        "dataset": "sipakmed",
+        "diagnosis": "None",
+        "split": "test",
+        "n": 135
+      },
+      {
+        "dataset": "sipakmed",
+        "diagnosis": "None",
+        "split": "train",
+        "n": 632
+      },
+      {
+        "dataset": "sipakmed",
+        "diagnosis": "None",
+        "split": "val",
+        "n": 137
+      }
+    ]
+  },
+  "splits_confirmation_seed260854.jsonl": {
+    "source_sha256": "a9dab66167000d3df9523769a69af7a4dcb3a19b655333e4797b1216b32f4ccb",
+    "record_count": 4188,
+    "unique_group_count": 3076,
+    "source_counts": {
+      "cccid_v2": 1023,
+      "riva": 881,
+      "apcdata": 425,
+      "lbc": 955,
+      "sipakmed": 904
+    },
+    "split_counts": {
+      "train": 2312,
+      "val": 528,
+      "test": 383,
+      "historical_test": 563,
+      "review": 402
+    },
+    "source_class_split_counts": [
+      {
+        "dataset": "apcdata",
+        "diagnosis": "HSIL",
+        "split": "historical_test",
+        "n": 16
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "HSIL",
+        "split": "test",
+        "n": 11
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "HSIL",
+        "split": "train",
+        "n": 68
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "HSIL",
+        "split": "val",
+        "n": 8
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "historical_test",
+        "n": 2
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "review",
+        "n": 7
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "test",
+        "n": 10
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "train",
+        "n": 105
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "LSIL",
+        "split": "val",
+        "n": 27
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "historical_test",
+        "n": 24
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "review",
+        "n": 14
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "test",
+        "n": 8
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "train",
+        "n": 82
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "NILM",
+        "split": "val",
+        "n": 13
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "None",
+        "split": "historical_test",
+        "n": 3
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "None",
+        "split": "review",
+        "n": 3
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "None",
+        "split": "train",
+        "n": 2
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "SCC",
+        "split": "historical_test",
+        "n": 21
+      },
+      {
+        "dataset": "apcdata",
+        "diagnosis": "SCC",
+        "split": "review",
+        "n": 1
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "HSIL",
+        "split": "historical_test",
+        "n": 22
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "HSIL",
+        "split": "test",
+        "n": 19
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "HSIL",
+        "split": "train",
+        "n": 83
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "HSIL",
+        "split": "val",
+        "n": 23
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "LSIL",
+        "split": "historical_test",
+        "n": 23
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "LSIL",
+        "split": "test",
+        "n": 22
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "LSIL",
+        "split": "train",
+        "n": 90
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "LSIL",
+        "split": "val",
+        "n": 23
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "NILM",
+        "split": "historical_test",
+        "n": 74
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "NILM",
+        "split": "test",
+        "n": 49
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "NILM",
+        "split": "train",
+        "n": 299
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "NILM",
+        "split": "val",
+        "n": 65
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "SCC",
+        "split": "historical_test",
+        "n": 35
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "SCC",
+        "split": "test",
+        "n": 27
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "SCC",
+        "split": "train",
+        "n": 135
+      },
+      {
+        "dataset": "cccid_v2",
+        "diagnosis": "SCC",
+        "split": "val",
+        "n": 34
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "historical_test",
+        "n": 10
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "review",
+        "n": 100
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "test",
+        "n": 9
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "train",
+        "n": 35
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "HSIL",
+        "split": "val",
+        "n": 8
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "historical_test",
+        "n": 4
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "review",
+        "n": 93
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "test",
+        "n": 3
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "train",
+        "n": 11
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "LSIL",
+        "split": "val",
+        "n": 2
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "historical_test",
+        "n": 72
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "review",
+        "n": 100
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "test",
+        "n": 70
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "train",
+        "n": 280
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "NILM",
+        "split": "val",
+        "n": 85
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "historical_test",
+        "n": 1
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "review",
+        "n": 58
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "test",
+        "n": 2
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "train",
+        "n": 10
+      },
+      {
+        "dataset": "lbc",
+        "diagnosis": "SCC",
+        "split": "val",
+        "n": 2
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "HSIL",
+        "split": "historical_test",
+        "n": 47
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "HSIL",
+        "split": "test",
+        "n": 73
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "HSIL",
+        "split": "train",
+        "n": 210
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "HSIL",
+        "split": "val",
+        "n": 31
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "LSIL",
+        "split": "historical_test",
+        "n": 60
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "LSIL",
+        "split": "test",
+        "n": 51
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "LSIL",
+        "split": "train",
+        "n": 188
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "LSIL",
+        "split": "val",
+        "n": 48
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "NILM",
+        "split": "test",
+        "n": 9
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "None",
+        "split": "historical_test",
+        "n": 14
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "None",
+        "split": "train",
+        "n": 82
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "SCC",
+        "split": "review",
+        "n": 26
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "SCC",
+        "split": "test",
+        "n": 20
+      },
+      {
+        "dataset": "riva",
+        "diagnosis": "SCC",
+        "split": "val",
+        "n": 22
+      },
+      {
+        "dataset": "sipakmed",
+        "diagnosis": "None",
+        "split": "historical_test",
+        "n": 135
+      },
+      {
+        "dataset": "sipakmed",
+        "diagnosis": "None",
+        "split": "train",
+        "n": 632
+      },
+      {
+        "dataset": "sipakmed",
+        "diagnosis": "None",
+        "split": "val",
+        "n": 137
+      }
+    ]
+  }
+}

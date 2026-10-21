@@ -1,0 +1,16 @@
+schema_version: 1
+semalign:
+  # This checkpoint was trained only on the reduced training split; it has not
+  # seen the locked confirmation groups. Start a fresh optimizer and select the
+  # refinement checkpoint on validation positive-MIL balanced accuracy.
+  initial_checkpoint: /hy-tmp/TBS/TBSV6_DEC/results/locked_confirmation/domain_robust_positive_mil_seed260854/checkpoint/best.pt
+  initial_checkpoint_strict: true
+  initial_checkpoint_allow_shape_mismatch: false
+  pretrained: false
+  semantic_pretrain_epochs: 0
+  epochs: 30
+  minimum_epochs: 12
+  early_stopping_patience: 10
+  learning_rate: 0.000015
+  backbone_learning_rate: 0.0000015
+  selection_metric: group_positive_mil_balanced_accuracy

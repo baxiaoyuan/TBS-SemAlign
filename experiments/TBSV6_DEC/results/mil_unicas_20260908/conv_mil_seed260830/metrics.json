@@ -1,0 +1,248 @@
+{
+  "group_level": {
+    "audit": {
+      "aggregation_method": "mean_probability",
+      "conflict_policy": "exclude",
+      "conflicts": [
+        {
+          "group_id": "apcdata:specimen-inferred:28897",
+          "label_counts": {
+            "0": 2,
+            "1": 1
+          },
+          "record_count": 3
+        },
+        {
+          "group_id": "apcdata:specimen-inferred:335",
+          "label_counts": {
+            "0": 7,
+            "1": 1
+          },
+          "record_count": 8
+        },
+        {
+          "group_id": "apcdata:specimen-inferred:345",
+          "label_counts": {
+            "2": 8,
+            "3": 21
+          },
+          "record_count": 29
+        }
+      ],
+      "evaluated_groups": 232,
+      "excluded_conflict_groups": 3,
+      "group_size_max": 12,
+      "group_size_median": 1.0,
+      "group_size_min": 1,
+      "input_groups": 235,
+      "input_records": 377
+    },
+    "bootstrap_ci": {
+      "accuracy": {
+        "lower": 0.8836206896551724,
+        "point": 0.9224137931034483,
+        "upper": 0.9568965517241379
+      },
+      "balanced_accuracy": {
+        "lower": 0.8627066693223182,
+        "point": 0.9106492070843356,
+        "upper": 0.9518547140256329
+      },
+      "macro_auroc": {
+        "lower": 0.9763703695108561,
+        "point": 0.987147903124578,
+        "upper": 0.9953034634433913
+      },
+      "macro_f1": {
+        "lower": 0.8356422419727543,
+        "point": 0.8911207011230686,
+        "upper": 0.9369486604953257
+      },
+      "macro_recall": {
+        "lower": 0.8627066693223182,
+        "point": 0.9106492070843356,
+        "upper": 0.9518547140256329
+      }
+    },
+    "group_ids_sha256": "dd14e7255a8e57d62a6a387cb67a6fc70496a4b81cf41f8fb0d130d165661ccd",
+    "metrics": {
+      "accuracy": 0.9224137931034483,
+      "balanced_accuracy": 0.9106492070843356,
+      "binary_accuracy": 0.9612068965517241,
+      "binary_auroc": 0.9942801234289155,
+      "class_0_f1": 0.9721115537848606,
+      "class_0_recall": 0.9457364341085271,
+      "class_1_f1": 0.8947368421052632,
+      "class_1_recall": 0.8947368421052632,
+      "class_2_f1": 0.8266666666666667,
+      "class_2_recall": 0.8378378378378378,
+      "class_3_f1": 0.8709677419354839,
+      "class_3_recall": 0.9642857142857143,
+      "macro_auroc": 0.987147903124578,
+      "macro_f1": 0.8911207011230686,
+      "macro_recall": 0.9106492070843356,
+      "multiclass_brier": 0.131826169242511,
+      "multiclass_nll": 0.28351723648120963,
+      "sensitivity": 1.0,
+      "specificity": 0.9302325581395349,
+      "top_label_ece_15bin": 0.0704299524803464
+    }
+  },
+  "model": "conv_mil",
+  "paper_target_gate": {
+    "accuracy": {
+      "observed": 0.9224137931034483,
+      "pass": false,
+      "target": 0.9284
+    },
+    "all_pass": false,
+    "balanced_accuracy": {
+      "observed": 0.9106492070843356,
+      "pass": false,
+      "target": 0.9252
+    },
+    "macro_auroc": {
+      "observed": 0.987147903124578,
+      "pass": true,
+      "target": 0.9748
+    },
+    "macro_f1": {
+      "observed": 0.8911207011230686,
+      "pass": false,
+      "target": 0.9211
+    }
+  },
+  "protocol": {
+    "backbone": "unicas_vit_large_patch16_224",
+    "bootstrap_repetitions": 2000,
+    "calibration": {
+      "brier_type": "multiclass_unscaled_sum",
+      "ece_bins": 15,
+      "ece_type": "top_label_equal_width"
+    },
+    "encoder_frozen": true,
+    "feature_cache_identity": {
+      "cache_identity": {
+        "architecture_fingerprint": "3cdec089a9e81072a61a9c0bcc9585d450035d611cfa6253ae291908c037624c",
+        "backbone": "unicas_vit_large_patch16_224",
+        "identity_schema_version": "mil_feature_cache_identity.v2",
+        "source_revision": "523c005648def2f59edfc032b8113f2951082f3a",
+        "timm_version": "1.0.7",
+        "transform_fingerprint": "d0970d43a936edf474dc0cc9a7347f83dc2e3c93c757837203776415e714c7b2",
+        "weight_sha256": "778e8da742d8b2775e70d934be9ac19536c6287d755ecdb429c097a78ee419e5"
+      },
+      "cache_identity_sha256": "333cb65de04408946c2211383a08c49bf97789e4ad57a4d225100952b09badb3",
+      "roi_manifest_sha256": "b0ee01477a20630771bd8850fbcb7a5f04c50f1ad3c16077eab75065e2851aa2"
+    },
+    "feature_protocol": "fixed_unicas_official_feature_mil_v1",
+    "group_aggregation": "mean_probability",
+    "group_conflict_policy": "exclude",
+    "pretrained": true,
+    "selection_metric": "macro_f1",
+    "selection_split": "validation",
+    "test_used_for_selection": false,
+    "training_supervision": "four_class_diagnosis_only"
+  },
+  "record_level": {
+    "accuracy": 0.753315649867374,
+    "balanced_accuracy": 0.7119322243189232,
+    "binary_accuracy": 0.9177718832891246,
+    "binary_auroc": 0.9738777204530629,
+    "class_0_f1": 0.8819444444444444,
+    "class_0_recall": 0.8698630136986302,
+    "class_1_f1": 0.6486486486486487,
+    "class_1_recall": 0.6741573033707865,
+    "class_2_f1": 0.7070707070707071,
+    "class_2_recall": 0.7526881720430108,
+    "class_3_f1": 0.6506024096385542,
+    "class_3_recall": 0.5510204081632653,
+    "macro_auroc": 0.9170931709285525,
+    "macro_f1": 0.7220665524505886,
+    "macro_recall": 0.7119322243189232,
+    "multiclass_brier": 0.34320681200714465,
+    "multiclass_nll": 0.6707751437582923,
+    "sensitivity": 0.9567099567099567,
+    "specificity": 0.8561643835616438,
+    "top_label_ece_15bin": 0.07663825067348126
+  },
+  "seed": 260830,
+  "training": {
+    "best_epoch": 20,
+    "best_validation_score": 0.8874754980564636,
+    "clam_instance_loss_weight": null,
+    "clam_k_sample": null,
+    "clam_subtyping": null,
+    "epochs_run": 32,
+    "trainable_parameters": 663045
+  },
+  "validation_group_level": {
+    "audit": {
+      "aggregation_method": "mean_probability",
+      "conflict_policy": "exclude",
+      "conflicts": [
+        {
+          "group_id": "apcdata:specimen-inferred:1405",
+          "label_counts": {
+            "0": 1,
+            "1": 2
+          },
+          "record_count": 3
+        },
+        {
+          "group_id": "apcdata:specimen-inferred:28788",
+          "label_counts": {
+            "0": 1,
+            "1": 3,
+            "2": 2
+          },
+          "record_count": 6
+        },
+        {
+          "group_id": "apcdata:specimen-inferred:29023",
+          "label_counts": {
+            "1": 1,
+            "2": 5
+          },
+          "record_count": 6
+        },
+        {
+          "group_id": "apcdata:specimen-inferred:494",
+          "label_counts": {
+            "0": 3,
+            "1": 2
+          },
+          "record_count": 5
+        }
+      ],
+      "evaluated_groups": 246,
+      "excluded_conflict_groups": 4,
+      "group_size_max": 25,
+      "group_size_median": 1.0,
+      "group_size_min": 1,
+      "input_groups": 250,
+      "input_records": 372
+    },
+    "metrics": {
+      "accuracy": 0.9146341463414634,
+      "balanced_accuracy": 0.8917321764602052,
+      "binary_accuracy": 0.9512195121951219,
+      "binary_auroc": 0.9954463269269404,
+      "class_0_f1": 0.9558823529411765,
+      "class_0_recall": 0.948905109489051,
+      "class_1_f1": 0.8461538461538461,
+      "class_1_recall": 0.868421052631579,
+      "class_2_f1": 0.8493150684931506,
+      "class_2_recall": 0.8378378378378378,
+      "class_3_f1": 0.8985507246376812,
+      "class_3_recall": 0.9117647058823529,
+      "macro_auroc": 0.9857761581763111,
+      "macro_f1": 0.8874754980564636,
+      "macro_recall": 0.8917321764602052,
+      "multiclass_brier": 0.13037371948003612,
+      "multiclass_nll": 0.2723753355139481,
+      "sensitivity": 0.963302752293578,
+      "specificity": 0.9416058394160584,
+      "top_label_ece_15bin": 0.06665560107465798
+    }
+  }
+}

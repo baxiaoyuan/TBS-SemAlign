@@ -1,0 +1,81 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "LSIL_029",
+  "reviewer": "doctor1",
+  "label": "LSIL",
+  "model_prediction": "LSIL",
+  "model_confidence": 0.9591840505599976,
+  "source_group_id": "lbc:image:bc39c2da3ee089b4daaa",
+  "source_record_id": "lbc:41e61223c88a790d4b79",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "out_of_focus"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "out_of_focus",
+        "poor_stain"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "koilocyte_lsil",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "hyperchromasia",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "no",
+      "confounders_present": []
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "mucus_debris",
+        "out_of_focus",
+        "poor_stain"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "repair",
+        "metaplasia"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "metaplastic_repair",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "metaplasia"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "accepted": 186,
+  "accuracy": 0.8577235772357723,
+  "f1": 0.9056603773584906,
+  "gate_passed": true,
+  "joint_auroc": 0.912450155073106,
+  "max_confounder_probability": 0.475,
+  "min_clinical_quality": 0.05,
+  "minimum_accepted": 20,
+  "negative_support": 61,
+  "positive_support": 185,
+  "precision": 0.9032258064516129,
+  "recall": 0.9081081081081082,
+  "source": "/hy-tmp/TBS/TBSV6/data/processed/doctor_reviews/roi_consensus.jsonl",
+  "status": "held_out_two_reader_technical_quality_calibration",
+  "support": 246,
+  "target_precision": 0.9
+}

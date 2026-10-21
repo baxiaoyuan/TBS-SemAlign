@@ -1,0 +1,22 @@
+schema_version: 1
+runtime:
+  workers: 12
+  deterministic: true
+semalign:
+  backbone: convnextv2_base.fcmae_ft_in22k_in1k
+  pretrained: true
+  initial_checkpoint: /hy-tmp/TBS/TBSV6_DEC/results/validation_only/domain_robust_seed260841/checkpoint/best.pt
+  initial_checkpoint_strict: false
+  initial_checkpoint_allow_shape_mismatch: true
+  use_grade_specialists: false
+  semantic_pretrain_epochs: 5
+  semantic_pretrain_roi_count: 4
+  epochs: 30
+  minimum_epochs: 10
+  early_stopping_patience: 8
+  batch_size: 2
+  accumulate_grad_batches: 8
+  learning_rate: 0.00005
+  backbone_learning_rate: 0.00001
+  selection_metric: group_balanced_accuracy
+  diagnosis_screening_fusion_weight: 1.0

@@ -1,0 +1,19 @@
+schema_version: 1
+experiment:
+  protocol: dec_support_prioritized_balanced_v1
+  role: exploratory_validation_reweighting_before_frozen_test
+  id: full_dec_support_prioritized_balanced
+  label: Full DEC, support-prioritized balanced weighting
+semalign:
+  use_doctor_feedback: false
+  doctor_ranker_pretrain_epochs: 0
+  doctor_replay_weight: 0.0
+  losses:
+    dec: 0.4
+  dec:
+    topk: 4
+    support_weight: 0.65
+    sufficiency_weight: 0.2
+    contradiction_weight: 0.15
+    margin: 0.25
+

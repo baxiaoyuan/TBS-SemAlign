@@ -1,0 +1,41 @@
+[
+  {
+    "accuracy_mean": 0.8706896551724138,
+    "accuracy_std": 0.004310344827586188,
+    "balanced_accuracy_mean": 0.8595408881516593,
+    "balanced_accuracy_std": 0.01487709221958683,
+    "binary_accuracy_mean": 0.9123563218390806,
+    "binary_accuracy_std": 0.006584160481258422,
+    "binary_auroc_mean": 0.9702716941371264,
+    "binary_auroc_std": 0.006611030708511398,
+    "class_0_recall_mean": 0.896640826873385,
+    "class_0_recall_std": 0.011841280865518939,
+    "class_1_recall_mean": 0.8684210526315789,
+    "class_1_recall_std": 0.04558028440970731,
+    "class_2_recall_mean": 0.7207207207207208,
+    "class_2_recall_std": 0.056261243228814393,
+    "class_3_recall_mean": 0.9523809523809524,
+    "class_3_recall_std": 0.05455447255899807,
+    "macro_auroc_mean": 0.9643890733176533,
+    "macro_auroc_std": 0.0031086182653842316,
+    "macro_f1_mean": 0.8426669487364499,
+    "macro_f1_std": 0.008378117407951273,
+    "model": "conv_mil",
+    "multiclass_brier_mean": 0.19581781837458748,
+    "multiclass_brier_std": 0.009941344111191922,
+    "multiclass_nll_mean": 0.398347753598508,
+    "multiclass_nll_std": 0.02405995782807861,
+    "seed_ids": [
+      260830,
+      260831,
+      260832
+    ],
+    "seeds": 3,
+    "sensitivity_mean": 0.9514563106796117,
+    "sensitivity_std": 0.0,
+    "specificity_mean": 0.8811369509043928,
+    "specificity_std": 0.011841280865518987,
+    "top_label_ece_15bin_mean": 0.06439970402546545,
+    "top_label_ece_15bin_std": 0.0013508137338392205
+  }
+]

@@ -1,0 +1,5 @@
+schema_version: 1
+semalign:
+  losses:
+    dec: 0.0
+

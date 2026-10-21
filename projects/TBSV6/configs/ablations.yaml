@@ -1,0 +1,221 @@
+schema_version: 1
+suite: tbsv6_explainability
+description: >-
+  Source-locked, component-wise ablations for the HiLo locator, centre-boundary
+  segmenter, four-layer TBS explanation chain and focused semantic mechanisms.
+
+variants:
+  - id: locator_full
+    component: locator
+    reference: locator_full
+    group: localization
+    label: Full HiLo-CytoLocator
+    claim: Reference for cross-scale localization.
+    override: {}
+
+  - id: locator_no_cross_scale
+    component: locator
+    reference: locator_full
+    group: localization
+    label: w/o overview-to-native context
+    claim: Contribution of high-low resolution feature fusion.
+    override:
+      locator:
+        use_overview_context: false
+
+  - id: segmenter_full
+    component: segmenter
+    reference: segmenter_full
+    group: segmentation
+    label: Full CenterBoundary-CytoSeg
+    claim: Reference for centre-conditioned multi-task segmentation.
+    override: {}
+
+  - id: segmenter_no_center_prior
+    component: segmenter
+    reference: segmenter_full
+    group: segmentation
+    label: w/o centre prior
+    claim: Contribution of locator-conditioned centre information.
+    override:
+      segmenter:
+        use_center_prior: false
+
+  - id: segmenter_no_boundary_aux
+    component: segmenter
+    reference: segmenter_full
+    group: segmentation
+    label: w/o boundary-distance-topology supervision
+    claim: Contribution of explicit boundary and shape supervision.
+    override:
+      segmenter:
+        losses:
+          boundary: 0.0
+          distance: 0.0
+          topology: 0.0
+
+  - id: four_layer_diagnosis
+    component: semproto
+    reference: four_layer_full
+    group: four_layer
+    label: Diagnosis only
+    claim: Diagnostic output without cell, evidence or confounder supervision.
+    override:
+      semalign:
+        use_doctor_feedback: false
+        use_clinical_quality_gate: false
+        use_confounder_gate: false
+        use_diagnosis_prototypes: false
+        use_topk_case_evidence: false
+        weak_evidence_weight: 0.0
+        losses:
+          roi_diagnosis: 0.0
+          phenotype: 0.0
+          evidence: 0.0
+          confounder: 0.0
+          prototype: 0.0
+          clinical_ranker: 0.0
+          domain_adversarial: 0.0
+
+  - id: four_layer_cell
+    component: semproto
+    reference: four_layer_full
+    group: four_layer
+    label: Diagnosis + cell
+    claim: Marginal value of ROI diagnosis and cell-phenotype supervision.
+    override:
+      semalign:
+        use_doctor_feedback: false
+        use_clinical_quality_gate: false
+        use_confounder_gate: false
+        use_diagnosis_prototypes: true
+        use_topk_case_evidence: true
+        weak_evidence_weight: 0.0
+        losses:
+          evidence: 0.0
+          confounder: 0.0
+          prototype: 0.0
+          clinical_ranker: 0.0
+          domain_adversarial: 0.0
+
+  - id: four_layer_evidence
+    component: semproto
+    reference: four_layer_full
+    group: four_layer
+    label: Diagnosis + cell + evidence
+    claim: Marginal value of morphology evidence and consistency supervision.
+    override:
+      semalign:
+        use_doctor_feedback: false
+        use_clinical_quality_gate: false
+        use_confounder_gate: false
+        use_diagnosis_prototypes: true
+        use_topk_case_evidence: true
+        losses:
+          confounder: 0.0
+          clinical_ranker: 0.0
+          domain_adversarial: 0.0
+
+  - id: four_layer_full
+    component: semproto
+    reference: four_layer_full
+    group: four_layer
+    label: Full four-layer TBS-SemAlign
+    claim: Complete diagnosis-cell-evidence-confounder chain with reader feedback.
+    override: {}
+
+  - id: sem_no_consistency_loss
+    component: semproto
+    reference: four_layer_full
+    group: semantic_mechanism
+    label: w/o diagnosis-evidence consistency loss
+    claim: Contribution of training-time diagnosis-evidence consistency.
+    override:
+      semalign:
+        losses:
+          prototype: 0.0
+
+  - id: sem_no_confounder_layer
+    component: semproto
+    reference: four_layer_full
+    group: semantic_mechanism
+    label: w/o confounder layer
+    claim: Reduction of false positives on inflammatory and benign-mimic subsets.
+    override:
+      semalign:
+        use_confounder_gate: false
+        doctor_confounder_replay_weight: 0.0
+        losses:
+          confounder: 0.0
+
+  - id: sem_no_doctor_feedback
+    component: semproto
+    reference: four_layer_full
+    group: semantic_mechanism
+    label: w/o reader feedback
+    claim: Contribution of historical two-reader ROI supervision.
+    override:
+      semalign:
+        use_doctor_feedback: false
+
+  - id: sem_no_quality_confounder_gate
+    component: semproto
+    reference: four_layer_full
+    group: semantic_mechanism
+    label: w/o quality/confounder attention gate
+    claim: Contribution of clinical-quality and confounder-aware MIL attention.
+    override:
+      semalign:
+        use_clinical_quality_gate: false
+        use_confounder_gate: false
+
+  - id: sem_no_diagnosis_prototypes
+    component: semproto
+    reference: four_layer_full
+    group: semantic_mechanism
+    label: w/o diagnosis prototypes
+    claim: Contribution of prototype-based ROI diagnosis alignment.
+    override:
+      semalign:
+        use_diagnosis_prototypes: false
+        doctor_roi_diagnosis_replay_weight: 0.0
+
+  - id: sem_no_topk_case_evidence
+    component: semproto
+    reference: four_layer_full
+    group: semantic_mechanism
+    label: w/o Top-k ROI case evidence
+    claim: Contribution of multi-granularity ROI-to-case aggregation.
+    override:
+      semalign:
+        use_topk_case_evidence: false
+
+  - id: sem_no_positive_reweighting
+    component: semproto
+    reference: four_layer_full
+    group: semantic_mechanism
+    label: w/o positive-class reweighting
+    claim: Contribution of positive-cell enrichment to LSIL, HSIL and SCC recall.
+    override:
+      data:
+        positive_sampling_weights: {NILM: 1.0, LSIL: 1.0, HSIL: 1.0, SCC: 1.0}
+        dataset_diagnosis_sampling_weights:
+          lbc: {NILM: 1.0, LSIL: 1.0, HSIL: 1.0, SCC: 1.0}
+          apcdata: {NILM: 1.0, LSIL: 1.0, HSIL: 1.0, SCC: 1.0}
+          riva: {NILM: 1.0, LSIL: 1.0, HSIL: 1.0, SCC: 1.0}
+          cccid_v2: {NILM: 1.0, LSIL: 1.0, HSIL: 1.0, SCC: 1.0}
+      semalign:
+        case_class_weights: [1.0, 1.0, 1.0, 1.0]
+        roi_class_weights: [1.0, 1.0, 1.0, 1.0]
+
+  - id: sem_no_domain_adversarial
+    component: semproto
+    reference: four_layer_full
+    group: semantic_mechanism
+    label: w/o domain-adversarial loss
+    claim: Contribution of source-invariant representation learning.
+    override:
+      semalign:
+        losses:
+          domain_adversarial: 0.0
+

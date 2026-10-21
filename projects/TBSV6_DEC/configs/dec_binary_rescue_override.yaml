@@ -1,0 +1,12 @@
+schema_version: 1
+data:
+  dataset_diagnosis_sampling_weights:
+    apcdata: {NILM: 0.60, LSIL: 4.0, HSIL: 2.5, SCC: 2.0}
+    riva: {NILM: 1.0, LSIL: 3.0, HSIL: 2.0, SCC: 3.0}
+semalign:
+  initial_checkpoint: /hy-tmp/TBS/TBSV6_DEC/results/validation_only/domain_robust_seed260841/checkpoint/best.pt
+  diagnosis_screening_fusion_weight: 0.0
+  losses:
+    diagnosis: 1.0
+    binary: 1.0
+    positive_subtype: 1.0

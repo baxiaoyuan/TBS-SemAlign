@@ -1,0 +1,97 @@
+{
+  "schema_version": "tbsv6_dec_supplement_v1",
+  "report_id": "SCC_027",
+  "reviewer": "doctor1",
+  "label": "SCC",
+  "model_prediction": "SCC",
+  "model_confidence": 0.8726630806922913,
+  "source_group_id": "lbc:image:88af42cfa837a212afe7",
+  "source_record_id": "lbc:a4a4d1a2566eb54bc969",
+  "evidence_sufficiency": "sufficient",
+  "contradiction_level": "none",
+  "revision": 1,
+  "roi_reviews": [
+    {
+      "roi_id": "R1",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R2",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R3",
+      "corrected_cell_type": "basal_parabasal",
+      "evidence_assessability": "yes",
+      "evidence_present": [],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation",
+        "other"
+      ]
+    },
+    {
+      "roi_id": "R4",
+      "corrected_cell_type": "dysplastic_hsil",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    },
+    {
+      "roi_id": "R5",
+      "corrected_cell_type": "scc",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "hyperchromasia",
+        "coarse_chromatin",
+        "irregular_nuclear_membrane"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "mucus_debris",
+        "cell_overlap"
+      ]
+    },
+    {
+      "roi_id": "R6",
+      "corrected_cell_type": "dysplastic_hsil",
+      "evidence_assessability": "yes",
+      "evidence_present": [
+        "high_nc_ratio",
+        "coarse_chromatin"
+      ],
+      "confounder_assessability": "yes",
+      "confounders_present": [
+        "inflammation"
+      ]
+    }
+  ]
+}
