@@ -1,19 +1,29 @@
-# 实际使用的数据集
+# Datasets and evaluation cohorts
 
-盘点时间（UTC）：2026-10-21T05:15:27.457620+00:00。计数来自服务器标准化清单，不是独立患者数，也不是 ROI bag 数。
+## Dataset composition
 
-| 数据集 | 质量筛查清单记录数 | 切分清单记录数 | 任务职责 |
+Dataset counts refer to standardized image records, rather than patients, ROI bags, or independent source groups. The quality-screening manifest contains 4,423 records; the partition manifest contains 4,188 records.
+
+| Dataset | Quality-screening manifest | Partition manifest | Principal task roles |
 |---|---:|---:|---|
-| CCCID V2 | 1111 | 1023 | 细胞表征、四分类与细胞表型 |
-| RIVA | 959 | 881 | 细胞定位、诊断及混淆项监督 |
-| APCData | 425 | 425 | 细胞框/核中心定位与派生视野标签 |
-| Mendeley LBC v4 | 962 | 955 | 视野诊断及报告候选池 |
-| SIPaKMeD | 966 | 904 | 细胞表型及分割相关辅助任务；不等同于四类诊断标签 |
+| CCCID V2 | 1111 | 1023 | Diagnostic and cell-phenotype modeling |
+| RIVA | 959 | 881 | Localization, diagnostic modeling, and confounder-related supervision |
+| APCData | 425 | 425 | Cell localization and derived field-level annotations |
+| Mendeley LBC | 962 | 955 | Field-level diagnostic modeling and report generation |
+| SIPaKMeD | 966 | 904 | Cell-phenotype modeling and segmentation-related auxiliary tasks |
 
-切分清单总记录数：4188。切分计数：`{"train": 2695, "val": 528, "test": 563, "review": 402}`。
+The partition manifest records train: 2695; val: 528; test: 563; review: 402. Detailed source-by-class-by-partition distributions and the corresponding manifest checksums are available in [data_catalog/manifest_statistics.json](../data_catalog/manifest_statistics.json).
 
-BMT、CRIC、Cx22 出现在候选配置中，但本次原始目录及切分清单没有其记录；不能列为已训练的数据。原始图像、细胞裁剪、数据集压缩包没有上传。原始发布页及 DOI 保存在 `projects/TBSV6_DEC/configs/data_sources.yaml`；使用或再分发前需遵守各来源许可。
+Dataset-specific annotation levels and task assignments are defined in the data configuration. Source references are provided in [projects/TBSV6_DEC/configs/data_sources.yaml](../projects/TBSV6_DEC/configs/data_sources.yaml). Original images are accessed through the dataset providers under their respective licenses and data-use terms. Candidate sources without records in the partition manifest are not included in the dataset counts above.
 
-232、246、222 是不同历史实验的组级评价口径，不等于上述记录数，也不能合并为一个测试集。具体注册见项目 configs/evaluation_protocol_registry_v1.yaml（如果快照包含）。本仓库保留历史协议，不将已多次查看的结果重新命名为 untouched final test。
+## Experimental partitions
 
-200 份医生报告是报告审计队列，不等于 200 位独立患者。是否与某个 checkpoint 的诊断训练、医生辅助监督、校准重叠，需要按对应训练版本逐项核对；仅有 review split 名称不能自动证明独立外部验证。
+The 232-, 246-, and 222-group evaluations correspond to distinct experimental protocols. Their sample membership and roles must be interpreted using the associated configuration and prediction files. Results from these protocols are reported separately; the group counts are not additive and are distinct from image-record counts.
+
+Source-group membership is the basis for examining overlap between training, auxiliary supervision, threshold calibration, and evaluation. Independence is assessed for the checkpoint and protocol under evaluation, rather than inferred from a partition name alone.
+
+## Reader-study cohort
+
+The reader evaluation includes 200 reports representing 188 source groups: 185 reports from Mendeley LBC and 15 from RIVA. Each diagnostic category—NILM, LSIL, HSIL, and SCC—contributes 50 reports.
+
+Report selection used class quotas and report-generation criteria, including agreement between the model prediction and the reference category, availability of distinct ROIs, and quality, support, and confounder-related gates. Reader outcomes therefore characterize the selected reports; they are not estimates of diagnostic accuracy in an unselected population. The report-to-source mapping is provided in [physician_review/cohort_manifest.json](../physician_review/cohort_manifest.json).
