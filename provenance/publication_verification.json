@@ -1,0 +1,22 @@
+{
+  "verified_utc": "2026-10-21T05:52:53.338298+00:00",
+  "repository": "baxiaoyuan/TBS-SemAlign",
+  "visibility": "private",
+  "verified_commit": "9233d0fba1489297d7bf1e5f6c8d9ec2642356c5",
+  "tracked_file_count": 1789,
+  "server_staged_file_count": 1789,
+  "remote_file_hash_mismatches": [],
+  "final_report_count": 200,
+  "reader_count": 2,
+  "review_record_count": 800,
+  "review_stages": [
+    "initial",
+    "supplement"
+  ],
+  "earlier_or_auxiliary_review_records_published": false,
+  "checkpoint_count": 3,
+  "github_checkpoint_sha256_matches": 3,
+  "original_source_files_unchanged": 375,
+  "original_review_files_unchanged": 800,
+  "transfer": "server directly to GitHub; no server archive downloaded to local computer"
+}
