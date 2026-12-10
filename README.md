@@ -4,6 +4,15 @@
 
 TBS-SemAlign is a research framework for connecting case-level cervical cytology predictions with region-of-interest (ROI) evidence organized according to the Bethesda System (TBS). The implementation combines cell localization and segmentation, semantic representation learning, multiple-instance learning (MIL), and diagnosis–evidence compatibility (DEC) assessment. Structured reports associate each predicted diagnosis with selected ROIs, cell phenotypes, morphological evidence, and potential confounders.
 
+## Start here
+
+| To reproduce or inspect | Start with |
+| --- | --- |
+| Install the software | [Environment setup and experiment commands](docs/REPRODUCIBILITY.md). Install the two implementations in separate environments: both import as `tbsv6`. |
+| Trace an image to a report | [TBSV6 pipeline](projects/TBSV6/README.md) and [checkpoint files, restoration paths and checksums](docs/WEIGHTS.md). |
+| Compare diagnosis–evidence compatibility models | [DEC implementation](projects/TBSV6_DEC/README.md) and [experiment records](experiments/). Match the split, seed and model variant; the TBSV6 pipeline weights are not interchangeable with trained DEC variants. |
+| Interpret the reader-study outcomes | [Cohort and endpoint definitions](docs/PHYSICIAN_REVIEW.md). Reader judgments concern the displayed evidence, not an independent clinical diagnosis. |
+
 ## Method overview
 
 1. **ROI localization and segmentation.** Localize candidate cells and delineate image regions for subsequent representation and morphological analysis.
@@ -39,6 +48,14 @@ The [model release](https://github.com/baxiaoyuan/TBS-SemAlign/releases/tag/tbsv
 
 See [Installation and experimental reproduction](docs/REPRODUCIBILITY.md) for environment setup and experiment entry points. The two implementations share the Python package name `tbsv6` and should be installed in separate environments. Comparisons should use matched partitions and the experiment-specific configurations.
 
-## Data access and responsible use
+## Data availability
 
-Original microscopy images are obtained from their respective dataset providers and remain subject to the original data-use terms. Reader assessments are distributed as structured, de-identified research records; free-text comments and direct personal identifiers are excluded. This repository is intended for research and does not constitute a validated clinical diagnostic system.
+**Public-source datasets.** Obtain the original images from their respective providers under the applicable terms. See [datasets and evaluation cohorts](docs/DATASETS.md) for source names and task roles. The public-source reader study and the private hospital cohort are separate.
+
+**Private hospital cervical cytology dataset.** Hospital slides and case-level hospital reports are not distributed through GitHub. To request access for non-commercial medical AI research, email the corresponding author, Yiming Miao, at [yimingmiao@uestc.edu.cn](mailto:yimingmiao@uestc.edu.cn). Include your institutional affiliation, research purpose and the data you need. Access requires approval by the relevant institution and a signed data use agreement; submitting a request does not guarantee access. Do not email patient identifiers or post them in GitHub issues.
+
+**Physician review.** The 200-report study described above used public-source images. Its structured assessments in this restricted repository must not be confused with the private hospital reports. Individual reader records are not offered for public download.
+
+## Intended use
+
+This is research software, not a validated clinical diagnostic system.
