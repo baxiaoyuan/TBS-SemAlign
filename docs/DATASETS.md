@@ -27,3 +27,7 @@ Source-group membership is the basis for examining overlap between training, aux
 The reader evaluation includes 200 reports representing 188 source groups: 185 reports from Mendeley LBC and 15 from RIVA. Each diagnostic category—NILM, LSIL, HSIL, and SCC—contributes 50 reports.
 
 Report selection used class quotas and report-generation criteria, including agreement between the model prediction and the reference category, availability of distinct ROIs, and quality, support, and confounder-related gates. Reader outcomes therefore characterize the selected reports; they are not estimates of diagnostic accuracy in an unselected population. The report-to-source mapping is provided in [physician_review/cohort_manifest.json](../physician_review/cohort_manifest.json).
+
+## Restricted hospital data
+
+The hospital cohort is separate from the public datasets listed above. Hospital slides, patient-level reports and individual hospital reader responses are not included here. For non-commercial research enquiries, see the [email contacts and access conditions](../README.md#data-availability). Please do not post data requests or patient information in GitHub issues.
