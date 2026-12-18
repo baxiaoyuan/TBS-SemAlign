@@ -56,6 +56,3 @@ See [Installation and experimental reproduction](docs/REPRODUCIBILITY.md) for en
 
 **Physician review.** The 200-report study described above used public-source images. Its structured assessments in this restricted repository must not be confused with the private hospital reports. Individual reader records are not offered for public download.
 
-## Intended use
-
-This is research software, not a validated clinical diagnostic system.
